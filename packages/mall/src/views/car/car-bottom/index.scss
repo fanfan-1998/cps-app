@@ -1,0 +1,101 @@
+.car-bottom {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 118px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  box-sizing: border-box;
+  justify-content: space-between;
+  .car-left {
+    width: 56%;
+
+    .bottom-one {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .one-left {
+        display: flex;
+        align-items: center;
+
+        >div:nth-of-type(2) {
+          font-size: 28px;
+          color: #333333;
+          font-weight: 400;
+        }
+      }
+
+      >div:nth-of-type(2) {
+        font-family: PingFangSC-Regular;
+        font-size: 24px;
+        color: #333333;
+        font-weight: 400;
+      }
+
+      .bottom-choose {
+        width: 40px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+
+        img {
+          width: 36px;
+          height: 100%;
+        }
+      }
+
+      .choose-def {
+        display: inline-block;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+      }
+    }
+
+    .bottom-two {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        >div:nth-of-type(1){
+            font-family: PingFangSC-Regular;
+            font-size: 20px;
+            color: #999999;
+            font-weight: 400;
+            padding-left: 60px;
+        }
+        >div:nth-of-type(2){
+            font-family: PingFangSC-Regular;
+            font-size: 24px;
+            color: #333333;
+            font-weight: 400;
+        }
+    }
+  }
+  .car-right{
+      .hydrated{
+        width: 240px;
+        height: 68px;
+        background-image: linear-gradient(90deg, #1479CD 0%, #0E5DC3 100%);
+        border-radius: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: PingFangSC-Regular;
+        font-size: 34px;
+        color: #FFFFFF;
+        letter-spacing: 0;
+        text-align: center;
+        font-weight: 400;
+      }
+  }
+  .integral{
+      min-width: 190px
+  }
+}

@@ -1,0 +1,20 @@
+.person-container {
+  padding: 20px;
+  position: relative;
+  
+  .head-box{
+    // padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .logout {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  // .content{
+  //   padding: 0 30px;
+  // }
+}
+

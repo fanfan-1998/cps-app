@@ -1,0 +1,24 @@
+.mall-records-page {
+    .bm-filter {
+        display: flex;
+        .option-item:last-child {
+            flex: 1;
+        }
+        .bm-filter-wrap {
+            margin-left: 52px;
+            padding: 0;
+            
+            .bm-picker-box {
+            width: 180px;
+            }
+        }
+    }
+    .c-filter {
+      .bm-radio-button--active {
+        color: #ee564b;
+      }
+      .bm-radio-button__underline {
+        background-image: linear-gradient(145deg, #ff6e63 0%, #ffaf9c 100%);
+      }
+    }
+ }

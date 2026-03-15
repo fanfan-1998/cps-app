@@ -1,0 +1,30 @@
+.bm-button {
+  display: inline-block;
+  width: 620px;
+  height: 82px;
+  line-height: 82px;
+  text-align: center;
+  color: $color-text-secondary;
+  background: #ececec;
+  border-radius: 41px;
+  font-size: 34px;
+  &-linear {
+    background: linear-gradient(270deg, #fac03d 0%, #ffdd91 35%, #fac03d 100%);
+    border-radius: 41rpx;
+    font-family: PingFangSC, PingFang SC;
+    font-weight: 500;
+    font-size: 28rpx;
+    color: #995a00;
+    text-align: center;
+    font-style: normal;
+  }
+  &-border {
+    border: 1px solid #999999;
+    background: #fff;
+    color: $color-text-base;
+  }
+  &-scan {
+    background: linear-gradient(90deg, #f7cd59, #f89560);
+    color: #ffffff;
+  }
+}

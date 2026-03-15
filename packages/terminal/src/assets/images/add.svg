@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="46px" height="46px" viewBox="0 0 46 46" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>添加</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="7扫码出库" transform="translate(-650.000000, -586.000000)">
+            <g id="编组-3" transform="translate(23.999773, 300.000000)">
+                <g id="添加" transform="translate(626.000227, 286.000000)">
+                    <rect id="矩形" fill="#0E5DC3" x="0" y="0" width="46" height="46" rx="23"></rect>
+                    <path d="M23,10 C23.5522847,10 24,10.4477153 24,11 L24,22 L35,22 C35.5522847,22 36,22.4477153 36,23 C36,23.5522847 35.5522847,24 35,24 L24,24 L24,35 C24,35.5522847 23.5522847,36 23,36 C22.4477153,36 22,35.5522847 22,35 L22,24 L11,24 C10.4477153,24 10,23.5522847 10,23 C10,22.4477153 10.4477153,22 11,22 L22,22 L22,11 C22,10.4477153 22.4477153,10 23,10 Z" id="形状结合" fill="#FFFFFF"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,64 @@
+.resources-wrapper {
+  // padding: 24px;
+  .active {
+    font-size: 28px;
+    box-sizing: border-box;
+    color: #555;
+    font-weight: 400;
+    padding: 20px 0;
+  }
+  .infoBox {
+    background-color: #fff;
+    padding: 12px;
+    .title {
+      font-size: 28px;
+      padding:12px 0;
+      color: #999;
+    }
+  }
+  .image-box{
+    background-color: #fff;
+    padding: 20px;
+  }
+  .confirmBtn {
+    height: 88px;
+    text-align: center;
+    line-height: 88px;
+    color: #fff;
+    font-size: 34px;
+    position: fixed;
+    left: 30px;
+    right: 0;
+    bottom: 80px;
+    border-radius: 40px;
+    background-image: linear-gradient(left, #2690e8, #0e5dc3);
+  }
+}
+.successBox {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 999;
+  background-color: rgba(0,0,0,.4);
+  .box {
+    width: 62vw;
+    height: 24vh;
+    background-color: #fff;
+    border-radius: 20px;
+    position: absolute;
+    left: 19vw;
+    top: 38vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .icon {
+      margin-bottom: 10px;
+    }
+    .text {
+      font-size: 28px;
+    }
+  }
+}

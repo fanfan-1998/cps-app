@@ -1,0 +1,64 @@
+.box {
+  background-color: rgb(242, 242, 242);
+  display: flex;
+  // flex纵向排列
+  flex-direction: column;
+  align-items: center;
+}
+
+.code {
+  margin-top: 24px;
+  width: 90vw;
+  height: 104vw;
+  background-color: white;
+  overflow: hidden;
+  // border: 1rpx solid #cecdcd;
+  border-radius: 10px;
+  // display: flex;
+  // align-items: center;
+  // justify-content: center;
+
+  .title {
+    text-align: center;
+    font-weight: 600;
+    padding-top: 60px;
+    color: #454545;
+    z-index: 3;
+  }
+  .codeSty {
+    z-index: 1;
+    width: 90vw;
+    height: 90vw;
+  }
+
+}
+
+.info {
+  padding: 30px;
+  box-sizing: border-box;
+  margin-top: 24px;
+  width: 90%;
+  border-radius: 12px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: rgba(98, 98, 98, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.03) 0px 10px 10px -5px;
+
+  .content-item {
+    padding: 12px 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+
+    .field-title {
+      min-width: 160px;
+      color: #787878;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .field-info {
+      text-align: right;
+    }
+  }
+
+}
+

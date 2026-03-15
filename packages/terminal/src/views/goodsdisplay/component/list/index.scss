@@ -1,0 +1,53 @@
+.goodsdisplay-list {
+  padding: 24px;
+  box-sizing: border-box;
+  .active {
+    font-size: 24px;
+    width: 180px;
+    height: 56px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 24px;
+    padding-right: 18px;
+    box-sizing: border-box;
+    color: #666666;
+    font-weight: 400;
+    .icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  .bm-labelTitle{
+    margin-top: 24px;
+    padding-bottom: 18px;
+    .content {
+      padding-top: 18px;
+      .row-item {
+        padding-left: 14px;
+      }
+    }
+  }
+  .bm-labelTitle-title .right .at-icon {
+    font-size: 40px !important;
+  }
+  justify-content: space-between;
+  .left{
+    color: #000;
+    width: 170px;
+    flex-shrink: 0;
+  }
+  .row-item {
+    display: flex;
+  }
+  .spaceBetween{
+    align-items: center;
+    justify-content: space-between;
+    color: #6b6b6b;
+  }
+  .flexEnd{
+    justify-content: flex-end;
+  }
+}

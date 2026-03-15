@@ -1,0 +1,117 @@
+.bm-body {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .container {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+        width: 720rpx;
+        box-sizing: border-box;
+        // margin: 0 3vw 0;
+      .icon-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        border: 1px solid #414040;
+        box-sizing: border-box;
+        border-radius: 10rpx;
+        overflow: hidden;
+        background-color: white;
+        .your-truck-icon-url{
+          width: 100%;
+          height: 600rpx;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          .truck-icon{
+            width: 50%;
+            height: 50%;
+          }
+        }
+        .success-text{
+          width: 100%;
+          height: 200rpx;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .thisProduct {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            .thisProduct-code {
+              font-size: 38rpx;
+              color: #000;
+            }
+            .thisProduct-text {
+              margin-top: 10rpx;
+              font-size: 30rpx;
+              color: #504f4f;
+            }
+          }
+          .gift {
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            .gift-code {
+              font-size: 38rpx;
+              color: #000;
+            }
+            .gift-text {
+              margin-top: 10rpx;
+              font-size: 30rpx;
+              color: #504f4f;
+            }
+          }
+        }
+      }
+      .quantity-btn{
+        width: 100%;
+        height: 200rpx;
+        margin-top: 160rpx;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      .view-result-btn {
+        width: 600rpx;
+        height: 100rpx;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+        // border: 1px solid #414040;
+        border-radius: 20px;
+        // background-color: white;
+        color: #fff;
+        background: linear-gradient(270deg, #fac03d 0%, #ffdd91 35%, #fac03d 100%);
+        cursor: pointer;
+      }
+      .back-home-btn {
+        width: 600rpx;
+        height: 100rpx;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: none;
+        border-radius: 20px;
+        // background-color: #555;
+        background: linear-gradient(270deg, #fac03d 0%, #ffdd91 35%, #fac03d 100%);
+        color: #fff;
+        cursor: pointer;
+      }
+      }
+    }
+}
+  

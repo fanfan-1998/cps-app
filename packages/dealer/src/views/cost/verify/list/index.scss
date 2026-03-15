@@ -1,0 +1,98 @@
+.wallet {
+
+  &-list {
+    padding: 20px 24px;
+  }
+
+  &-list-item {
+    border-radius: $border-radius-md;
+    background-color: $color-white;
+    margin-bottom: 24px;
+    padding: 34px 30px 30px;
+    display: flex;
+
+    &:last-child {
+      margin-bottom: 124px;
+    }
+    // justify-content: ;
+    .content{
+      flex: 1;
+      .title{
+        font-size: 30px;
+        color: $color-text-base;
+        font-weight: bold;
+        margin-bottom: 20px;
+        height:34px;
+        line-height: 34px;
+        border-left: 4px solid #FFBA8E;
+        padding-left: 10px;
+      }
+      .p1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        min-height:50px;
+        // margin-bottom: 10px;
+
+        label {
+          font-size: 28px;
+          text-align: left;
+          font-weight: 500;
+          display: inline-block;
+          color: $color-text-secondary;
+          letter-spacing: 0;
+          font-weight: 400;
+          width: 128px;
+        }
+
+        span {
+          color: $color-brand;
+          font-weight: 500;
+          font-size: 28px;
+          color: #333333;
+          letter-spacing: 0;
+          font-weight: 400;
+          text-align: right;
+          flex: 1;
+          overflow: hidden;
+          word-break: break-all;
+        }
+      }
+
+      .p3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: 28px;
+
+        label, span {
+          font-size: 20px;
+          display: block;
+          color: $color-text-secondary;
+        }
+
+      }      
+    }
+
+  }
+  .radio-box{
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    .radio{
+      width: 32px;
+      height: 32px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: 32px 32px;
+    }
+    .radio-none{
+      background-image: url("../../../../assets/images/radio-none.png");
+    }
+    .radio-checked{
+      background-image: url("../../../../assets/images/radio-checked.png");
+    }
+  }
+}

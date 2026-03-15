@@ -1,0 +1,31 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scan-home {
+  padding: 30px;
+  .menu-list {
+    .menu-item {
+      background: #ffffff;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 20px;
+      border-radius: 8px;
+      color: #464646;
+
+      .menu-left {
+        display: flex;
+        align-items: center;
+        .menu-icon {
+          width: 70px;
+          height: 70px;
+          margin-right: 12px;
+        }
+      }
+      .menu-right {
+        width: 30px;
+        height: 30px;
+      }
+    }
+  }
+}

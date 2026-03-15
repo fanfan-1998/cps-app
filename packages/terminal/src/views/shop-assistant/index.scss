@@ -1,0 +1,132 @@
+.shop-assistant_page{
+  padding: 20px;
+}
+.title{
+  font-size: 24px;
+  font-weight: 600;
+  color: #878787;
+  margin-bottom: 10px;
+}
+.form-button{
+  margin: 20px 50px 50px;
+  background-color: #d23e3e;
+  // padding: 20px 0;
+  color: #fff;
+  border-radius: 6px;
+  text-align: center;
+  letter-spacing: 6px;
+  width: 620rpx;
+  height: 82rpx;
+  background: linear-gradient( 270deg, #FAC03D 0%, #FFDD91 35%, #FAC03D 100%);
+  border-radius: 41rpx;
+  line-height: 82rpx;
+
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 500;
+  font-size: 28rpx;
+  color: #995A00;
+  text-align: center;
+  font-style: normal;
+}
+
+
+.card{
+  border: 1px solid #e4e7ed;
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-bottom: 20px;
+  position: relative;
+  .card-button{
+    position: absolute;
+    // background-color: #d23e3e;
+    // padding: 5px 50px;
+    color: #fff;
+    border-radius: 6px;
+    text-align: center;
+    top: 70px;
+    right: 20px;
+
+    width: 182rpx;
+    height: 64rpx;
+    background: #FFFFFF;
+    border-radius: 32rpx;
+    border: 1rpx solid #222222;
+
+    font-family: PingFangSC, PingFang SC;
+    font-weight: 500;
+    font-size: 26rpx;
+    color: #222222;
+    line-height: 64rpx;
+    text-align: center;
+    font-style: normal;
+  }
+  &.right{
+    .value {
+      text-align: right;
+      //justify-content: flex-end;
+    }
+  }
+  .title{
+    font-weight: 600;
+  }
+  > div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:10px 20px;
+    border-bottom: 1px solid #e4e7ed;
+    font-size: 28px;
+    height: 60px;
+    &:last-child{
+      border-bottom: 0;
+    }
+    .label{
+      width: 180px;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+    .value {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      //flex-grow: 2;
+      color: #8a8a8a;
+
+      .value_button{
+        height: 100%;
+        padding: 0 10px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // background-color: #d23e3e;
+        color: #AF231C;
+        border-radius: 5px;
+        &.disabled{
+          background-color: #c4c4c4;
+        }
+      }
+      .line{
+        height: 100%;
+        background-color: #cccccc;
+        margin: 0 10px;
+        width: 2px;
+      }
+      input{
+        text-align: right;
+      }
+
+    }
+  }
+}
+.list-box{
+  height: 40vh;
+  overflow: auto;
+}
+.card.w66{
+  > div {
+    width: 63%;
+    padding:20px;
+    height: auto;
+  }
+}

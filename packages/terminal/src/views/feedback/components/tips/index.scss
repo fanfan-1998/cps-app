@@ -1,0 +1,29 @@
+.bm-tips {
+  .at-divider__content{
+    background-color: #F8F8F8;
+    color: #333;
+  }
+  position: relative;
+  color: $color-text-base;
+  font-weight: 400;
+  font-size: 28px;
+  &-header {
+    height: 564px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 78px;
+    padding-bottom: 92px;
+    box-sizing: border-box;
+    background: #fff;
+    .image {
+      width: 480px;
+      height: 260px;
+    }
+    .text1 {
+      font-size: 34px;
+      font-weight: 500;
+      padding: 30px 0 16px 0;
+    }
+  }
+}

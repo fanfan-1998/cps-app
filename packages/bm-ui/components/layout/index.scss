@@ -1,0 +1,49 @@
+.bm-layout,
+.bm-body {
+  width: 100%;
+  // height: 100%;
+}
+
+.bm-layout {
+  background-color: $color-bg-base;
+  display: flex;
+  flex-direction: column;
+}
+
+.bm-body  {
+  flex: 1;
+  position: relative;
+}
+
+.bm-layout-theme {
+  background-image: linear-gradient(176deg, #2994ED 0%, #0E5DC3 100%);
+}
+
+.bm-navigationBar {
+  width: 100%;
+  font-size: 36px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  z-index: 10;
+  background: url('../../../terminal//src/assets/images/title.png') no-repeat !important;
+  background-size: cover;
+
+  .navigationBar-box {
+    height: 88px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &-left {
+    width: 100px;
+    text-align: left;
+    position: absolute;
+    left: 10px;
+    display: flex;
+    align-items: center;
+  }
+}

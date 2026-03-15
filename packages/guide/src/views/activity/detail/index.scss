@@ -1,0 +1,183 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.activity-box {
+  background: url($images-base-url + '/bg@1x.png') no-repeat center top #fff;
+  background-size: 100vw;
+  background-attachment: fixed;
+  padding: 44px 33px;
+  .bm-body {
+    height: auto;
+  }
+  .detail-box {
+    background-color: #fff;
+    border-radius: 22px;
+    margin-top: 130px;
+    padding: 0 20px;
+    .title {
+      overflow: hidden;
+      height: 86px;
+      background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transform: translateY(-40px);
+      .title-icon-box {
+        width: 130px;
+        height: 86px;
+        background: url("../../../assets/images/titleIcon@2x.png") no-repeat;
+        background-size: 130px 86px;
+        position: relative;
+        transform: translateX(-2px);
+        .title-icon {
+          display: block;
+          width: 60px;
+          height: 60px;
+          position: absolute;
+          top: 50%;
+          left: 22px;
+          transform: translateY(-30px);
+          background: url($images-base-url + "/icon-activityDetail@2x.png") no-repeat;
+          background-size: 60px 60px;
+        }
+      }
+      .title-text {
+        font-size: 34px;
+        color: #FFFFFF;
+        letter-spacing: 1.31px;
+        font-weight: 500;
+        padding-right: 20px;
+      }
+    }
+    .headImg {
+      img {
+        display: block;
+        width: 100%;
+      }
+      margin-bottom: 10px;
+    }
+    .partake-box {
+      position: relative;
+      height: 50px;
+      .dashed-line {
+        position: absolute;
+        top: 24px;
+      }
+      .partake-text {
+        font-size: 30px;
+        color: #707070;
+        letter-spacing: 0.65px;
+        height: 50px;
+        line-height: 50px;
+        padding: 0 20px;
+        background-color: #fff;
+        position: absolute;
+        top: 0;
+        right: 0;
+        .partake-num {
+          color: #1D5CBF;
+          font-weight: 600;
+        }
+      }
+    }
+    .timeParm {
+      .timeParm-item {
+        display: flex;
+        padding: 5px 0;
+        align-items: center;
+        .time-icon {
+          display: block;
+          width: 30px;
+          height: 30px;
+          background-repeat: no-repeat;
+          background-position: center center;
+          background-size: 30px 30px;
+          margin-right: 5px;
+        }
+        .creatTime {
+          background-image: url("../../../assets/images/icon-activityCreatTime@2x.png");
+        }
+        .dataTime {
+          background-image: url("../../../assets/images/icon-activityTime@2x.png");
+        }
+        .text {
+          font-size: 26px;
+          color: #707070;
+        }
+        .blue-text {
+          color: #4583DB;
+        }
+      }
+    }
+    .line-box {
+      height: 40px;
+      position: relative;
+      .dashed-line {
+        position: absolute;
+        top: 19.5px;
+        width: calc(100% - 40px);
+        left: 20px;
+      }
+      .circle-left,.circle-right {
+        display: block;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        // background-color: red;
+        background: url($images-base-url + '/bg@1x.png') no-repeat;
+        background-size: 100vw;
+        background-attachment: fixed;
+      }
+      .circle-left {left: -40px;}
+      .circle-right {right: -40px;}
+    }
+    .activityInfo {
+      padding: 20px 0 30px;
+      .infoTitle {
+        font-size: 30px;
+        color: #707070;
+        font-weight: 500;
+        margin-bottom: 15px;
+        .infoTitle-icon {
+          display: inline-block;
+          width: 32px;
+          height: 34px;
+          background: url("../../../assets/images/activityExplain@2x.png") no-repeat center center;
+          background-size: 32px 34px;
+          vertical-align: text-bottom;
+          transform: translateY(-3px);
+        }
+      }
+      .infoContent {
+        font-size: 24px;
+        color: #707070;
+        letter-spacing: 2px;
+        padding: 0 48px;
+      }
+    }
+    .dashed-line {
+      display: block;
+      width: 100%;
+      height: 1px;
+      border-top: 1px dashed #707070;
+    }
+  }
+  .addActivity {
+    position: fixed;
+    bottom: 30px;
+    left: 43px;
+    .addActivityBtn {
+      width: calc(100vw - 86px);
+      height: 80px;
+      background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+      border-radius: 61.5px;
+      text-align: center;
+      line-height: 80px;
+      color: #fff;
+      font-size: 32px;
+      letter-spacing: 9px;
+    }
+  }
+}

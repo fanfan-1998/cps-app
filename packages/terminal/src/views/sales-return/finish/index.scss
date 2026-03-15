@@ -1,0 +1,31 @@
+.sales-return-detail{
+  padding: 20px;
+  .sales-return-detail_card{
+    padding: 30px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    font-size: 28px;
+    background-color: #fff;
+    >div{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+    }
+  }
+
+  .title{
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 28px;
+    margin: 40px 0;
+  }
+  .button-sxg{
+    width: 70%;
+    height: 80px;
+  }
+}
+

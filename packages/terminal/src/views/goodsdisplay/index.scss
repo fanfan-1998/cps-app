@@ -1,0 +1,38 @@
+.goodsdisplay-wrapper {
+    // padding-top: 264px !important;
+    .taro-scroll-view__scroll-y {
+        height:  calc(100vh - 264px) !important;
+    }
+    .at-tabs__item-underline {
+        left: 29.5%;
+        width: 41%;
+    }
+    .at-tabs__header {
+      position: sticky;
+      top: 0;
+    }
+    // .bm-filter-wrap {
+    //     display: none;
+    // }
+    .bm-filter {
+        display: none;
+    }
+    .goodsdisplay-header {
+        height: 100%;
+        width: 100%;
+        font-size: 28px;
+        // position: fixed;
+        // top: 176px;
+    }
+    .bm-loading {
+        position: relative;
+        margin-top: 10px;
+    }
+}
+.tab-content {
+    height: 100vh;
+}
+.at-tabs__item-underline{
+    background: linear-gradient( 143deg, #F6C86C 0%, #E6443C 100%) !important;
+    border-radius: 2rpx;
+ }

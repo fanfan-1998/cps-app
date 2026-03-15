@@ -1,0 +1,29 @@
+.forgotpassword-box {
+  height: 100%;
+  .bm-form {
+    padding: 0;
+  }
+}
+.forgotpassword {
+  padding: 24px;
+  background: #fafafa;
+  box-sizing: border-box;
+  height: 100%;
+  .fp-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    .form-item-label {
+      display: none;
+    }
+    .footer {
+      width: 100%;
+      text-align: center;
+      margin-bottom: 168px;
+    }
+  }
+  .bm-labelTitle {
+    padding-bottom: 70px;
+  }
+}

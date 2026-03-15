@@ -1,0 +1,22 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+.turntable-wrapper {
+  .turntable {
+    position: relative;
+    width: 100%;
+    height: calc(1.92 * 100vw);
+    background-image: url($images-base-url + "/turntable-bg.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+    .lucky-wheel {
+      padding-top: 60vw;
+    }
+    
+    .balance-time {
+      position: absolute;
+      bottom: 10vw;
+      width: 100%;
+      text-align: center;
+    }
+  }
+}

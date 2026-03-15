@@ -1,0 +1,24 @@
+.bm-layout {
+  
+  .logout {
+    background:#F8F8F8;
+    padding: 42px 24px 62px;
+
+    .at-button {
+      background: #fff;
+      border-radius: 54px;
+      border: none;
+      font-size: 34px;
+      color: $color-text-base;
+    }
+  }
+}
+.bm-layout-mall {
+  background: url('../../assets/images/index/bg-mall@2x.png') no-repeat top;
+  background-size: 100%;
+  .taro-scroll-view__scroll-y {
+    height: calc(100% - 190px) !important;
+  }
+}
+
+

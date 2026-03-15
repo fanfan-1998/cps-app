@@ -1,0 +1,205 @@
+// 0.5px边线
+.bm-line-solid::after {
+  content: "";
+  position: absolute;
+  -webkit-transform-origin: center;
+  -ms-transform-origin: center;
+  transform-origin: center;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  pointer-events: none;
+  top: auto;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  -webkit-transform: scaleY(0.5);
+  -ms-transform: scaleY(0.5);
+  transform: scaleY(0.5);
+  border-bottom: 1px solid #cccccc;
+}
+.bm-form {
+  .bm-labelTitle {
+    margin-bottom: 24px;
+  }
+  .form-item {
+    &-label {
+      padding-left: 8px;
+    }
+    &-control {
+      margin: 21px 0 40px 0;
+      color: $color-text-base;
+      font-size: 30px;
+      &-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      &-input {
+        flex: 1;
+        background: #fafafa;
+        border-radius: 8px;
+        padding: 20px 20px 20px 20px;
+        // width: 100%;
+        box-sizing: border-box;
+      }
+      &-radio {
+        background: initial;
+        .at-checkbox__option-wrap {
+          padding: 0;
+        }
+      }
+      &-delete {
+        .icon {
+          width: 24px;
+          height: 24px;
+          margin-left: 30px;
+        }
+      }
+
+      &-label {
+        width: 26%;
+      }
+      .form-item-control-flex {
+        // 下拉框
+        .picker {
+          display: flex;
+          align-items: center;
+          .picker-item {
+            width: 100%;
+          }
+          .picker-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            &-placeholder {
+              color: $color-text-placeholder;
+            }
+            &-icon {
+              font-size: 28px;
+              color: #0E5DC3;
+            }
+          }
+        }
+      }
+    }
+
+    &-explain {
+      font-size: 24px;
+      margin-top: 10px;
+      padding-left: 38px;
+    }
+    &-explain-error {
+      color: $color-error;
+    }
+    &-explain-default {
+      color: $color-text-secondary;
+    }
+  }
+  // list列表样式
+  .bm-list {
+    margin-top: 24px;
+    font-size: 30px;
+    &-item {
+      position: relative;
+      .form-item-control {
+        margin: 0;
+        &-box {
+          height: 120px;
+          display: flex;
+          align-items: center;
+          .left,
+          .right {
+            display: flex;
+            align-items: center;
+          }
+          .left {
+            width: 38px;
+            height: 100%;
+            margin-right: 28px;
+            .icon {
+              width: 38px;
+              height: 38px;
+            }
+            .bm-icon {
+              font-size: 32px !important;
+            }
+          }
+          .right {
+            flex: 1;
+            height: 100%;
+            position: relative;
+            .box {
+              width: 100%;
+              display: flex;
+              align-items: center;
+              .control,
+              .picker {
+                flex: 1;
+              }
+              // 下拉框
+              .picker {
+                div,
+                .picker-item {
+                  width: 100%;
+                }
+                .picker-item {
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  &-placeholder {
+                    color: $color-text-placeholder;
+                  }
+                  &-value {
+                    line-height: 42px;
+                  }
+                  &-icon {
+                    width: 28px;
+                    height: 28px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    // &-item:last-child {
+    //   .bm-line-solid::after {
+    //     content: none;
+    //   }
+    // }
+  }
+}
+.form-item-required::before {
+  display: inline-block;
+  color: $color-error;
+  font-size: 30px;
+  font-family: SimSun, sans-serif;
+  line-height: 1;
+  content: "*";
+}
+// 底部按钮
+.bm-button {
+  display: inline-block;
+  width: 642px;
+  height: 88px;
+  line-height: 88px;
+  text-align: center;
+  color: $color-text-secondary;
+  background: #ececec;
+  border-radius: 44px;
+  font-size: 34px;
+  &-linear {
+    background-image: linear-gradient(90deg, #2893ec 0%, #0b67c7 100%);
+    color: #fff;
+  }
+}
+
+// 底部弹窗
+.weui-picker__action {
+  color: $color-brand;
+}
+// input-placeholder颜色
+input::-webkit-input-placeholder {
+  color: $color-text-placeholder;
+}

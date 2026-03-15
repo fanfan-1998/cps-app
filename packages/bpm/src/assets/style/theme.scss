@@ -1,0 +1,85 @@
+@import "./default.scss";
+// form表单样式
+@import "./form.scss";
+// 按需引入UI库样式文件
+@import "~taro-ui-vue/src/style/components/button.scss";
+@import "~taro-ui-vue/src/style/components/loading.scss";
+@import "~taro-ui-vue/src/style/components/icon.scss";
+@import "~taro-ui-vue/src/style/components/action-sheet.scss";
+@import "~taro-ui-vue/src/style/components/tabs.scss";
+@import "~taro-ui-vue/src/style/components/tag.scss";
+@import "~taro-ui-vue/src/style/components/image-picker.scss";
+@import "~taro-ui-vue/src/style/components/toast.scss";
+@import "~taro-ui-vue/src/style/components/modal.scss";
+@import "~taro-ui-vue/src/style/components/load-more.scss";
+@import "~taro-ui-vue/src/style/components/divider.scss";
+@import "~taro-ui-vue/src/style/components/activity-indicator.scss";
+@import "~taro-ui-vue/src/style/components/input.scss";
+@import "~taro-ui-vue/src/style/components/calendar.scss";
+@import "~taro-ui-vue/src/style/components/textarea.scss";
+@import "~taro-ui-vue/src/style/components/drawer.scss";
+@import "~taro-ui-vue/src/style/components/curtain.scss";
+@import "~taro-ui-vue/src/style/components/message.scss";
+
+/**  at-action-sheet */
+
+.at-action-sheet__container {
+  border-radius: 16px 16px 0px 0px;
+}
+
+.at-action-sheet__item:not(:last-child){
+  border-bottom: 1px solid #ECEEF7;
+  color: $color-text-base;
+}
+
+/** tabs */
+
+.at-tabs {
+
+  font-size: 28px;
+  // overflow: initial;
+  &__item--active {
+    font-weight: 500;
+  }
+
+  &__item-underline {
+    height: 4px;
+    // background-image: linear-gradient(90deg, #0E5DC3 0%, rgba(20,121,205,0.00) 83%);
+    border-radius: 2px;
+    bottom: 14px;
+    left: 38.5%;
+    width: 23%;
+    // background-color: initial;
+    background-color: #2e7afb;
+  }
+}
+
+
+/** at-load-more */
+.at-load-more {
+  .at-button--full {
+    border:none;
+    color: $color-brand;
+  }
+}
+
+/** 不同状态颜色 */
+.bm-color-default {
+ color: $color-text-secondary;
+}
+.bm-color-base {
+  color: $color-brand;
+}
+.bm-color-orange {
+  color: $color-warning;
+}
+.bm-color-green {
+  color: $color-success;
+}
+.bm-color-red {
+  color: $color-error;
+}
+.bm-color-blue {
+  color: $color-brand;
+}
+

@@ -1,0 +1,104 @@
+$hd: 2;
+
+/* The Color of O2Team Brand */
+$color-brand: #2e7afb;
+$color-brand-light: #89acee;
+$color-brand-dark: #4e73ba;
+
+/* Color */
+$color-success: #13CE66;
+$color-error: #F66046;
+$color-warning: #FFC82C;
+$color-info: $color-brand;
+
+/* Text Color */
+$color-text-base: #333; // 文字的基本色
+$color-text-base-inverse: #FFF; // 反色
+$color-text-secondary: #999999; // 辅助色
+$color-text-placeholder: #999999;
+$color-text-disabled: #999999;
+$color-text-title: #333; // 文章标题
+$color-text-paragraph: #999999; // 文章段落
+
+/* Link */
+$color-link: $color-brand;
+$color-link-hover: #2893EC;
+$color-link-active: $color-brand;
+$color-link-disabled: #ECECEC;
+
+/* 背景色 */
+$color-bg: #FFF;
+$color-bg-base: #F8F8F8;
+$color-bg-light: #ECF5FD;
+$color-bg-lighter: tint($color-bg-light, 50%);
+$color-bg-grey: #F8F8F8;
+
+/* 边框颜色 */
+$color-border-base: #D2D2D2;
+$color-border-split: tint($color-border-base, 20%); // 分割线
+$color-border-light: tint($color-border-base, 30%);
+$color-border-lighter: tint($color-border-base, 50%);
+$color-border-lightest: tint($color-border-base, 80%);
+$color-border-grey: #CCC;
+
+/* 图标颜色 */
+$color-icon-base: #666;
+$color-white: #FFF;
+
+/* Border Radius */
+$border-radius-sm: 2px * $hd;
+$border-radius-md: 4px * $hd;
+$border-radius-lg: 6px * $hd;
+$border-radius-circle: 50%;
+
+/* 透明度 */
+$opacity-active: 0.6; // Button 等组件点击态额透明度
+$opacity-disabled: 0.3; // Button 等组件禁用态的透明度
+
+/* Font */
+$font-size-xs: 10px * $hd; // 非常用字号，用于标签
+$font-size-sm: 12px * $hd; // 用于辅助信息
+$font-size-base: 14px * $hd; // 常用字号
+$font-size-lg: 16px * $hd; // 常规标题
+$font-size-xl: 18px * $hd; // 大标题
+$font-size-xxl: 20px * $hd; // 用于大号的数字
+
+/* Line Height */
+$line-height-base: 1; // 单行
+$line-height-en: 1.3; // 英文多行
+$line-height-zh: 1.5; // 中文多行
+
+/* 水平间距 */
+$spacing-h-sm: 5px * $hd;
+$spacing-h-md: 8px * $hd;
+$spacing-h-lg: 12px * $hd;
+$spacing-h-xl: 16px * $hd;
+
+/* 垂直间距 */
+$spacing-v-xs: 3px * $hd;
+$spacing-v-sm: 6px * $hd;
+$spacing-v-md: 9px * $hd;
+$spacing-v-lg: 12px * $hd;
+$spacing-v-xl: 15px * $hd;
+
+/* 图标尺寸 */
+$icon-size-sm: 18px * $hd;
+$icon-size-md: 22px * $hd;
+$icon-size-lg: 36px * $hd;
+
+
+/* tabs */
+
+$at-tabs-color: #666;
+$at-tabs-font-size: 28px;
+
+/* 单选按钮 */
+$bm-radio-button-height: 92px;
+$bm-radio-button-height-sm: 56px;
+$bm-radio-button-color: $color-brand;
+$bm-radio-button-border-color-primary: $color-brand;
+$bm-radio-button-border-color-secondary: $color-brand;
+$bm-radio-button-bg: $color-brand;
+
+/* 字体库 */
+$bm-icon-font-size: 28px;

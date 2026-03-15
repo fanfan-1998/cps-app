@@ -1,0 +1,26 @@
+.table-com{
+  
+    .label{
+        font-size: 30px;
+    }
+    thead{
+        background: rgba(46,123,255,0.04);
+        height: 68px;
+    }
+    th{
+        font-size: 24px;
+        color: #333333;
+        letter-spacing: 0;
+        font-weight: 500;
+    }
+    td{
+        border-bottom: 1px solid #f3f3f3;
+        padding: 20px 0;
+    }
+    
+    .td-font{
+        font-size: 24px;
+        color: #333;
+    }
+
+}

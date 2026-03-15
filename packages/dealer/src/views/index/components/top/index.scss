@@ -1,0 +1,65 @@
+.layout-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 26px;
+  position: relative;
+
+  .switch-button {
+    position: absolute;
+    left: -30px;
+    top: 20px;
+    background: #ffcd9d;
+    border-radius: 0 50px 50px 0;
+    padding: 4px 20px 4px 14px;
+    font-size: 26px;
+    color: #285FB9;
+  }
+
+  .user-box {
+    margin-top: 90px;
+    display: flex;
+    .headImg {
+      display: block;
+      width: 106px;
+      height: 106px;
+      background: url(../../../../assets/images/userImg@2x.png) no-repeat center center;
+      background-size: cover;
+    }
+    .user-info {
+      width: 380px;
+      color: #fff;
+      margin-left: 25px;
+      .user-info-title{
+        font-size: 36px;
+        letter-spacing: 0.8px;
+        font-weight: 600;
+      }
+      .user-info-local {
+        margin-top: 8px;
+      }
+    }
+  }
+  .personal-btn {
+    display: block;
+    padding: 0 14px 0 13px;
+    height: 45px;
+    line-height: 45px;
+    background-image: linear-gradient(143deg, #FFFFFF 0%, #CFDDFF 100%);
+    color: #285FB9;
+    border-top-left-radius: 45px;
+    border-bottom-left-radius: 45px;
+    transform: translateX(30px);
+  }
+  .icon {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    vertical-align: text-bottom;
+  }
+  .icon-local { background-image: url(../../../../assets/images/icon-loacl@2x.png);}
+  .icon-personal {background-image: url(../../../../assets/images/icon-personal@2x.png);}
+}

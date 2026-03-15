@@ -1,0 +1,9 @@
+{
+  "name": "bpm_process",
+  "version": "1.0.0",
+  "port":"8145",
+  "host": "localhost",
+  "proxy": "http://116.63.156.134:8101",
+  "appType": 1,
+  "external": false
+}

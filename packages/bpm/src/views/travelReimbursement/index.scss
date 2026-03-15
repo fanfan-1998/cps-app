@@ -1,0 +1,53 @@
+.sfa-leave-wrap{
+  padding: 30px;
+
+  .sfa-leave-content{
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    .form-title {
+      font-weight: 600;
+      font-size: 34px;
+      padding-left: 10px;
+      border-left: 6px solid #0778FF;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+    .form-cell + .form-cell {
+      border-top: 2px solid #eae4e4;
+    }
+    // .form_item,.form-userName {
+    //   display: flex;
+    //   align-items: center;
+    // }
+    .at-input {
+      padding: 16px 0;
+      margin-left: 0;
+    }
+    .at-input__title {
+      width: 220px;
+      font-size: 28px;
+    }
+    .weui-input ,.taro-textarea{
+      font-size: 28px;
+    }
+    .form-cell-title {
+      font-size: 28px;
+      color: #333;
+      padding-top: 16px;
+      line-height: 1.5;
+    }
+
+    .at-image-picker__choose-btn {
+      border: 2px solid #d6e4ef;
+    }
+    .submit-btn {
+      margin-top: 40px;
+    }
+
+
+  }
+
+
+}

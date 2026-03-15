@@ -1,0 +1,68 @@
+.leave-wrapper {
+  position: relative;
+  margin-bottom: 30px;
+  padding: 40px 35px;
+  background: #fff;
+  font-size: 30px;
+  border-radius: 8px;
+  .item-public {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  .item-public:nth-last-of-type(1){
+      margin-bottom: 0;
+  }
+  .item-title {
+    justify-content: space-between;
+
+    .public-title {
+      font-size: 30px;
+      color: #333333;
+      letter-spacing: 0;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+
+      .title-border {
+        width: 4px;
+        height: 34px;
+        background: #0778FF;
+        display: inline-block;
+        margin-right: 15px;
+      }
+    }
+
+    .one-status {
+      background: rgba(246, 96, 70, .1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      font-size: 18px;
+      color: #F66046;
+      padding: 3px 15px;
+      letter-spacing: 0;
+      text-align: right;
+      font-weight: 400;
+    }
+  }
+
+  .public-label {
+    min-width: 160px;
+    font-size: 28px;
+    color: #999999;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+
+  .public-value {
+    font-size: 28px;
+    color: #333333;
+    letter-spacing: 0;
+    text-align: right;
+    font-weight: 400;
+    position: absolute;
+    right: 35px;
+  }
+}

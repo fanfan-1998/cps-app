@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>选择2@1x</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="8终端清单" transform="translate(-54.000000, -328.000000)">
+            <g id="编组-3" transform="translate(24.000000, 200.000000)">
+                <g id="选择2" transform="translate(30.000000, 128.000000)">
+                    <circle id="椭圆形" fill="#0E5DC3" cx="18" cy="18" r="18"></circle>
+                    <path d="M17.0587778,22.4156667 C17.0587778,22.4156667 21.6827778,13.5057778 27,10 C26.3464444,11.6792222 26.5806667,14.8261111 27,16.5015556 C24.4084444,17.0965556 19.0723333,23.7473333 17.3458889,27 C15.3382265,24.458897 12.8400807,22.3474531 10,20.7912222 L12.805,18.1127778 L17.0587778,22.4156667 Z" id="路径" fill="#FFFFFF" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

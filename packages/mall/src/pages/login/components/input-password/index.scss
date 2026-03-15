@@ -1,0 +1,15 @@
+@import '../input-code/index.scss';
+.input-password {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .password {
+    flex: 1;
+  }
+  .eye-icon {
+    margin-right: 38px;
+    color: $color-text-secondary;
+    width: 40px;
+    height: 40px;
+  }
+}

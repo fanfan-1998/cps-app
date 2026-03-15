@@ -1,0 +1,161 @@
+/* 引入原有消费记录相关样式，移除无关样式 */
+$gray-light: #f0f2f5;
+$gray-dark: #666666;
+
+.tab-content {
+    background-color: #f9f9f9;
+}
+
+.page-center-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 20px 10px 20px;
+    margin: 0 24px 24px 24px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.page-center-card:first-child {
+    margin-top: 24px;
+}
+
+.card-product-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.card-product-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.card-wrapper {
+    width: 100%;
+    padding: 16px;
+    background: #fff;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.card-header {
+    margin-bottom: 12px;
+}
+
+.card-subtitle {
+    margin-top: 8px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #666;
+    justify-content: space-between;
+}
+
+.order-type,
+.order-time {
+    white-space: nowrap;
+    font-size: 24px;
+}
+
+.card-price-size {
+    margin-top: 12px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-list {
+    display: flex;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+.product-item {
+    min-width: 70%;
+    text-align: left;
+    background-color: #f3f3f3;
+    border-radius: 20px;
+    padding: 20px 20px;
+}
+
+.product-name {
+    height: 65px;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 4px;
+    line-height: 65px;
+    overflow: hidden;
+}
+
+.gift-tag {
+    display: inline-block;
+    font-size: 20px;
+    color: #ff4d4f;
+    background-color: #fff1f0;
+    border-radius: 8px;
+    padding: 0 8px;
+    margin-right: 10px;
+    height: 32px;
+    line-height: 32px;
+    vertical-align: middle;
+    border: 1px solid #ff4d4f;
+}
+
+.product-price {
+    color: #ff4d4f;
+    font-weight: 500;
+    margin-bottom: 4px;
+    font-size: 24px;
+}
+
+.size {
+    font-size: 24px;
+    color: #666;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+/* 空状态、加载中样式 */
+.empty-tip,
+.loading-tip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.empty-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 16px;
+}
+
+.loading-icon {
+    width: 20px;
+    height: 20px;
+    margin-bottom: 8px;
+    animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.empty-text,
+.loading-tip text {
+    font-size: 28px;
+    color: #999;
+}
+
+.loading-tip {
+    padding: 20px 0;
+}

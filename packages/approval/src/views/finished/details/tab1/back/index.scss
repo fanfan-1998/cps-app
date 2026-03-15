@@ -1,0 +1,27 @@
+.self-items{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    .self-item{
+      width: 360px;
+      height: 78px;
+      background: #FFFFFF;
+      border: 1px solid #999999;
+      border-radius: 8px;
+      margin-bottom: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: #333333;
+      letter-spacing: 0.88px;
+      text-align: center;
+      font-weight: 400;
+    }
+    .slef-active{
+      background: #2E7BFF;
+      color: #ffffff;
+      border: 1px solid #2E7BFF;
+    }
+  }

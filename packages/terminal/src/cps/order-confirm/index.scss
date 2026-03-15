@@ -1,0 +1,146 @@
+.order-confirm_page{
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  .user-info_box{
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    flex-shrink: 0;
+    .user-info_item{
+      display: flex;
+      align-items: flex-start;
+      font-size: 28px;
+      padding: 16px 0;
+      .copy_box{
+        width: 40px;
+        height: 40px;
+        margin-left: 20px;
+      }
+      &.title{
+        font-weight: 600;
+        img{
+          width: 50px;
+          height: 50px;
+          margin-right: 10px;
+        }
+      }
+      .label{
+        letter-spacing: 4px;
+        flex-shrink: 0;
+        margin-right: 10rpx;
+        color: #777;
+      }
+      .notHave {
+        color: #aaa;
+      }
+    }
+  }
+  .order-info_box{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 2;
+    height: 0;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    .product_code{
+      background-color: #357752;
+      color: #fff;
+      border-radius: 10px;
+      padding:0 10px;
+      width: max-content ;
+      margin-left: 8px;
+    }
+    .order-info_title{
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      font-size: 28px;
+      flex-shrink: 0;
+      img{
+        width: 50px;
+        height: 50px;
+        margin-right: 10px;
+      }
+    }
+    .order_goods_content{
+      flex-grow: 2;
+      overflow: auto;
+    }
+
+    .goods_box{
+      display: flex;
+      padding: 20px 0;
+      border-bottom: 1px solid #eeeeee;
+      font-size: 28px;
+      &:last-child{
+        border: none;
+      }
+      .goods_box_right{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        flex-grow: 2;
+        color: #333333;
+        .title{
+          color: #ea7b0b;
+          font-weight: 600;
+          font-size: 28px;
+        }
+        .goods_code{
+          margin-bottom: 10px;
+        }
+        div{
+          display: flex;
+          align-items: center;
+          font-size: 26px;
+        }
+        .number_box{
+          display: flex;
+          justify-content: flex-end;
+          .number_text{
+            color: #ea7b0b;
+            font-weight: 600;
+            font-size: 30px;
+            padding-right: 6px;
+          }
+        }
+      }
+
+      img{
+        width: 150px;
+        height: 150px;
+        flex-shrink: 0;
+        margin-right: 20px;
+        border-radius: 16rpx;
+        background-color: #fbe9d1;
+        background-image: url('../../assets/images/product-default.png');
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+      }
+    }
+
+
+  }
+.at-input-picker{
+  width: 100%;
+}
+  .button-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .button-sxg{
+      flex-shrink: 0;
+      width: 47%;
+      margin-right: 6%;
+      &:last-child{
+        flex-grow: 2;
+        margin-right: 0;
+      }
+    }
+  }
+}

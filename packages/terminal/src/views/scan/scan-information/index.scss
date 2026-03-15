@@ -1,0 +1,153 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scan-view {
+  margin-top: 200px;
+  margin-left: calc(50% - 200px);
+  width: 50%;
+  height: 50vw;
+  background: linear-gradient(to left, #2893ec, #2893ec) left top no-repeat,
+    linear-gradient(to bottom, #2893ec, #2893ec) left top no-repeat,
+    linear-gradient(to left, #2893ec, #2893ec) right top no-repeat,
+    linear-gradient(to bottom, #2893ec, #2893ec) right top no-repeat,
+    linear-gradient(to left, #2893ec, #2893ec) left bottom no-repeat,
+    linear-gradient(to bottom, #2893ec, #2893ec) left bottom no-repeat,
+    linear-gradient(to left, #2893ec, #2893ec) right bottom no-repeat,
+    linear-gradient(to left, #2893ec, #2893ec) right bottom no-repeat;
+  background-size: 6px 90px, 90px 6px, 6px 90px, 90px 6px;
+  text-align: center;
+  line-height: 50vw;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.scan-view-info {
+  font-size: 24px;
+  color: rgb(156, 156, 156);
+  text-align: center;
+  margin-top: 30px;
+}
+
+.scan-info {
+  display: flex;
+  margin: 100px auto 0;
+  width: 90%;
+  height: 300px;
+  background-color: rgb(255, 255, 255);
+  box-shadow: rgba(98, 98, 98, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.03) 0px 10px 10px -5px;
+  border-radius: 12px;
+  justify-content: space-around;
+  align-items: center;
+
+  .unit-number {
+    display: flex;
+    align-items: center;
+    padding: 12px 24px;
+    box-sizing: border-box;
+    width: 42%;
+    justify-content: center;
+
+    .red-info {
+      display: flex;
+      color: #ee3f4d;
+      font-weight: bold;
+      font-size: 48px;
+      align-items: flex-end;
+
+      .defult-info {
+        color: black;
+        font-size: 42px;
+
+      }
+    }
+  }
+
+  .scan-rebate {
+    padding: 0 24px;
+    box-sizing: border-box;
+    width: 50%;
+    // height: 80%;
+    // margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    // 左边框加条线
+    border-left: 1px solid #e5e5e5;
+
+    .item {
+      font-family: PingFangSC-Medium;
+      margin-bottom: 20px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      color: #555555;
+      font-weight: 600;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .item-icon {
+    display: flex;
+    align-items: center;
+    color: #777777;
+    font-weight: 500;
+  }
+
+  .integral,
+  .red-packet,
+  .cost,
+  .coupon {
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-right: 20px;
+    // margin-bottom: 20px;
+  }
+
+  .integral {
+    background-image: url($images-base-url + "/integral.png");
+  }
+
+  .red-packet {
+    background-image: url($images-base-url + "/red-packet.png");
+  }
+
+  .cost {
+    background-image: url($images-base-url + "/expense.png");
+  }
+
+}
+
+
+.buttom-box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  display: flex;
+  // 盒子上方显示一点外阴影
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  // box-shadow: 0px -1px 1px 2px rgba(0, 0, 0, 0.1);
+
+  .buttom {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .left {
+    color: #285fb9;
+  }
+
+  .right {
+    background-image: linear-gradient(90deg, #2893ec 0%, #0b67c7 100%);
+    color: #fff;
+    color: white;
+  }
+}

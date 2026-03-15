@@ -1,0 +1,248 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.switch-button {
+  position: absolute;
+  left: -30px;
+  top: 20px;
+  background: #ffcd9d;
+  border-radius: 0 50px 50px 0;
+  padding: 4px 20px 4px 14px;
+  font-size: 26px;
+  color: #285FB9;
+}
+
+.layout-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 26px;
+  position: relative;
+  //margin-top: 90px;
+  height: 20vh;
+  background: radial-gradient(115vw 40vw at 50vw 0, #0E5DC3 79%, #dedede 79%);
+  color: #fff;
+  .right-link {
+    padding-left: 29px;
+    background-color: #8a8a8a;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    border-bottom-left-radius: 23px;
+    border-top-left-radius: 23px;
+    position: absolute;
+    color: #fff;
+    right: 0;
+    bottom: 50px;
+    .icon-arrow {
+      display: inline-block;
+      width: 28px;
+      height: 27px;
+      background: url($images-base-url + '/arrow-right@2x.png') no-repeat center center;
+      background-size: cover;
+      vertical-align: text-top;
+      transform: translateY(2px);
+    }
+  }
+  .flex {
+    display: flex;
+    align-items: center;
+  }
+
+  .layout-top-center {
+    margin-left: 10vw;
+  }
+
+  .user-box{
+    margin:10px 20px;
+    .headImg {
+      display: block;
+      width: 40px;
+      height: 40px;
+      background: url($images-base-url + '/userImg@2x.png') no-repeat center center;
+      background-size: cover;
+    }
+    .title{
+      margin-left: 10px;
+    }
+  }
+  .terminal-box {
+    margin-top: 20px;
+
+    .headImg {
+      display: block;
+      width: 80px;
+      height: 80px;
+      background: url('../../../../assets/images/register/store@2x.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    .terminal-info {
+      width: 380px;
+      // color: #fff;
+      margin-left: 25px;
+
+
+      // 临时对齐
+      display: flex;
+      align-items: center;
+
+      .terminal-info-title {
+        font-size: 36px;
+        letter-spacing: 0.8px;
+        font-weight: 600;
+      }
+
+      .terminal-info-local {
+        margin: 10px 0;
+      }
+    }
+  }
+
+  .personal-btn {
+    display: block;
+    width: 80px;
+    height: 90px;
+    position: relative;
+  }
+
+  .icon {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    vertical-align: text-bottom;
+  }
+
+  .icon-local {
+    background-image: url($images-base-url + '/icon-loacl@2x.png');
+  }
+
+  .icon-personal {
+    width: 90px;
+    height: 90px;
+    background-image: url($images-base-url + '/shezhi-4.png');
+  }
+
+  .option-view {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    position: absolute;
+    top: 76px;
+    width: 180px;
+    text-align: center;
+    right: 0;
+    z-index: 999;
+    box-shadow: 0 0 10px rgba($color: #000000, $alpha: 0.1);
+
+    .option-item {
+      border-bottom: 1px solid #ebebeb;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      color: #656565;
+
+      &:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
+.terminal-list-area {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba($color: #000000, $alpha: 0.3);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .code-container {
+    width: 80vw;
+    height: 600px;
+    background-color: #ffffff;
+    border-radius: 26px;
+    position: relative;
+
+    .header {
+      width: 100%;
+      height: 48px;
+      font-size: 34px;
+      font-weight: 500;
+      color: #333333;
+      padding: 36px 0;
+      text-align: center;
+    }
+
+    .list {
+      height: 330px;
+      overflow-y: auto;
+      box-sizing: border-box;
+      padding: 0 30px;
+
+      .terminal-item {
+        height: 100px;
+        background: #F6F6F6;
+        display: flex;
+        font-size: 30px;
+        color: #999999;
+        align-items: center;
+        border-radius: 20px;
+        padding: 0 80px 0 40px;
+        position: relative;
+        margin-bottom: 10px;
+
+        .icon-check {
+          position: absolute;
+          right: 40px;
+          top: 50%;
+          margin-top: -18px;
+          width: 36px;
+          height: 36px;
+          background: url($images-base-url + '/select2@2x.png') no-repeat;
+          background-size: contain;
+        }
+      }
+
+      .terminal-item-selected {
+        background: rgba(62, 159, 250, 0.08);
+        color: #0b67c7;
+      }
+    }
+
+    .footer {
+      width: 100%;
+      border-top: 1px solid #E2E2E2;
+      padding-top: 30px;
+
+      .button {
+        margin: 0 auto;
+        text-align: center;
+        width: 340px;
+        height: 88px;
+        // background: linear-gradient(111deg, #FF7A70 0%, #E44231 100%);
+        border-radius: 44px;
+        line-height: 88px;
+        color: #FFFFFF;
+        font-size: 32 rpx;
+      }
+    }
+
+    .close {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      bottom: -15vw;
+      left: 50%;
+      margin-left: -30px;
+      background: url($images-base-url + '/qiaqia/close.png') no-repeat center center;
+      background-size: contain;
+    }
+  }
+}

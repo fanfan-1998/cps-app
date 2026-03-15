@@ -1,0 +1,345 @@
+{
+  "id": "2720747",
+  "name": "渠道分利H5",
+  "font_family": "iconfont",
+  "css_prefix_text": "bm-",
+  "description": "渠道分利产品",
+  "glyphs": [
+    {
+      "icon_id": "26236823",
+      "name": "门店@1x",
+      "font_class": "a-mendian1x",
+      "unicode": "e638",
+      "unicode_decimal": 58936
+    },
+    {
+      "icon_id": "25091718",
+      "name": "地区",
+      "font_class": "diqu",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "24353829",
+      "name": "地址-兑换确认@1x",
+      "font_class": "a-dizhi-duihuanqueren1x",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "24353830",
+      "name": "编辑@1x",
+      "font_class": "a-bianji1x",
+      "unicode": "e62d",
+      "unicode_decimal": 58925
+    },
+    {
+      "icon_id": "24353831",
+      "name": "关闭弹窗@1x",
+      "font_class": "a-guanbidanchuang1x",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    },
+    {
+      "icon_id": "24353832",
+      "name": "加入购物车@1x",
+      "font_class": "a-jiarugouwuche1x",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "24353833",
+      "name": "减@1x",
+      "font_class": "a-jian1x",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "24353834",
+      "name": "选择-选中@1x",
+      "font_class": "a-xuanze-xuanzhong1x",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "24353835",
+      "name": "定位地址@1x",
+      "font_class": "a-dingweidizhi1x",
+      "unicode": "e632",
+      "unicode_decimal": 58930
+    },
+    {
+      "icon_id": "24353836",
+      "name": "选择-选中-购物车@1x",
+      "font_class": "a-xuanze-xuanzhong-gouwuche1x",
+      "unicode": "e633",
+      "unicode_decimal": 58931
+    },
+    {
+      "icon_id": "24353837",
+      "name": "删除@1x",
+      "font_class": "a-shanchu1x",
+      "unicode": "e634",
+      "unicode_decimal": 58932
+    },
+    {
+      "icon_id": "24353838",
+      "name": "选择是否设为默认@1x",
+      "font_class": "a-xuanzeshifousheweimoren1x",
+      "unicode": "e635",
+      "unicode_decimal": 58933
+    },
+    {
+      "icon_id": "24353839",
+      "name": "加@1x",
+      "font_class": "a-jia1x",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "24233994",
+      "name": "手动录入码@1x",
+      "font_class": "a-shoudongluruma1x",
+      "unicode": "e62b",
+      "unicode_decimal": 58923
+    },
+    {
+      "icon_id": "23935286",
+      "name": "红包@1x",
+      "font_class": "a-hongbao",
+      "unicode": "e62a",
+      "unicode_decimal": 58922
+    },
+    {
+      "icon_id": "23935284",
+      "name": "查看服务合同@1x",
+      "font_class": "a-chakanfuwuhetong1x",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "23829087",
+      "name": "向左箭头@1x",
+      "font_class": "left-line",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "23798627",
+      "name": "向右箭头",
+      "font_class": "right-line",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "23544371",
+      "name": "上传图片@1x",
+      "font_class": "a-shangchuantupian1x",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "23505176",
+      "name": "门店icon@1x",
+      "font_class": "a-mendianicon1x",
+      "unicode": "e624",
+      "unicode_decimal": 58916
+    },
+    {
+      "icon_id": "23391636",
+      "name": "意见反馈@1x",
+      "font_class": "feedback",
+      "unicode": "e623",
+      "unicode_decimal": 58915
+    },
+    {
+      "icon_id": "23360173",
+      "name": "审核-标签@1x",
+      "font_class": "label-status",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "23360154",
+      "name": "登录页-显示密码@1x",
+      "font_class": "password-show",
+      "unicode": "e621",
+      "unicode_decimal": 58913
+    },
+    {
+      "icon_id": "23360133",
+      "name": "扫码记录-下拉箭头-三角@1x",
+      "font_class": "down",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "23813173",
+      "name": "扫码记录-下拉箭头-三角@1x",
+      "font_class": "upper",
+      "unicode": "e627",
+      "unicode_decimal": 58919
+    },
+    {
+      "icon_id": "23359836",
+      "name": "弹窗-关闭按钮@1x",
+      "font_class": "close",
+      "unicode": "e613",
+      "unicode_decimal": 58899
+    },
+    {
+      "icon_id": "23359837",
+      "name": "商品陈列活动执行-待执行-删除图片@1x",
+      "font_class": "close-circle",
+      "unicode": "e614",
+      "unicode_decimal": 58900
+    },
+    {
+      "icon_id": "23359839",
+      "name": "扫码记录-筛选@1x",
+      "font_class": "screen",
+      "unicode": "e615",
+      "unicode_decimal": 58901
+    },
+    {
+      "icon_id": "23359840",
+      "name": "商品陈列活动执行-待执行-上传图片@1x",
+      "font_class": "snapshoot",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    },
+    {
+      "icon_id": "23359841",
+      "name": "商品陈列活动执行-已驳回商品陈列活动执行-已驳回-示例图片@1x",
+      "font_class": "picture",
+      "unicode": "e617",
+      "unicode_decimal": 58903
+    },
+    {
+      "icon_id": "23359842",
+      "name": "登录页-隐藏密码@1x",
+      "font_class": "password-hide",
+      "unicode": "e618",
+      "unicode_decimal": 58904
+    },
+    {
+      "icon_id": "23359843",
+      "name": "扫码记录-搜索@1x",
+      "font_class": "search",
+      "unicode": "e619",
+      "unicode_decimal": 58905
+    },
+    {
+      "icon_id": "23359844",
+      "name": "终端扫码分利-积分@1x",
+      "font_class": "integration",
+      "unicode": "e61a",
+      "unicode_decimal": 58906
+    },
+    {
+      "icon_id": "23359845",
+      "name": "终端扫码分利-活动说明@1x",
+      "font_class": "question",
+      "unicode": "e61b",
+      "unicode_decimal": 58907
+    },
+    {
+      "icon_id": "23359846",
+      "name": "终端扫码分利页面-手动录入码-删除@1x",
+      "font_class": "delete",
+      "unicode": "e61c",
+      "unicode_decimal": 58908
+    },
+    {
+      "icon_id": "23359847",
+      "name": "终端扫码分利-费用@1x",
+      "font_class": "rmb-circle",
+      "unicode": "e61d",
+      "unicode_decimal": 58909
+    },
+    {
+      "icon_id": "23359848",
+      "name": "基本信息填写界面-下拉箭头@1x",
+      "font_class": "down-line",
+      "unicode": "e61e",
+      "unicode_decimal": 58910
+    },
+    {
+      "icon_id": "23359849",
+      "name": "终端扫码分利-红包@1x",
+      "font_class": "rmb",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "23359756",
+      "name": "新终端注册-门店icon@1x",
+      "font_class": "terminal",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "23359700",
+      "name": "新终端注册-联系电话@1x",
+      "font_class": "address-book",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "23359701",
+      "name": "新终端注册-营业执照注册号@1x",
+      "font_class": "business-license",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "23359702",
+      "name": "新终端注册-验证码@1x",
+      "font_class": "safety",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    },
+    {
+      "icon_id": "23359703",
+      "name": "新终端注册-联系人姓名@1x",
+      "font_class": "contacts",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    },
+    {
+      "icon_id": "23359704",
+      "name": "新终端注册-门店位置@1x",
+      "font_class": "location",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "23359705",
+      "name": "新终端注册-营业执照法人姓名@1x",
+      "font_class": "law-executor",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "23359706",
+      "name": "新终端注册-营业执照法人身份证号码@1x",
+      "font_class": "id-card",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "23359707",
+      "name": "新终端注册-终端名称@1x",
+      "font_class": "terminal-line",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "23359708",
+      "name": "新终端注册-终端渠道@1x",
+      "font_class": "terminal-channel",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    }
+  ]
+}

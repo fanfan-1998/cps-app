@@ -1,0 +1,38 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scan-middle {
+  background: url($images-base-url + '/scan-reward-page.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 194vw;
+  position: relative;
+  // min-height: 100vh;
+
+  .reward {
+    position: absolute;
+    top: 78vw;
+    width: 100%;
+    text-align: center;
+    color: #ea2224;
+    font-size: 70px;
+    font-weight: 600;
+  }
+
+  .reward-button {
+    position: absolute;
+    top: 110vw;
+    width: 100%;
+
+    .button {
+      height: 80px;
+      line-height: 80px;
+      font-size: 36px;
+
+      width: 40%;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 80px;
+      background: linear-gradient(180deg, #ffebb4, #fffd49);
+    }
+  }
+}

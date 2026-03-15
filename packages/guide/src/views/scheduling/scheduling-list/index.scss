@@ -1,0 +1,34 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scheduling-list {
+  background: url($images-base-url + '/bg@1x.png') no-repeat center top #fff;
+  background-size: 100vw;
+  .schedule-list-box {
+    width: calc(100vw - 66px);
+    margin: 30px auto 0;
+    background: #fff;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+    overflow: hidden;
+    min-height: calc(100vh - 114px);
+    .at-tabs {
+      width: calc(100vw - 56px);
+      margin: 0 auto;
+      box-sizing: border-box;
+      background-color: #fff;
+      border-radius: 30px;
+      height: auto;
+      min-height: 300px;
+      padding: 20px;
+    }
+    .at-tabs__item-underline {
+      left: 15%;
+      width: 70%;
+      background-color: #E1E9F7;
+      background-image: none;
+    }
+    .at-tabs__underline {
+      background-color: transparent !important;
+    }
+  }
+}

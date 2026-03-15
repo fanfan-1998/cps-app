@@ -1,0 +1,58 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scheduling-box {
+  background: url($images-base-url + '/bg@1x.png') no-repeat center top #fff;
+  background-size: 100vw;
+  .list-box {
+    padding: 38px 20px 0;
+    width: calc(100vw - 80px);
+    margin: 30px auto 0;
+    min-height: calc(100vh - 184px);
+    background-color: #fff;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+    .list-item {
+      box-shadow: 0px 2px 8px 0px rgba(170,189,237,0.6);
+      border-radius: 22px;
+      display: flex;
+      height: 134px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 30px;
+      padding: 0 40px;
+      .list-left {
+        display: flex;
+        align-items: center;
+        .icon-view,.icon-apply {
+          width: 86px;
+          height: 86px;
+          background-repeat: no-repeat;
+          background-position: center center;
+          background-size: 86px 86px;
+        }
+        .icon-view {
+          background-image: url("../../assets/images/icon-scheduling-view@2x.png");
+        }
+        .icon-apply {
+          background-image: url("../../assets/images/icon-scheduling-apply@2x.png");
+        }
+        .list-left-text {
+          margin-left: 30px;
+          font-size: 30px;
+          color: #3F3F3F;
+          font-weight: 500;
+        }
+      }
+      .icon {
+        display: block;
+        width: 37px;
+        height: 37px;
+        
+      }
+      .icon-arrRight {
+        background: url("../../assets/images/arrow-right-solid@2x.png") no-repeat center center;
+        background-size: 36px 36px;
+      }
+    }
+  }
+}

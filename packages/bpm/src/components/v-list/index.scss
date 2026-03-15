@@ -1,0 +1,34 @@
+.v-list{
+    .list-items{
+        .list-item{
+            display: flex;
+            align-items: center;
+            div{
+                width: 50%;
+                border: 1px solid #dedede;
+                height: 68px;
+                display: flex;
+                align-items: center;
+                border-bottom: none;
+                padding-left: 20px;
+            }
+            .list-key{
+                font-size: 24px;
+                color: #999999;
+                letter-spacing: 0;
+                font-weight: 400;
+                border-right: none;
+            }
+            .list-value{
+                font-size: 24px;
+                color: #333333;
+                letter-spacing: 0;
+                font-weight: 400;
+            }
+            
+        }
+        .list-item:nth-last-of-type(1){
+            border-bottom: 1px solid #dedede;
+        }
+    }
+}

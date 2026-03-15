@@ -1,0 +1,47 @@
+.feedback-list {
+  padding: 24px;
+  .list-itme {
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    .title {
+        font-size: 30px;
+        font-weight: 500;
+        margin-bottom: 24px;
+    }
+    .content {
+        .content-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+            .left {
+                font-size: 24px;
+                color: #999999;
+                flex: 1;
+                .text {
+                    margin-left: 10px;
+                    display: inline-block;
+                }
+            }
+            .right {
+                font-size: 28px;
+                width: 150px;
+                text-align: right;
+                .icon {
+                    display: inline-block;
+                    color: #B9B9B9;
+                    margin-left: 20px;
+                    font-size: 24px;
+                }
+            }
+        }
+        .content-item:last-child{
+            margin-bottom: 0;
+        }
+    }
+  }
+}

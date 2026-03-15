@@ -1,0 +1,25 @@
+.resources-wrapper {
+  .taro-scroll-view__scroll-y {
+    // height:  calc(100vh - 264px) !important;
+    height: 100vh;
+  }
+  .at-tabs__item-underline {
+      left: 29.5%;
+      width: 41%;
+  }
+  .bm-filter {
+    display: none;
+  }
+  .resources-header {
+    height: 100%;
+    width: 100%;
+    font-size: 28px;
+  }
+  .bm-loading {
+      position: relative;
+      margin-top: 10px;
+  }
+}
+.tab-content {
+  height: 100vh;
+}

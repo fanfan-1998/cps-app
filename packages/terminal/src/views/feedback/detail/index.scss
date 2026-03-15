@@ -1,0 +1,43 @@
+.feedback-detail-wrapper {
+  .rule-itme {
+    .title {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 28px;
+      padding: 0 24px;
+      .left {
+        .remarks {
+          color: #999999;
+          display: inline-block;
+        }
+      }
+    }
+    .content {
+      background: #fff;
+      width: 694rpx;
+      margin: auto;
+      .taro-textarea {
+        background: #fff;
+      }
+      .at-textarea{
+        height: 305rpx;
+        border-radius: 8rpx;
+      }
+      .bm-image-picker-body{
+        height: 232rpx;
+        border-radius: 8rpx;
+      }
+      .bm-image-picker-body,
+      .at-textarea,
+      .text {
+        padding: 24px;
+      }
+      .text {
+        font-size: 28px;
+        height: 100px;
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+.box {
+  .dataPart-box {
+    background-color: #fff;
+    border-radius: 22px;
+    margin-top: 50px;
+    font-size: 26px;
+    padding: 43px 40px;
+    .data-val {
+      display: flex;
+      .data-val-item {
+        flex: 1;
+        text-align: center;
+        .value {
+          font-size: 36px;
+          color: #164FAE;
+          font-weight: 600;
+          height: 50px;
+          margin-top: 18px;
+          line-height: 50px;
+        }
+        .title {
+          color: #797979;
+          font-weight: 400;
+          flex-direction: column;
+        }
+        .footer {
+          color: #797979;
+          font-weight: 400;
+          margin-top: 18px;
+          flex-direction: column;
+        }
+      }
+    }
+    .data-title {
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      background: url(../../../../assets/images/realDartaBg@2x.png) no-repeat center top;
+      background-size: cover;
+      color: #fff;
+      margin: 26px 0 18px 0;
+    }
+    .data-real-val {
+      display: flex;
+      .data-real-val-item {
+        flex: 1;
+        text-align: center;
+        font-size: 28px;
+        height: 40px;
+        line-height: 40px;
+        border-left: 6px solid #E1E9F7;
+      }
+      .data-real-val-item:first-child {
+        border: none !important;
+      }
+    }
+  }
+  .statistics-box {
+    background: #FFFFFF;
+    border-radius: 22px;
+    font-size: 26px;
+    overflow: hidden;
+    margin-top: 32px;
+    .title {
+      height: 70px;
+      line-height: 70px;
+      background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #fff;
+      margin-top: 0 !important;
+      .left-text {
+        display: flex;
+        .icon-box {
+          width: 124px;
+          height: 70px;
+          background: url(../../../../assets/images/titleIcon@2x.png) no-repeat left top;
+          background-size: 124px 70px;
+          .icon {
+            width: 44px;
+            height: 44px;
+            background: url(../../../../assets/images/scanStatisticsIcon@2x.png);
+            background-size: cover;
+            transform: translateX(29px) translateY(14px);
+          }
+        }
+      }
+      .right-link {
+        padding-right: 29px;
+        .icon-arrow {
+          display: inline-block;
+          width: 28px;
+          height: 27px;
+          background: url(../../../../assets/images/arrow-right@2x.png) no-repeat center center;
+          background-size: cover;
+          vertical-align: text-top;
+          transform: translateY(2px);
+        }
+      }
+    }
+    .content {
+      padding: 0 34px;
+      .scheduling-box {
+        display: flex;
+        align-items: center;
+        .box-left {
+          padding: 44px;
+          .data {
+            font-size: 40px;
+            color: #02255F;
+            letter-spacing: 0.9px;
+            font-weight: 600;
+          }
+          .week {
+            font-size: 28px;
+            color: #797979;
+            letter-spacing: 0.65px;
+            font-weight: 400;
+          }
+        }
+        .box-right {
+          width: calc(100% + 34px);
+          .have-scheduling {
+            .text {
+              .text-title {
+                font-size: 28px;
+                color: #3F3F3F;
+              }
+              .text-info {
+                margin-left: 30px;
+                font-size: 26px;
+                color: #797979;
+              }
+            }
+            .line {
+              height: 1px;
+              border-bottom: 1px dashed rgb(151,151,151);
+              margin: 15px 0;
+            }
+          }
+          .no-scheduling {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .text {
+              font-size: 26px;
+              color: #797979;
+            }
+            .apply-btn {
+              width: 100px;
+              height: 100px;
+              background: #D8E6F9;
+              border-radius: 50%;
+              text-align: center;
+              line-height: 100px;
+              position: relative;
+              color: #2463C4;
+              .icon-apply {
+                width: 30px;
+                height: 30px;
+                position: absolute;
+                right: 3px;
+                bottom: 3px;
+                background: url("../../../../assets/images/index/icon-apply@2x.png") no-repeat;
+                background-size: 30px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

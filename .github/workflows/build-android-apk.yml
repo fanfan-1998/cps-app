@@ -1,0 +1,86 @@
+name: Build Android APK
+
+on:
+  push:
+    branches:
+      - main
+      - master
+      - dev
+  pull_request:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: |
+          npm install
+
+      - name: Build H5 project
+        run: |
+          cd packages/terminal
+          npm run build:h5
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Grant execute permission for gradlew
+        run: |
+          cd packages/terminal/android
+          chmod +x gradlew
+
+      - name: Build Debug APK
+        run: |
+          cd packages/terminal/android
+          ./gradlew assembleDebug --stacktrace
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: packages/terminal/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
+
+      - name: Build Release APK
+        if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+        run: |
+          cd packages/terminal/android
+          ./gradlew assembleRelease --stacktrace
+
+      - name: Upload Release APK
+        if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release
+          path: packages/terminal/android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 90
+
+      - name: Get APK info
+        run: |
+          echo "Debug APK size:"
+          ls -lh packages/terminal/android/app/build/outputs/apk/debug/app-debug.apk
+          if [ -f packages/terminal/android/app/build/outputs/apk/release/app-release.apk ]; then
+            echo "Release APK size:"
+            ls -lh packages/terminal/android/app/build/outputs/apk/release/app-release.apk
+          fi

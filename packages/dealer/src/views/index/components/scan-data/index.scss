@@ -1,0 +1,66 @@
+.scanData {
+  .depot-box {
+    display: flex;
+    justify-content: space-between;
+    padding: 29px 0 19px;
+    .depot-box-item {
+      width: 48%;
+      padding: 26px 16px;
+      box-sizing: border-box;
+      border-radius: 25px;
+      position: relative;
+      .depot-box-item-text{
+        position: relative;
+      }
+      .depot-box-item-icon {
+        width: 67px;
+        height: 102px;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: 67px 102px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-51px);
+      }
+      .depot-item-number {
+        font-size: 36px;
+        letter-spacing: 1px;
+        font-weight: 600;
+        height: 50px;
+        line-height: 50px;
+      }
+      .depot-item-title {
+        font-size: 24px;
+        letter-spacing: 1.08px;
+        height: 37px;
+        line-height: 37px;
+        margin-top: 10px;
+      }
+    }
+    .depot-box-item-left {
+      background: #FFF4E6;
+      .depot-box-item-icon {
+        background-image: url("../../../../assets/images/index/icon-warehousing@2x.png");
+      }
+      .depot-item-number {
+        color: #AE5D16;
+      }
+      .depot-item-title {
+        color: #783F0D;
+      }
+    }
+    .depot-box-item-right {
+      background: #F1F5FF;
+      .depot-box-item-icon {
+        background-image: url("../../../../assets/images/index/icon-checkout@2x.png");
+      }
+      .depot-item-number {
+        color: #164FAE;
+      }
+      .depot-item-title {
+        color: #02255F;
+      }
+    }
+  }
+}

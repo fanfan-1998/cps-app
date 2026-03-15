@@ -1,0 +1,40 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.mall-cash-success-page {
+  width: 100%;
+  padding: 30px;
+  background: #ffffff;
+  box-sizing: border-box;
+  .success-image {
+    width: 100%;
+    height: 400px;
+    background: url($images-base-url + '/scan-success@2x.png') no-repeat center;
+    background-size: 400px auto;
+  }
+  .success-image-red {
+    width: 100%;
+    height: 400px;
+    background: url($images-base-url + '/scan-success@2x1.png') no-repeat center;
+    background-size: 400px auto;
+  }
+  
+  .tips-1 {
+    font-size: 36px;
+    color: #565656;
+    text-align: center;
+  }
+  .tips-2 {
+    margin: 30px 0;
+    text-align: center;
+    color: #999999;
+    font-size: 28px;
+  }
+
+  .bm-button {
+    width: 100%;
+  }
+  .bm-button-linear-red {
+    background-image: linear-gradient(90deg, #ffaf9c 0%, #ff6e63 100%) !important;
+
+  }
+}

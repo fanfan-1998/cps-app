@@ -1,0 +1,39 @@
+.scanrecord-wrapper {
+  .bm-body {
+    padding: 24px;
+    box-sizing: border-box;
+  }
+
+  .scanrecord {
+    height: 100%;
+
+    .bm-detailed-list {
+      margin-bottom: 20px;
+    }
+
+    .footer {
+      text-align: right;
+      padding: 10px 0;
+
+      .button {
+        display: inline-block;
+        width: 142px;
+        height: 55px;
+        line-height: 55px;
+        text-align: center;
+        color: #fff;
+        background: $color-brand;
+        border-radius: 44px;
+        font-size: 28px;
+      }
+    }
+  }
+
+  .high-light {
+    color: $color-brand;
+  }
+
+  .bm-scroll-view {
+    height: 100%;
+  }
+}

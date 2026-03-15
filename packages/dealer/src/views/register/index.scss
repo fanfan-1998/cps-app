@@ -1,0 +1,26 @@
+.register-wrapper {
+  .bm-body {
+    width: 100%;
+    height: 100%;
+    padding: 24px 22px;
+    box-sizing: border-box;
+    background: #fafafa;
+  }
+  .register {
+    .right {
+      margin-right: 30px;
+    }
+  }
+  .register-box {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    .footer {
+      width: 100%;
+      text-align: center;
+      padding-top: 100px;
+      padding-bottom: 168px;
+    }
+  }
+}

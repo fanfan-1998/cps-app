@@ -1,0 +1,19 @@
+.search-input {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  //margin: 0 auto;
+  border-radius: 10px;
+  color: #555555;
+  i{
+    padding: 20px;
+    font-size: 26px;
+    color: #a6a6a6;
+  }
+  input{
+    flex-grow: 2;
+    height: 100%;
+    font-size: 28px;
+    padding: 0 10px;
+  }
+}

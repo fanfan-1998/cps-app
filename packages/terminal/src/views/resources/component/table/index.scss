@@ -1,0 +1,35 @@
+$row-bg: #f8fbfe;
+.custom_table {
+  width: 100%;
+  display: table;
+  box-sizing: border-box;
+  position: relative;
+  font-size: 26px;
+  background: #fff;
+  border-radius: 26px;
+  .row-bg {
+    background-color: $row-bg !important;
+  }
+  .custom_table_head {
+    font-size: 25px;
+    font-weight: 500;
+    background: $row-bg;
+    display: flex;
+    align-items: center;
+  }
+  .custom_table_body {
+    background: #fff;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+  }
+  .cell {
+    flex: 1;
+    display: flex;
+    padding: 10px 0;
+    img {
+      width: 80px;
+      height: 40px;
+    }
+  }
+}

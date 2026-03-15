@@ -1,0 +1,78 @@
+@import "./assets/fonts/iconfont.css";
+@import "./assets/style/theme.scss";
+
+body,
+page {
+  height: 100vh;
+  background-color: $color-bg-base;
+}
+.page-button-box {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 1px -3px 9px 0 #ccc;
+  left: 0;
+}
+.button-sxg{
+  padding: 10px 20px;
+  //border: 1px solid #FAC03D;
+  background: linear-gradient( 270deg, #FFDD91 0%, #FAC03D 35%, #FFDD91 100%);
+  font-size: 30px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  margin-top: 20px;
+  height: 80px;
+  line-height: 80px;
+  border-radius: 20px;
+  &.disabled{
+    background: #fdde9a;
+    color: #cab6a6;
+  }
+  &.default {
+    border-color: #383838;
+    background-color: #383838;
+    color: #fff;
+  }
+}
+.color777{
+  color: #777 !important;
+}
+.color222{
+  color: #222 !important;
+}
+
+.fz28{
+  font-size: 28px;
+}
+
+.fz26 {
+  font-size: 26px;
+}
+.fz30 {
+  font-size: 30px;
+}
+
+
+.tag {
+  color: #995A00 !important;
+  background: rgba(246,200,108,0.3);
+  border-radius: 4px;
+  padding: 0 4px;
+  //border: 1px solid;
+}
+.rounded_corner_tag{
+  color: #995A00;
+  padding: 0 6px;
+  background: rgba(246,200,108,0.3);
+  border-radius: 0 20px 0 20px;
+  border-image: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 1)) 1 1;
+}
+

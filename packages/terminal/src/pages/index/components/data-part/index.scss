@@ -1,0 +1,130 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+.box {
+  padding: 0 20px;
+  .dataPart-box {
+    background-color: #fff;
+    border-radius: 22px;
+    margin-top: -50px;
+    font-size: 26px;
+    padding: 43px 40px;
+    .data-val {
+      display: flex;
+      .data-val-item {
+        flex: 1;
+        text-align: center;
+        .value {
+          font-size: 40px;
+          color: #164FAE;
+          font-weight: 600;
+          height: 50px;
+          line-height: 50px;
+        }
+        .title {
+          color: #797979;
+          letter-spacing: 0.65px;
+          font-weight: 400;
+          margin-top: 18px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+    .data-title {
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      background: url($images-base-url + '/realDartaBg@2x.png') no-repeat center top;
+      background-size: cover;
+      color: #fff;
+      margin: 26px 0 18px 0;
+    }
+    .data-real-val {
+      display: flex;
+      .data-real-val-item {
+        flex: 1;
+        text-align: center;
+        font-size: 28px;
+        height: 40px;
+        line-height: 40px;
+        border-left: 6px solid #E1E9F7;
+      }
+      .data-real-val-item:first-child {
+        border: none !important;
+      }
+    }
+  }
+  .statistics-swiper {
+    min-height: 370px;
+  }
+  .statistics-box {
+    background: #FFFFFF;
+    border-radius: 22px;
+    font-size: 26px;
+    overflow: hidden;
+    background: radial-gradient(56vw 10vw at 47vw 0, transparent 105%, #fff 79%);
+    position: relative;
+    top: -70px;
+    padding: 70px 0 0;
+    .title {
+      height: 70px;
+      line-height: 70px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #000;
+      margin-top: 0 !important;
+      .left-text {
+        display: flex;
+        .icon-box {
+          width: 124px;
+          height: 70px;
+          background-size: 124px 70px;
+          .icon {
+            width: 44px;
+            height: 44px;
+            background-size: cover;
+            transform: translateX(29px) translateY(14px);
+          }
+        }
+      }
+
+    }
+    .right-link {
+      padding-left: 29px;
+      background-color: #0E5DC3;
+      height: 46px;
+      display: flex;
+      align-items: center;
+      border-bottom-left-radius: 23px;
+      border-top-left-radius: 23px;
+      position: absolute;
+      color: #fff;
+      right: 0;
+      top: 126px;
+      .icon-arrow {
+        display: inline-block;
+        width: 28px;
+        height: 27px;
+        background: url($images-base-url + '/arrow-right@2x.png') no-repeat center center;
+        background-size: cover;
+        vertical-align: text-top;
+        transform: translateY(2px);
+      }
+    }
+    .content {
+      min-height: 300px;
+      padding: 0 34px;
+      .at-tabs__item-underline {
+        left: 10%;
+        width: 80%;
+        background-color: #0E5DC3;
+      }
+      .at-tabs__underline {
+        background-color: transparent !important;
+      }
+    }
+  }
+
+}

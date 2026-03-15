@@ -1,0 +1,17 @@
+.at-tabs__item{
+    font-size: 28px;
+    color: #666666;
+    letter-spacing: 0;
+    font-weight: 400;
+}
+
+.at-tabs__item--active{
+    font-size: 28px;
+    color: #2E7BFF;
+    letter-spacing: 0;
+    font-weight: 500
+}
+.at-tabs__item-underline{
+    background: #2E7BFF;
+    height:2px;
+}

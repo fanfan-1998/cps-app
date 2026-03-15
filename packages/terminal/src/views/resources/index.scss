@@ -1,0 +1,66 @@
+.resources-wrapper {
+  .taro-scroll-view__scroll-y {
+    // height:  calc(100vh - 264px) !important;
+    height: 100vh;
+  }
+  .at-tabs__item-underline {
+    left: 29.5%;
+    width: 41%;
+  }
+  .bm-filter {
+    display: none;
+  }
+  .resources-header {
+    height: 100%;
+    width: 100%;
+    font-size: 28px;
+  }
+  .bm-loading {
+    position: relative;
+    margin-top: 10px;
+  }
+}
+.tab-content {
+  height: 100vh;
+}
+.at-tabs__item-underline {
+  background: linear-gradient(143deg, #f6c86c 0%, #e6443c 100%);
+  border-radius: 2rpx;
+}
+.button-sxg {
+  width: 182px;
+  height: 64px;
+  //background: #ffffff;
+  border-radius: 32px;
+  //border: 1rpx solid #222222;
+  //font-family: PingFangSC, PingFang SC;
+  //font-weight: 500;
+  //font-size: 26rpx;
+  //color: #222222;
+  //line-height: 64rpx;
+  //text-align: center;
+  //font-style: normal;
+  //margin-left: 70%;
+}
+
+.resources-list_title {
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 500 !important;
+  font-size: 30rpx !important;
+  color: #333333 !important;
+  line-height: 30rpx;
+  text-align: left;
+  font-style: normal;
+  margin-bottom: 20rpx;
+}
+.resources-list_item {
+  //   width: 654rpx;
+  // height: 128rpx;
+  background: #f9f9f9;
+  border-bottom: none !important;
+  padding: 10rpx 16rpx !important;
+  box-sizing: border-box;
+}
+.resources-list_label{
+  color: #777 !important;
+}

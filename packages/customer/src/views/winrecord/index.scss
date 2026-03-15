@@ -1,0 +1,58 @@
+.winrecord-list {
+  padding: 24px;
+  box-sizing: border-box;
+  .active {
+    font-size: 24px;
+    width: 180px;
+    height: 56px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 24px;
+    padding-right: 18px;
+    box-sizing: border-box;
+    color: #666666;
+    font-weight: 400;
+    .icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  .bm-labelTitle{
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+    .content {
+      padding-top: 18px;
+      .row-item {
+        padding-left: 14px;
+        .left {
+          width: 200px;
+        }
+        .right {
+          text-align: right;
+        }
+      }
+    }
+    .footer {
+      padding: 20px 0;
+      font-size: 30px;
+      display: flex;
+      justify-content: flex-end;
+      .button {
+        background-image: linear-gradient(-90deg, #2893EC 0%, #0B67C7 100%);
+        width: 180px;
+        height: 72px;
+        line-height: 72px;
+        text-align: center;
+        color: #FFFFFF;
+        border-radius: 40px;
+        margin-left: 20px;
+      }
+    }
+  }
+  .record-status {
+    text-align: right;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "cps-h5",
+  "description": "渠道分利",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

@@ -1,0 +1,48 @@
+a.bjs-powered-by,.djs-search-container {
+  display: none;
+}
+
+.bpm-view-box,.bpm-view-canvas {
+    width: 100%;
+    height:100%;
+}
+.bpm-view-box {
+    background-color:#F6F6F6;
+    .highlight-passed .djs-visual > :nth-child(1) {
+        stroke: #a1ea68 !important;
+        stroke-width:2px!important;
+    }
+
+    .highlight-passed.djs-connection .djs-visual > :nth-child(1) {
+        marker-end: url(#sequenceflow-arrow-passed) !important;
+    }
+
+    .highlight-notPass .djs-visual > :nth-child(1) {
+        stroke: red !important;
+        stroke-width:2px!important;
+    }
+
+    .highlight-notPass.djs-connection .djs-visual > :nth-child(1) {
+        marker-end: url(#sequenceflow-arrow-notPass) !important;
+    }
+
+    // .highlight-current .djs-visual > :nth-child(1) {
+    //     stroke: orangered !important;
+    //     stroke-width:2px!important;
+    // }
+
+    .highlight-current .djs-outline {
+        stroke: #a1ea68 !important;
+        stroke-width:3px!important;
+        stroke-dasharray:4,4;
+        animation: rotation 18S linear infinite;
+        animation-fill-mode: forwards;
+        visibility: inherit;
+    }
+}
+
+@keyframes rotation {
+    to {
+        stroke-dashoffset: 100%;
+    }
+}

@@ -1,0 +1,570 @@
+.search-bar {
+    display: flex;
+    margin: 30rpx 20rpx;
+}
+
+.search-input {
+    flex: 1;
+    height: 80rpx;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10rpx 0 0 10rpx;
+    padding: 0 20rpx;
+    font-size: 28rpx;
+}
+
+.search-button {
+    width: 150rpx;
+    height: 80rpx;
+    background-color: #f4c669;
+    color: #333;
+    margin-left: 10rpx;
+    font-weight: 500;
+    border-radius: 0 10rpx 10rpx 0;
+    font-size: 30rpx;
+    line-height: 80rpx;
+    text-align: center;
+}
+
+.stats-section {
+    background-color: #fff;
+    border-radius: 20rpx;
+    padding: 30rpx;
+    margin-bottom: 30rpx;
+    margin-top: 30rpx;
+    margin-left: 20rpx;
+    margin-right: 20rpx;
+    box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.stats-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 20rpx;
+}
+
+.staff-title {
+    font-size: 28rpx;
+    color: #666;
+    margin-bottom: 20rpx;
+}
+
+.staff-value {
+    font-size: 30rpx;
+    color: #333;
+    font-weight: 500;
+}
+
+.date-range {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    margin-bottom: 10rpx;
+    font-size: 30rpx;
+    color: #333;
+    font-weight: 500;
+}
+
+.date-range icon {
+    margin-left: 10rpx;
+}
+
+.stats-cards {
+    display: flex;
+    justify-content: space-around;
+}
+
+.stat-card {
+    text-align: left;
+    width: 30%;
+}
+
+.stat-value {
+    font-size: 50rpx;
+    font-weight: bold;
+    color: #333;
+    display: block;
+}
+
+.stat-label {
+    font-size: 28rpx;
+    color: #666;
+    margin-top: 10rpx;
+}
+
+.member-list {
+    background-color: #fff;
+    border-radius: 20rpx;
+    padding: 16rpx;
+    margin: 0 20rpx;
+    box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.confirm-time {
+    font-size: 24rpx;
+    color: #999;
+}
+
+.member-card {
+    padding: 24rpx 0;
+    cursor: pointer;
+    border-bottom: 1rpx solid #f0f2f5;
+}
+
+.member-card:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.member-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20rpx;
+    padding-bottom: 16rpx;
+    border-bottom: 1rpx solid #f0f2f5;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.member-name {
+    font-size: 28rpx;
+    color: #1d2129;
+    font-weight: 600;
+    margin-bottom: 4rpx;
+}
+
+.confirm-time {
+    font-size: 22rpx;
+    color: #999;
+}
+
+.arrow-icon {
+    width: 24rpx;
+    height: 24rpx;
+    color: #999;
+    /* 字体图标颜色 */
+    /* 图片图标需调整： */
+    /* object-fit: contain; */
+}
+
+.member-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24rpx;
+    padding: 0 4rpx;
+}
+
+.detail-row {
+    width: calc((100% - 24rpx) / 2);
+    margin-bottom: 20rpx;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #f0f2f5;
+    border-radius: 12rpx;
+    padding: 22rpx 24rpx;
+    box-sizing: border-box;
+    box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.04);
+}
+
+.detail-label {
+    font-size: 26rpx;
+    color: #666;
+    margin-bottom: 10rpx;
+    white-space: nowrap;
+}
+
+.detail-value {
+    font-size: 28rpx;
+    color: #1d2129;
+    font-weight: 600;
+    word-break: break-all;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* 日期选择弹窗 */
+.date-picker-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    /* 最高层级，完全覆盖底层 */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    pointer-events: none;
+    /* 根节点不拦截事件，交给遮罩和内容区 */
+}
+
+.modal-mask {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: auto;
+    /* 允许遮罩拦截事件 */
+    transition: opacity 0.3s ease;
+    z-index: 9998;
+}
+
+.modal-content {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 24rpx 24rpx 0 0;
+    padding: 24rpx 0 0;
+    box-sizing: border-box;
+    animation: slideUp 0.3s ease-out;
+    max-height: 85vh;
+    overflow-y: auto;
+    /* 日历内容可纵向滚动 */
+    pointer-events: auto;
+    /* 允许内容区响应事件 */
+    z-index: 9999;
+    box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.08);
+}
+
+/* 快捷时间选项栏（核心滚动配置） */
+.quick-date-container {
+    margin-bottom: 24rpx;
+    margin-top: 24rpx;
+    padding: 0 24rpx;
+    width: 100%;
+    box-sizing: border-box;
+    pointer-events: auto;
+}
+
+.quick-date-scroll {
+    white-space: nowrap;
+    width: 100%;
+    padding-bottom: 16rpx;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+.quick-date-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.quick-date-items-wrapper {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.quick-date-item {
+    display: inline-block;
+    padding: 12rpx 12rpx;
+    margin-right: 16rpx;
+    background-color: #f0f2f5;
+    border-radius: 14rpx;
+    font-size: 28rpx;
+    color: #666666;
+    cursor: pointer;
+    white-space: nowrap;
+    min-width: 100rpx;
+    text-align: center;
+    transition: all 0.25s ease;
+}
+
+.quick-date-item.active {
+    background: linear-gradient(135deg, #f4c669 0%, #f4c669d9 100%);
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 4rpx 8rpx rgba(24, 144, 255, 0.2);
+    transform: translateY(-2rpx);
+}
+
+.quick-date-item:active:not(.active) {
+    transform: scale(0.96);
+    background-color: #e8e8e8;
+}
+
+.quick-date-item:last-child {
+    margin-right: 32rpx;
+    /* 末尾多留空间，避免滚动卡边 */
+}
+
+/* 日期范围显示 */
+.date-range-display {
+    margin: 10rpx 24rpx 20rpx 24rpx;
+    padding: 18rpx 20rpx;
+    border-radius: 10rpx;
+    display: flex;
+    align-items: center;
+    gap: 8rpx;
+}
+
+.range-text {
+    font-size: 28rpx;
+    color: #666;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.highlight {
+    color: #333;
+    font-weight: 600;
+    font-size: 30rpx;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+/* 日历导航 */
+.calendar-header {
+    margin: 36rpx 24rpx 20rpx 24rpx;
+}
+
+.month-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-btn {
+    width: 60rpx;
+    height: 60rpx;
+    padding: 5rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333333;
+    border-radius: 16rpx;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: #f0f2f5;
+}
+
+.nav-btn:active {
+    background-color: #e6f4ff;
+    color: #f4c669;
+    transform: scale(1.05);
+}
+
+.current-month {
+    font-size: 32rpx;
+    font-weight: 600;
+    color: #333;
+    letter-spacing: 2rpx;
+}
+
+/* 星期标题 */
+.weekdays {
+    display: flex;
+    margin: 0 24rpx 12rpx;
+    padding: 0 8rpx;
+}
+
+.weekday-item {
+    flex: 1;
+    text-align: center;
+    font-size: 28rpx;
+    color: #666666;
+    padding: 12rpx 0;
+    font-weight: 500;
+}
+
+.weekday-item:first-child,
+.weekday-item:last-child {
+    color: #ff4d4f;
+}
+
+/* 日历日期网格 */
+.calendar-grid {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 24rpx 24rpx;
+    padding: 0 8rpx;
+}
+
+.calendar-day {
+    flex: 1;
+    width: 14.2857%;
+    padding: 8rpx 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.day-number {
+    width: 72rpx;
+    height: 72rpx;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+    font-size: 28rpx;
+    color: #333333;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.calendar-day.empty {
+    pointer-events: none;
+}
+
+.calendar-day.past .day-number {
+    color: #999;
+    font-weight: 400;
+}
+
+.calendar-day.today .day-number {
+    background-color: #fff1f0;
+    color: #ff4d4f;
+    font-weight: 600;
+    border: 2rpx solid #ffccc7;
+    box-shadow: 0 2rpx 4rpx rgba(255, 77, 79, 0.1);
+}
+
+.calendar-day.start-date .day-number {
+    border-radius: 10rpx 0 0 10rpx;
+}
+
+.calendar-day.end-date .day-number {
+    border-radius: 0 10rpx 10rpx 0;
+}
+
+.calendar-day.selected .day-number {
+    background: linear-gradient(135deg, #f4c669 0%, #f4c669 100%);
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 4rpx 8rpx rgba(24, 144, 255, 0.2);
+}
+
+.calendar-day.in-range::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 72rpx;
+    background-color: #fff7e6;
+    border-radius: 0;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+.calendar-day.disabled {
+    pointer-events: none;
+}
+
+.calendar-day.disabled .day-number {
+    color: #999;
+    opacity: 0.4;
+}
+
+.calendar-day:active:not(.disabled) .day-number {
+    transform: scale(1.08);
+}
+
+/* 底部按钮 */
+.modal-footer {
+    display: flex;
+    gap: 24rpx;
+    margin: 16rpx 24rpx 32rpx;
+    padding-top: 16rpx;
+    padding-bottom: 16rpx;
+    border-top: 1rpx solid #f0f2f5;
+}
+
+.cancel-btn,
+.confirm-btn {
+    flex: 1;
+    padding: 20rpx 0;
+    border-radius: 24rpx;
+    font-size: 28rpx;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.05);
+}
+
+.cancel-btn {
+    background-color: #ffffff;
+    color: #666666;
+    border: 2rpx solid #f0f2f5;
+}
+
+.cancel-btn:active {
+    background-color: #f0f2f5;
+    border-color: #c9cdcf;
+    transform: translateY(-2rpx);
+}
+
+.confirm-btn {
+    background: linear-gradient(135deg, #f4c669 0%, #f4c669d9 100%);
+    color: #333;
+    border: none;
+}
+
+.confirm-btn:active {
+    background: linear-gradient(135deg, #f4c669d9 0%, #f4c669 100%);
+    box-shadow: 0 6rpx 12rpx rgba(24, 144, 255, 0.2);
+    transform: translateY(-2rpx);
+}
+
+/* 弹窗动画 */
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* 适配不同屏幕 */
+@media (max-width: 375px) {
+    .quick-date-container {
+        padding: 0 16rpx !important;
+    }
+
+    .quick-date-item {
+        padding: 12rpx 22rpx !important;
+        font-size: 22rpx !important;
+        margin-right: 12rpx !important;
+    }
+
+    .calendar-day .day-number {
+        width: 56rpx !important;
+        height: 56rpx !important;
+        font-size: 24rpx !important;
+    }
+
+    .calendar-grid .calendar-day.in-range::before {
+        height: 56rpx !important;
+        border-radius: 28rpx !important;
+    }
+
+    .modal-footer {
+        gap: 16rpx !important;
+        margin: 12rpx 16rpx 24rpx !important;
+    }
+
+    .cancel-btn,
+    .confirm-btn {
+        padding: 18rpx 0 !important;
+        font-size: 26rpx !important;
+    }
+}

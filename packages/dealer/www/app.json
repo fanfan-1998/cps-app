@@ -1,0 +1,19 @@
+{
+  "name": "dealer",
+  "version": "1.0.0",
+  "port":"8090",
+  "host": "localhost",
+  "mdm": "http://139.9.159.191:8086",
+  "cps": "http://139.9.159.191:8085",
+  "upload": "http://139.9.159.191:8084",
+  "mall": "http://139.9.159.191:8091",
+  "ws": "https://apis.map.qq.com",
+  "sitemapLocation": "sitemap.json",
+  "appId": "wx4cd30f5ad11423ab",
+  "appSecret": "760774ec1a2be741834d57e80c0c269f",
+  "appWeappId": "wx4cd30f5ad11423ab",
+  "appWeappSecret": "376d4007416e47984a8cbd5d5d1f84a8",
+  "pageUrl": "http://cpsdev.biz-united.com.cn/",
+  "timestamp": 1630894398,
+  "noncestr": "gfbcexhjuqadzpyklnrstmwvio"
+}

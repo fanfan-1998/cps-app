@@ -1,0 +1,20 @@
+ .detail {
+    .bm-filter {
+        display: flex;
+        .option-item:last-child {
+            flex: 1;
+        }
+        .bm-filter-wrap {
+            margin-left: 52px;
+            padding: 0;
+            
+            .bm-picker-box {
+            width: 180px;
+            }
+        }
+    }
+ }
+ .bm-radio-button__underline{
+    background: linear-gradient( 143deg, #F6C86C 0%, #E6443C 100%) !important;
+    border-radius: 2rpx;
+ }

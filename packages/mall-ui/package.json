@@ -1,0 +1,42 @@
+{
+  "name": "mall-ui",
+  "version": "1.0.0",
+  "description": "积分商城 公共模块",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+
+  "dependencies": {
+    "bm-ui": "1.0.0",
+    "@babel/runtime": "~7.7.7",
+    "@tarojs/components": "3.6.5",
+    "@tarojs/helper": "3.6.5",
+    "@tarojs/plugin-framework-vue2": "3.6.5",
+    "@tarojs/plugin-html": "3.6.5",
+    "@tarojs/plugin-platform-alipay": "3.6.5",
+    "@tarojs/plugin-platform-h5": "3.6.5",
+    "@tarojs/plugin-platform-jd": "3.6.5",
+    "@tarojs/plugin-platform-qq": "3.6.5",
+    "@tarojs/plugin-platform-swan": "3.6.5",
+    "@tarojs/plugin-platform-tt": "3.6.5",
+    "@tarojs/plugin-platform-weapp": "3.6.5",
+    "@tarojs/runtime": "3.6.5",
+    "@tarojs/shared": "3.6.5",
+    "@tarojs/taro": "3.6.5",
+    "classnames": "2.2.6",
+    "crypto-js": "~4.1.1",
+    "taro-ui-vue": "2.0.1",
+    "vue": "^2.5.0",
+    "vue-template-compiler": "^2.5.0",
+    "vuex": "^3.0.0",
+    "util": "1.0.0",
+    "ansi-regex": "6.1.0",
+    "ansi-styles": "3.2.1",
+    "strip-ansi": "7.1.0",
+    "string-width": "3.1.0",
+    "wrap-ansi": "5.1.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

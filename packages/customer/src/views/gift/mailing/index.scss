@@ -1,0 +1,225 @@
+.box {
+  background-color: rgb(242, 242, 242);
+  text-align: center;
+  width: 100%;
+
+  .address-box {
+    display: flex;
+    align-items: center;
+    padding: 30px 30px 0;
+    box-sizing: border-box;
+
+    .circle-button {
+      height: 42px;
+      width: 42px;
+      border-radius: 50%;
+      border: 1px solid #3170a7;
+    }
+  }
+
+  .wx-radio-input {
+    width: 40px; 
+    height: 40px; 
+  }
+  radio .wx-radio-input.wx-radio-input-checked{
+    border: 1rpx solid #366fdb !important;
+    background:#366fdb !important;
+    width: 40px; 
+    height: 40px; 
+  }
+  radio .wx-radio-input.wx-radio-input-checked::before{
+    border-radius: 50%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 30rpx;
+    transform:translate(-50%, -50%) scale(1);
+    -webkit-transform:translate(-50%, -50%) scale(1);
+  }
+  
+
+  .address-item {
+    width: 100%;
+    height: auto;
+    background-color: white;
+    box-shadow: rgba(98, 98, 98, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.03) 0px 10px 10px -5px;
+    border-radius: 12px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+
+    .item-info {
+      width: 100%;
+      padding-left: 14px;
+    }
+
+    .address-item-right {
+      display: flex;
+      align-items: center;
+      padding-bottom: 20px;
+    }
+
+    .info {
+      flex: 1;
+      // height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .light {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        height: 100%;
+
+        .detailed {
+          margin-top: 10px;
+          text-align: left;
+          font-size: 24px;
+          color: #878787;
+        }
+
+        .contact {
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+          font-size: 28px;
+          .defult-span {
+            font-size: 24px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            background: #ee3f4d;
+            color: #ffffff;
+            margin-left: 10px;
+          }
+        }
+      }
+
+      .right {
+        width: 48px;
+        .right-icon {
+          width: 48px;
+          height: 48px;
+        }
+
+
+      }
+    }
+
+    .line {
+      // 一条直线
+      width: 100%;
+      height: 1px;
+      background-color: rgb(203, 203, 203);
+    }
+
+    .adr-button {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+
+      .item-radio {
+        display: flex;
+        align-items: center;
+        font-size: 26px;
+        color: #999999;
+
+        .simulation {
+          width: 28px;
+          height: 28px;
+          border-radius: 50%;
+          border: 1px solid #e1e1e1;
+          margin-right: 12px;
+
+          &.checked {
+            position: relative;
+
+            &::after {
+              content: '';
+              display: block;
+              position: absolute;
+              width: 12px;
+              height: 12px;
+              background: #dddddd;
+              left: 8px;
+              top: 8px;
+              border-radius: 50%;
+            }
+          }
+        }
+
+        .button-defult {
+          color: white;
+          width: 100px;
+          height: 40px;
+          border-radius: 20px;
+          background-color: #ee3f4d;
+          border: 1px solid #ee3f4d;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin-left: 12px;
+        }
+      }
+
+      .button-right {
+        display: flex;
+
+        .button-item {
+          .icon {
+            width: 30px;
+            height: 30px;
+          }
+        }
+      }
+    }
+
+
+
+  }
+
+  .fixed-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: #ee3f4d;
+    position: fixed;
+    bottom: 15%;
+    right: 6%;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    line-height: 90px;
+  }
+
+  .fixed-button {
+    width: 100%;
+    height: 150px;
+    background-color: #ffffff;
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    box-shadow: 0px -5px 16px 0px rgba(50, 50, 50, 0.12);
+    justify-content: space-around;
+    padding-top: 20px;
+    box-sizing: border-box;
+
+    // .button-item {
+    //   margin-top: 24px;
+    //   color: white;
+    //   width: 200px;
+    //   height: 60px;
+    //   border-radius: 20px;
+    //   background-color: #ee3f4d;
+    //   border: 1px solid #ee3f4d;
+    //   display: flex;
+    //   justify-content: center;
+    //   align-items: center;
+    //   margin-left: 12px;
+    // }
+  }
+}
+
+.perch {
+  height: 240px;
+}

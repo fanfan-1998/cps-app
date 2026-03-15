@@ -1,0 +1,59 @@
+.write-off-completed{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 15vh;
+  box-sizing: border-box;
+}
+.icon{
+  width: 80px;
+  height: 80px;
+  background-color: #d13e3e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 50px;
+  font-weight: bold;
+  &.success{
+    background-color: #038711;
+  }
+}
+.info_box{
+  margin-top: 30px;
+  font-size: 42px;
+}
+.button-box{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  margin-top: 50px;
+  padding: 0 30px;
+}
+.button {
+  width: 46%;
+  height: 82rpx;
+  border: 1px solid #cccccc;
+  border-radius: 41rpx;
+  font-family: PingFangSC, PingFang SC, serif;
+  font-weight: 500;
+  font-size: 28rpx;
+  line-height: 82rpx;
+  text-align: center;
+  font-style: normal;
+}
+
+.button.primary{
+  background: linear-gradient(
+      270deg,
+      #fac03d 0%,
+      #ffdd91 35%,
+      #fac03d 100%
+  ) !important;
+  color: #995a00 !important;
+  border: none;
+}

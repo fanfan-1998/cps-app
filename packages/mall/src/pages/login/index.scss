@@ -1,0 +1,102 @@
+@import "./components/input-code/index.scss";
+$login-height: 414px;
+page, body {
+  padding: 0;
+}
+.login {
+  width: 100%;
+  height: 100%;
+  background: url(../../assets/images/login/login-bg@2x.png) no-repeat center;
+  background-size: 100% 100%;
+  .at-divider__content{
+    background-color: #ffffff;
+    color: $color-brand;
+    padding: 0 65px;
+  }
+  .bm-form {
+    padding: 0;
+  }
+  .login-logo {
+    height: $login-height;
+    font-size: 60px;
+    text-align: center;
+    color: #fff;
+    .logo {
+      height: 88px;
+      width: 528px;
+      // width: 528px;
+      // height: 176px;
+      margin-top: 150px;
+    }
+  }
+  .login-body {
+    color: $color-text-secondary;
+    font-size: 28px;
+    background: #fff;
+    border-radius: 70px 70px 0 0;
+    width: 100%;
+    box-sizing: border-box;
+    height: calc(100% - 414px);
+    padding: 115px 54px 84px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    .login-code {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 24px;
+      .left {
+        color: $color-text-base;
+      }
+      .right {
+        color: $color-error;
+      }
+    }
+    .login-btn {
+      width: 100%;
+      height: 108px;
+      background: #ececec;
+      border-radius: 54px;
+      text-align: center;
+      line-height: 108px;
+      font-size: 38px;
+      &-action {
+        color: #fff;
+        background: $color-brand;
+      }
+    }
+    .register-box {
+      display: flex;
+      position: relative;
+      font-size: 28px;
+    }
+    .xieyi-box {
+      display: flex;
+      align-items: center;
+      .tick {
+        width: 34px;
+        height: 34px;
+        border: 1px solid #979797;
+        box-sizing: border-box;
+        border-radius: 8px;
+        margin-right: 12px;
+      }
+      .tick-checked {
+        background: url(../../assets/images/tick-checked@2x.png) no-repeat
+          center;
+        background-size: 34px 34px;
+        border: none;
+      }
+      .text1, .text2 {
+        display: inline-block;
+      }
+      .text1 {
+        color: $color-text-secondary;
+      }
+      .text2 {
+        color: $color-brand;
+      }
+    }
+  }
+}

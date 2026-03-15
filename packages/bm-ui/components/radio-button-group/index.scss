@@ -1,0 +1,217 @@
+
+
+.bm-web-radio-button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  outline: none;
+  box-shadow: none;
+}
+
+.bm-radio-button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 0 $spacing-h-xl;
+  height: $bm-radio-button-height;
+  color: $color-text-base;
+  font-size: $font-size-lg;
+  line-height: $bm-radio-button-height - 2;
+  text-align: center;
+  border-radius: $border-radius-md;
+  border: 1PX solid $color-border-base;
+  box-sizing: border-box;
+
+  &:active {
+    opacity: $opacity-active;
+  }
+
+  /* elements */
+
+  &__icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0PX 20px;
+  }
+
+  &__text {
+    display: inline;
+  }
+
+  &__wxbutton {
+    position: absolute;
+    padding: 0;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    opacity: 0;
+    z-index: 1;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  /* modifiers */
+
+  &--disabled {
+    opacity: $opacity-disabled;
+
+    &:active {
+      opacity: $opacity-disabled;
+    }
+  }
+
+  &--primary {
+    color: $color-text-base-inverse;
+    border: 1PX solid $bm-radio-button-border-color-primary;
+    background: $bm-radio-button-bg;
+  }
+
+  &--secondary {
+    color: $bm-radio-button-color;
+    border: 1PX solid $bm-radio-button-border-color-secondary;
+    background-color: $color-white;
+  }
+
+
+
+  &--active {
+    position: relative;
+    color: $color-text-base-inverse;
+    border: 1PX solid $bm-radio-button-border-color-primary;
+    background: $bm-radio-button-bg;
+  }
+
+  &--circle {
+    border-radius: $bm-radio-button-height / 2;
+    background-clip: border-box;
+    overflow: hidden;
+  }
+
+  &--small {
+    padding: 0 $spacing-h-md;
+    width: auto;
+    min-width: 100px;
+    max-width: 710px;
+    height: $bm-radio-button-height-sm;
+    font-size: $font-size-base;
+    line-height: $bm-radio-button-height-sm - 2;
+
+    &.bm-radio-button--circle {
+      border-radius: $bm-radio-button-height-sm / 2;
+    }
+  }
+
+  &--full {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+}
+
+
+.bm-radio-button-group::-webkit-scrollbar {
+  display: none; /* Chrome Safari */
+}
+.bm-radio-button-group {
+  display:flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  &--normal, &--small {
+    .bm-radio-button {
+      border-radius: 0;
+      border-right: 0px;
+
+      &:first-child {
+        border-radius: $border-radius-md 0px  0px $border-radius-md;
+      }
+
+      &:last-child {
+        border-radius: 0px $border-radius-md  $border-radius-md 0px ;
+        border-right: 1PX solid $color-border-base;
+      }
+    }
+  }
+
+  &--primary {
+    .bm-radio-button {
+      &:last-child {
+        border-right: 1PX solid $bm-radio-button-border-color-primary;
+      }
+    }
+  }
+
+  &--secondary {
+    .bm-radio-button {
+      &:last-child {
+        border-right: 1PX solid $bm-radio-button-border-color-secondary;
+      }
+    }
+  }
+
+  &--button {
+    width: 100%;
+    flex-wrap: wrap;
+
+    .bm-radio-button {
+      margin-right: 33px;
+      margin-bottom: 20px;
+      border-radius: $border-radius-md !important;
+      border: 1PX solid $color-border-base !important;
+    }
+
+    .bm-radio-button--active {
+      background: rgba(14,93,195,0.09);
+      color: $color-brand;
+      border: none !important;
+    }
+  }
+
+  &--underline {
+
+    .bm-radio-button__underline {
+      display: none;
+      transition: all 0.15s;
+    }
+
+    .bm-radio-button {
+      color: $color-text-base;
+    }
+
+    .bm-radio-button--active {
+      color: $color-brand;
+      background-color: $color-white;
+
+      .bm-radio-button__underline {
+        display: block;
+        position: absolute;
+        height: 4px;
+        background-image: linear-gradient(90deg, #0E5DC3 0%, rgba(20,121,205,0.00) 83%);
+        border-radius: 2px;
+        bottom: 14px;
+        left: 38.5%;
+        width: 23%;
+        background-color: initial;
+      }
+    }
+  }
+  &--one {
+    .bm-radio-button:first-child {
+      border-radius: $border-radius-md;
+    }
+  }
+}
+.bm-radio-button__text {
+  display: block; 
+  white-space: nowrap;
+}

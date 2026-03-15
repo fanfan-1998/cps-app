@@ -1,0 +1,16 @@
+.detail {
+    .bm-filter {
+        display: flex;
+        .option-item:last-child {
+            flex: 1;
+        }
+        .bm-filter-wrap {
+            margin-left: 52px;
+            padding: 0;
+            
+            .bm-picker-box {
+            width: 180px;
+            }
+        }
+    }
+ }

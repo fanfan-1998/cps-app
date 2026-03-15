@@ -1,0 +1,95 @@
+@import "~taro-ui-vue/src/style/components/list.scss";
+@import "~taro-ui-vue/src/style/components/icon.scss";
+@import "~taro-ui-vue/src/style/components/divider.scss";
+@import "~taro-ui-vue/src/style/components/checkbox.scss";
+@import "~taro-ui-vue/src/style/components/timeline.scss";
+
+template{
+    height: 100%;
+}
+.at-card{
+    // height: 251px;
+    background: #FFFFFF;
+    margin: 24px;
+    padding: 30px;
+    font-weight: 400;
+    font-family: PingFangSC-Regular;
+    .title{
+        &::before{
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 34px;
+            background: #FFBA8E;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        span{
+            display: inline-block;
+            font-size: 30px;
+            color: #333333;
+            letter-spacing: 0;
+            font-weight: 500;
+        }
+    }
+    .at-list{
+        font-size: 28px;
+        color: #999999;
+        font-weight: 400;
+        .at-list__item-content{
+            flex:inherit;
+            width:300px;
+        }
+        .at-list__item-extra{
+            flex: 1;
+            max-width: 500px;
+        }
+        .at-list-item{
+            font-size: 28px;
+            color: #999999;
+            padding: 24px 0 24px 10px !important;
+        }
+    }
+    .at-list__item{
+        font-size: 28px;
+        padding: 24px 0 24px 10px;
+    }
+    .timeLine{
+        height: 74px;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        font-family: PingFangSC-Regular;
+        font-size: 26px;
+        color: #999999;
+        font-weight: 400;
+        margin: 10px 0;
+        .rounline{
+            text-align: center;
+            height: 74px;
+        }
+        .round{
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            background: #BFBFBF;
+            border: 3px solid #FFFFFF;
+            border-radius: 50%;
+        }
+        .line{
+            position: relative;
+            left: 50%;
+            top: 36%;
+            transform: translateX(-50%);
+            // top: 0;
+            // height: 74px;1.57867rem
+            height: 56px;
+            width: 2px;
+            background: #DEDEDE;
+            border-radius: 1px;
+            
+        }
+    }
+}

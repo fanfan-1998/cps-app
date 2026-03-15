@@ -1,0 +1,235 @@
+.initiate-approval{
+    padding: 30px;
+    .approval-content{
+        background: #ffffff;
+        padding: 35px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        .items{
+            .item{
+                justify-content: space-between;
+               .title{
+                    font-size: 30px;
+                    color: #333333;
+                    letter-spacing: 0;
+                    font-weight: 500;
+                    margin-bottom: 40px;
+                    display: flex;
+                    align-items: center;
+                    .title-border{
+                        width: 4px;
+                        height: 34px;
+                        background: #0778FF;
+                        display: inline-block;
+                        margin-right: 20px;
+                    }
+               } 
+               .item-del{
+                font-size: 24px;
+                color: #F66046;
+                letter-spacing: 0;
+                font-weight: 400;
+               }
+               .item-down{
+                font-size: 24px;
+                color: #F66046;
+                letter-spacing: 0;
+                font-weight: 400;
+               }
+               .item-up-btn{
+                   display: flex;
+                   align-items: center;
+                   justify-content: center;
+                   margin-top: 50px;
+                   .hydrated{
+                    background: rgba(46, 123, 255,.08);
+                    border: none;
+                    display: flex;
+                    align-items: center;
+                    border-radius: 8px;
+                    font-size: 28px;
+                    color: #2E7BFF;
+                    letter-spacing: 0;
+                    font-weight: 400;
+                    height: 68px;
+                   }
+                   .hydrated:after{
+                       border: none;
+                   }
+                   img{
+                    width: 28px;
+                    height: 28px;
+                    margin-right: 10px;
+                   }
+               }
+            }
+        }
+        .content{
+            padding-left: 15px;
+            .form-textarea{
+                height: 180px;
+                .taro-textarea{
+                    padding-top: 20px;
+                    background: #F9F9F9;
+                    border-radius: 8px;
+                    text-indent: 1em;
+                    color: #9f9f9f;
+                    font-family:Arial, Helvetica, sans-serif;
+                    font-size: 28px;
+                }
+                textarea::placeholder {
+                    color: #9f9f9f;
+                    font-family:Arial, Helvetica, sans-serif;
+                  }
+            }
+            .span-btn{
+                display: flex;
+            }
+            .remark{
+                font-family: PingFangSC-Regular;
+                font-size: 28px;
+                color: #333333;
+                letter-spacing: 0;
+                font-weight: 400;
+                margin-bottom: 14px;
+            }
+        }
+    }
+
+    .approval-content:nth-child(6){
+        margin-bottom: 88px;
+    }
+    .submit{
+        display: flex;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        left: 0;
+        bottom: 0;
+        .btn{
+            width: 50%;
+            height: 88px;
+            font-size: 28px;
+            font-weight: 400;
+            text-align: center;
+            line-height: 88px;
+        }
+        .btn-1{
+            color: #333333;
+            background: #fff;
+        }
+        .btn-2{
+            background: #2E7BFF;
+            color: #FFFFFF;
+        }
+        .btn-3{
+            color: #333333;
+            background: #fff;
+        }
+    }
+
+    .titleModal{
+        font-family: PingFangSC-Medium;
+        font-size: 32px;
+        color: #333333;
+        letter-spacing: 1px;
+        text-align: center;
+        font-weight: 500;
+    }
+    .drawerHeight{
+        height: 100%;
+    }
+    .contentHeight{
+        height: 100%;
+    }
+    .liucheng{
+        margin-top: 100px;
+    }
+
+    .timeLine{
+        // height: 148px;
+        height: 74px;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        font-family: PingFangSC-Regular;
+        font-size: 28px;
+        color: #333333;
+        font-weight: 400;
+        margin: 10px 0 10px 50px;
+        .rounline{
+            text-align: center;
+            height: 74px;
+        }
+        .round{
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 34px;
+            height: 34px;
+        }
+        .line{
+            position: relative;
+            left: 50%;
+            top: 20%;
+            transform: translateX(-50%);
+            width: 2px;
+            background: rgba(46,123,255,1);
+            border-radius: 1px;
+        }
+        .line1{
+            height: 50%;
+        }
+        .line2{
+            height: calc(100% + 55px);
+        }
+        .line3{
+            height: calc(100% + 55px);
+        }
+
+        .rightStyle{
+            margin-left: 20px;
+        }
+
+        .tagstyle{
+            border: 1px solid rgba(46,123,255,1);
+            border-radius: 6px;
+            font-family: PingFangSC-Regular;
+            font-size: 20px;
+            color: #2E7BFF;
+            letter-spacing: 0;
+            font-weight: 400;
+            margin-left: 10px;
+            padding: 1px 11px;
+        }
+    }
+
+    .addStyle{
+        position: relative;
+        left: 110px;
+        margin-bottom: 20px;
+        width: 52px;
+        height: 52px;
+    }
+    
+    .countersign{
+        display: flex;
+        flex-direction: column;
+        padding-left: 110px;
+        span{
+            max-width: 105px;
+            height: 52px;
+            padding: 5px;
+            font-size: 26px;
+            color: #666666;
+            background: #F3F3F3;
+            border-radius: 6px;
+            margin-bottom: 30px;
+            text-align: center;
+            max-width: 105px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+    }
+}

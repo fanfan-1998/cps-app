@@ -1,0 +1,91 @@
+.tab2-content{
+    padding: 50px 30px;
+    padding-left: 20px;   
+    // height: calc( 100vh - 100px );
+    // overflow-y: scroll;
+
+    .tab2-items{
+        .tab2-item{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 60px;
+            .tab2-item-icon{
+                position: relative;
+                img{
+                    width: 32px;
+                    height: 32px;
+                    z-index: 99;
+                    overflow: hidden;
+                }
+            }
+            .tab2-item-icon::before{
+                content: '';
+                display: inline-block;
+                height: 230px;
+                width: 2px;
+                background: #2E7BFF ;
+                position: absolute;
+                top: -214px;
+                left: 15px;
+                z-index: -1;
+            }
+            .tab2-item-icon-err::before{
+                background: #F66046; ;
+            }
+            .tab2-item-content{
+                width: 622px;
+                height: 182px;
+                background: #FFFFFF;
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 35px;
+                box-sizing: border-box;
+                .tab2-item-content-one{
+                    text-align: left;
+                    >div:nth-of-type(1){
+                        font-size: 28px;
+                        color: #333333;
+                        letter-spacing: 0;
+                        font-weight: 400;
+                        margin-bottom: 10px;
+                        max-width: 400px;
+                        overflow: hidden;
+                        text-overflow: ellipsis;
+                        white-space: nowrap;
+                    }
+                    >div:nth-of-type(2){
+                        font-size: 24px;
+                        color: #999999;
+                        letter-spacing: 0;
+                    }
+                    >div:nth-of-type(3){
+                        font-size: 24px;
+                        color: #999999;
+                        letter-spacing: 0;
+                        font-weight: 400;
+                    }
+                }
+                .tab2-item-content-two{
+                        font-size: 28px;
+                        color: #2E7BFF;
+                        letter-spacing: 0;
+                        text-align: right;
+                        font-weight: 400;
+                        
+                        &-error {
+                            color: #F66046;
+                        }
+                }
+            }
+        }
+        .tab2-item:nth-of-type(1){
+            .tab2-item-icon::before{
+                display: none;
+            }
+        }
+    }
+
+}

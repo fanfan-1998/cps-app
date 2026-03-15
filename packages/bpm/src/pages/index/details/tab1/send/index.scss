@@ -1,0 +1,55 @@
+.send-items {
+  .schedule-top {
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    justify-content: space-between;
+    text-indent: .5em;
+
+    .search {
+      position: relative;
+      .at-icon {
+        margin-left: 10px;
+      }
+
+      display: flex;
+      align-items: center;
+      width: 564px;
+      height: 68px;
+      border-radius: 40px;
+      background: #FAFAFA ;
+      border-radius: 34px;
+
+      .at-input {
+        background-color: transparent;
+        height: 40px;
+        padding: 10px 0px;
+        color: #999999;
+        margin-left: 20px;
+
+        .weui-input {
+          font-size: 26px;
+          color: #333;
+        }
+
+        input::placeholder {
+          color: #999999;
+        }
+      }
+    }
+  }
+  .send-items-list{
+      max-height: 600px;
+      overflow: hidden;
+      overflow-y: scroll;
+      .at-checkbox__title{
+        font-size: 26px;
+        color: #333333;
+        letter-spacing: 0;
+        font-weight: 400;
+      }
+  }
+}
+@import "~taro-ui-vue/src/style/components/checkbox.scss";
+@import "~taro-ui-vue/src/style/components/icon.scss";

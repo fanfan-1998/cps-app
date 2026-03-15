@@ -1,0 +1,75 @@
+.withdrawalrule-wrap {
+  width: 100%;
+  height: 100%;
+  padding: 24px 24px 102px 24px;
+  box-sizing: border-box;
+  .withdrawalrule {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    padding: 52px 30px 0 30px;
+    box-sizing: border-box;
+    background: url("../../assets/images/profit/withdrawalrule@2x.png") no-repeat center;
+    background-size: 100%;
+    .header {
+      height: 42px;
+      font-family: PingFangSC-Medium;
+      font-size: 30px;
+      letter-spacing: 0;
+      font-weight: 500;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .sp2 {
+        margin: 0 20px;
+      }
+      .sp1,.sp3 {
+        width: 30px;
+        height: 30px;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 30px 30px;
+      }
+      .sp3 {
+        background-image:url("../../assets/images/index/title-right.png");
+      }
+      .sp1 {
+        background-image:url("../../assets/images/index/title-left.png");
+      }
+    }
+    .content {
+      font-size: 24px;
+      
+    }
+  }
+  .line-box {
+    width: 100%;
+    height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .line-wrap {
+      width: 100%;
+      position: relative;
+    }
+    .bm-line-solid::after {
+      border-bottom: 1px dashed #cccccc;
+    }
+    .left-cir, .right-cir {
+      position: absolute;
+      top: -15px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #F8F8F8;
+    }
+    .left-cir {
+      left: -45px;
+      
+    }
+    .right-cir {
+      right: -45px;
+    }
+  }
+}

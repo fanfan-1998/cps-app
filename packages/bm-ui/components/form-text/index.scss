@@ -1,0 +1,11 @@
+.bm-form-text {
+    width: 100%;
+    min-height: 32px;
+    line-height: 32px;
+    display: block;
+    font-size: 28px;
+    color: $color-text-base;
+    .bm-form-item-text {
+        display: inline-block;
+    }
+}

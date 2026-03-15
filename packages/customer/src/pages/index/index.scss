@@ -1,0 +1,179 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.bm-layout-theme-branch {
+  // background-size: 100vw;
+  // margin-bottom: 120px;
+
+}
+.top{
+  height: 66px;
+  width: 100%;
+
+  background-color: rgb(255, 255, 255);
+  .search-input{
+    line-height: 66px;
+    .at-input {
+      // height: 66px;
+      padding:0 6px!important;
+      background-color: rgb(242,242,242);
+      border-radius: 24px;
+      font-size: 18px;
+    }
+  }
+}
+.pic{
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  // 图片等比例放大
+  background-size: 100% 100%;
+  // background-color: rgb(8, 56, 56);
+  background-image:url($images-base-url + "/customer-index-image-2.jpg");
+
+  .activity-button {
+    position: absolute;
+    width: 80vw;
+    left: 10vw;
+    bottom: 10vw;
+    height: 90px;
+    line-height: 90px;
+    text-align: center;
+    color: #fdd59a;
+    border: 1px solid #fdd59a;
+    font-size: 32px;
+    border-radius: 200px;
+  }
+
+}
+.content{
+  padding: 0 30px;
+}
+
+
+.acticity-content {
+  .acticity-content-item {
+    margin-bottom: 30px;
+    .title {
+      font-weight: 600;
+      color: #333333;
+      font-size: 36px;
+    }
+    .content {
+      margin-top: 30px;
+      color: #555555;
+      font-size: 30px;
+    }
+    .reward-list {
+      .reward-list-item {
+        margin-top: 30px;
+        padding: 10px 30px 10px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 32px;
+        border-radius: 10px;
+        position: relative;
+
+        .icon {
+          margin-right: 20px;
+          width: 90px;
+          height: 90px;
+          background-size: contain !important;
+        }
+        .name {
+          display: flex;
+          align-items: center;
+        }
+      }
+      .reward-1 {
+        background: linear-gradient(to right, #fffffe, #fce9e9);
+        .icon {
+          background: url($images-base-url + "/index/jiangxiang.png") no-repeat center;
+        }
+      }
+      .reward-2 {
+        background: linear-gradient(to right, #fefef9, #fdefb1);
+        .icon {
+          background: url($images-base-url + "/index/jiangxiang-2.png") no-repeat center;
+        }
+      }
+      .reward-3 {
+        background: linear-gradient(to right, #fdfeff, #eff4fd);
+        .icon {
+          background: url($images-base-url + "/index/jiangxiang-3.png") no-repeat center;
+        }
+      }
+      .reward-4 {
+        height: 91px;
+        line-height: 91px;
+        padding-left: 111px;
+        background: linear-gradient(to right, #fdfeff, #e6e9ec);
+      }
+    }
+  }
+}
+
+.auth-content {
+  .welcome-text {
+    .title {
+      font-size: 30px;
+      font-weight: 600;
+      color: #333333;
+    }
+    .info {
+      margin-top: 20px;
+      font-size: 28px;
+      color: #999999;
+    }
+  }
+  .auth-text {
+    margin-top: 40px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+
+    .tick {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #979797;
+      box-sizing: border-box;
+      border-radius: 8px;
+      margin-right: 12px;
+    }
+
+    .tick-checked {
+      background: url($images-base-url + '/tick-checked@2x.png') no-repeat center;
+      background-size: 34px 34px;
+      border: none;
+    }
+    .text1 {
+      color: #999999;
+    }
+
+    .text2 {
+      color: #0E5DC3;
+    }
+  }
+  .auth-button {
+    width: 80%;
+    margin: 50px auto 0;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 100px;
+    // padding: 10px 0;
+    height: 80px;
+    line-height: 80px;
+    font-size: 32px;
+    display: block;
+  }
+  
+}
+.image-container {
+  // padding: 20px;
+  img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    height: 100vh;
+  }
+}

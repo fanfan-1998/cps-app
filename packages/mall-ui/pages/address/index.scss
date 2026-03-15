@@ -1,0 +1,157 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.mall-address-page {
+  .address {
+    width: 100%;
+  }
+  .footer {
+    box-sizing: border-box;
+    background: #ffffff;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: space-between;
+    bottom: 0;
+    height: 140px;
+    padding: 0 30px 40px;
+    .bm-button {
+      width: 100%;
+    }
+
+  
+  }
+  
+  .add-address-dialog {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: rgba($color: #000000, $alpha: 0.5);
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    .address-content {
+      width: 90vw;
+      height: 700px;
+      background: #ffffff;
+      border-radius: 30px;
+      position: relative;
+      .header {
+        text-align: center;
+        font-size: 32px;
+        color: #333333;
+        height: 90px;
+        line-height: 90px;
+        border-bottom: 1px solid #e1e1e1;
+      }
+      .content {
+        padding: 30px;
+        .row {
+          display: flex;
+          align-items: center;
+          font-size: 28px;
+          color: #666666;
+          margin-bottom: 20px;
+          .title {
+            color: #999999;
+            width: 120px;
+            margin-right: 10px;
+            line-height: 46px;
+          }
+          .input {
+            flex: 1;
+            height: 46px;
+            line-height: 46px;
+            text-align: right;
+          }
+          .textarea {
+            height: 100px !important;
+            width: 100%;
+            text-align: right;
+          }
+  
+          .textarea-container {
+            padding-top: 8px;
+            flex: 1;
+          }
+  
+          &.flex-start {
+            align-items: flex-start;
+          }
+          .location {
+            flex: 1;
+            line-height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            
+            .location-icon {
+              background: url($images-base-url + "/nav-icon.png")
+                no-repeat center;
+              background-size: contain;
+              width: 26px;
+              height: 26px;
+              margin-left: 10px;
+            }
+          }
+  
+          .default-address {
+            width: 24px;
+            height: 24px;
+            border-radius: 100%;
+            border: 1px solid #e1e1e1;
+            margin-right: 10px;
+  
+            &.default {
+              position: relative;
+              border: 1px solid #bd4646;
+  
+              &::before {
+                position: absolute;
+                display: block;
+                content: "";
+                width: 16px;
+                height: 16px;
+                border-radius: 16px;
+                background: #bd4646;
+                top: 4px;
+                left: 4px;
+              }
+            }
+          }
+        }
+        .row-default {
+          margin-top: 40px;
+          .set-default {
+            display: flex;
+            align-items: center;
+          }
+        }
+        .bm-button {
+          margin-top: 20px;
+          width: 100%;
+        }
+      }
+      .close {
+        position: absolute;
+        bottom: -100px;
+        left: 50%;
+        margin-left: -25px;
+        width: 50px;
+        height: 50px;
+        background: url($images-base-url + "/close@2x.png")
+          no-repeat center;
+        background-size: contain;
+      }
+    }
+  }
+
+  .bm-button-linear-red {
+    background-image: linear-gradient(90deg, #ffaf9c 0%, #ff6e63 100%) !important;
+  }
+
+  
+}

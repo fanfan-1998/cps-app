@@ -1,0 +1,181 @@
+.details{
+    background-color: #F8F8F8;
+    .swipper{
+        width: 750px;
+        height: 750px;
+        .slide-image{
+            width: 100%;
+            height: 100%;
+        }
+        .swiper-pagination-hidden{
+            opacity: 0.8 !important;
+        }
+        .swiper-pagination-bullet-active{
+            background-color: #0E5DC3 !important;
+        }
+    }
+    .line{
+        background: #FFFFFF;
+        font-size: 30px;
+        padding: 20px;
+        letter-spacing: 0;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }    
+    .bottom{
+        background: #FFFFFF;
+        width: 100%;
+        height: 118px;
+        position: fixed;
+        bottom: 0;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 10px;
+        .left{
+            display: flex;
+            font-size: 24px;
+            color: #333333;
+            font-weight: 500;
+            .title{
+                color: #999999;; 
+            }
+        }
+        .right{
+            font-size: 34px;
+            display: flex;
+            justify-content: space-between;
+            .buy{
+                width: 212px;
+                height: 72px;
+                background-image: linear-gradient(90deg, #1479CD 0%, #0E5DC3 100%);
+                border: none;
+                color: #FFFFFF;
+            }
+        }
+    }
+    .button{
+        width: 210px;
+        height: 68px;
+        line-height: 68px;
+        border: 1px solid #333333;
+        border-radius: 44px;
+        text-align: center;
+        margin-left: 10px;
+    }
+    .integrals{
+        font-size: 36px;
+        color: #F66046;
+        letter-spacing: 0;
+    }
+    .img-container{
+        padding-bottom: 120px;
+        img{
+            width: 100%;
+        }        
+    }
+    .float-layout-container{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        img{
+            width: 240px;
+            height: 240px;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .title{
+            width: 378px;
+            font-size: 30px;
+            color: #333333;
+            letter-spacing: 0;
+            font-weight: 500;
+            white-space: normal;
+            overflow: hidden;//超出隐藏
+            text-overflow: ellipsis;//超出文本设置为...
+            display:-webkit-box;//转换为盒子模型
+            -webkit-line-clamp: 2;//设置文本为2行
+            -webkit-box-orient: vertical;//从顶部向底部垂直布置子元素
+        }
+        .integrals{
+            font-size: 28px;
+        }
+
+    }
+    .at-float-layout__container{
+        min-height: 400px;
+        border-radius: 34px 34px 0px 0px;
+        .layout-body{
+            min-height: 400px;
+            .layout-body__content{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                min-height: 400px;
+                .button-container{
+                    flex: 1;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    .buy{
+                        width: 642px;
+                        height: 88px;
+                        line-height: 88px;
+                        font-size: 34px;
+                        font-weight: 400;
+                        color: #FFFFFF;
+                        background-image: linear-gradient(90deg, #1479CD 0%, #0E5DC3 100%);
+                        border-radius: 44px;
+                        border: none;
+                    }
+                }
+
+            }
+
+        }
+        .at-input-number{
+            display: flex;
+            align-items: center;
+        }
+        .close{
+            position: absolute;
+            right: 20px;
+            bottom: 450px;
+            width: 48px;
+            height: 48px;
+            background-image: url('../../assets/images/close.png');
+            background-position: center;
+            background-size: 48px 48px;
+        }
+        
+    }
+    .package-box {
+        position: fixed;
+        right: 24px;
+        bottom: 20%;
+        width: 108px;
+        height: 108px;
+        .package {
+          width: 100%;
+          height: 100%;
+        }
+        .number {
+          width: 40px;
+          height: 40px;
+          line-height: 40px;
+          text-align: center;
+          background: #F66046;
+          border-radius: 50%;
+          border: 2px solid #fff;
+          position: absolute;
+          top: 10px;
+          right: 12px;
+          z-index: 10;
+          font-size: 12px;
+          color: #fff;
+        }
+    }
+}

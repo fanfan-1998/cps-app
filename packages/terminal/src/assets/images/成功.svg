@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="160px" height="160px" viewBox="0 0 160 160" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>成功</title>
+    <defs>
+        <linearGradient x1="0%" y1="50.0001407%" x2="99.9998825%" y2="50.0001407%" id="linearGradient-1">
+            <stop stop-color="#1479CD" offset="0%"></stop>
+            <stop stop-color="#0E5DC3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="4确认签收成功" transform="translate(-295.000000, -690.000000)">
+            <g id="编组-10" transform="translate(141.000000, 622.000000)">
+                <g id="成功" transform="translate(154.000000, 68.000000)">
+                    <ellipse id="椭圆形" fill="#1479CD" opacity="0.06" cx="79" cy="145.5" rx="50" ry="6.5"></ellipse>
+                    <circle id="椭圆形" fill="url(#linearGradient-1)" cx="80" cy="74" r="65"></circle>
+                    <g id="chenggong" transform="translate(56.000000, 50.000000)" fill="#FFFFFF" fill-rule="nonzero">
+                        <path d="M20.3458889,35.7863333 C20.3458889,35.7863333 33.6738889,10.1048889 49,0 C47.1162222,4.84011111 47.7913333,13.9105556 49,18.7397778 C41.5302222,20.4547778 26.1496667,39.6246667 21.1734444,49 C15.3866528,41.6756442 8.186115,35.5897178 0,31.1041111 L8.085,23.3838889 L20.3458889,35.7863333 Z" id="路径"></path>
+                    </g>
+                    <rect id="矩形" x="0" y="0" width="160" height="160"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

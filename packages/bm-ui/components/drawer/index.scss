@@ -1,0 +1,97 @@
+.bm-drawer {
+  
+
+  .title {
+    height: 90rpx;
+    line-height: 90rpx;
+    padding: 0rpx 24rpx;
+    border-bottom: 1rpx solid #DDD;
+    font-size: 28rpx;
+    color: #333333;
+    font-weight: 500;
+  }
+
+  .bm-drawer-content {
+    flex: 1;
+    padding: 24px;
+    overflow-y: scroll;
+  }
+
+  .at-drawer__content {
+    width: 600px !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bm-drawer-footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .bm-form {
+    padding: 0 24px;
+  
+    &-label {
+      font-size: 24px;
+      color: #333333;
+    }
+  
+    &-content {
+      padding: 20px 0px;
+  
+      .at-input {
+        margin: 0px;
+        padding: 18px 38px;
+        background: #FAFAFA;
+      }
+    }
+  
+    &-btn {
+      position: unset;
+      // bottom: 0px;
+      display: flex !important;
+      flex-direction: row;
+      width: 100%;
+  
+      .at-button {
+        width: 50%;
+        border: none;
+        border-radius: 0px;
+      }
+    }
+  
+    // 原生input样式
+    .protogenesis-input {
+      // input框添加边框一级圆角
+      border-radius: 4px;
+      border-bottom: 1px solid #E5E5E5;
+      // input框内边距
+      padding: 0 10px;
+      // input框高度
+      height: 40px;
+      // input框字体大小
+      // font-size: 14px;
+      // input框字体颜色
+      color: #333333;
+      // input框背景色
+      background-color: #FFFFFF;
+      // input框宽度
+      width: 100%;
+  
+    }
+  
+  }
+  
+  .drawer-search-btn {
+    width: 50%;
+    height: 90px;
+    line-height: 90px;
+    text-align: center;
+    background: #0E5DC3;
+    color: #fff;
+    font-size: 36px;
+    display: inline-block;
+  
+  }
+}
+

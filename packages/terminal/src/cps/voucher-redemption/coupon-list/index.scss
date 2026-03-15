@@ -1,0 +1,116 @@
+.coupon-list{
+  background-color: #f3f3f3;
+  padding: 10px;
+  overflow: hidden;
+  .search-content{
+    .iconfont{
+      font-size: 24px;
+    }
+    .search-row{
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 10px 6px;
+    }
+    .search-row div{
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      width: 150px;
+      &:first-child{
+        justify-content: flex-start;
+      }
+    }
+    .search-row-input{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #fff;
+      border: 1px solid #e1e1e1;
+      border-radius: 40px;
+      padding: 0 20px;
+      font-size: 28px;
+      input {
+        flex-grow: 2;
+        padding: 10px 0;
+
+      }
+
+      div{
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+  .page-center{
+    padding: 10px 0;
+    overflow: hidden;
+    .placeholder-box{
+      height: 80%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      span{
+        color: #8a5500;
+        letter-spacing: 20px;
+      }
+    }
+    > .page-center-card{
+      background-color: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+      .card-title {
+        display: flex;
+        align-items: center;
+        font-size: 28px;
+        color: #333;
+        margin-bottom: 20px;
+        .weight{
+          font-weight: bold;
+          font-size: 32px;
+          margin-right: 20px;
+        }
+      }
+      .value {
+        flex-shrink: 0;
+        color: #7b7b7b;
+      }
+      .label{
+        //width: 180px;
+      }
+      p {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0;
+        font-size: 28px;
+      }
+    }
+  }
+  .float-button {
+    left: 85%;
+    top: 80%;
+    z-index: 10;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    color: #fff;
+    text-align: center;
+    line-height: 100px;
+    background-color: #a97c24;
+    border-radius: 50%;
+
+  }
+  .page-button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    div{
+      width: 80%;
+      height: 80px;
+    }
+  }
+}

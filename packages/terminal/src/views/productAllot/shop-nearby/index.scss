@@ -1,0 +1,115 @@
+.shop-nearby {
+  height: 100vh;
+  padding: 20px;
+  background-color: #f1f1f1;
+  box-sizing: border-box;
+}
+
+.search-content {
+  margin-bottom: 20px;
+  .iconfont {
+    font-size: 24px;
+  }
+  .search-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px 6px;
+    div {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      width: 150px;
+      &:first-child {
+        justify-content: flex-start;
+      }
+    }
+  }
+  .search-row-input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 40px;
+    padding: 0 20px;
+    font-size: 28px;
+    input {
+      flex-grow: 2;
+      padding: 10px 0;
+    }
+
+    div {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+
+.shop-nearby .shop-nearby-card {
+  padding: 20px;
+  background-color: #fff;
+  font-size: 28px;
+  color: #010101;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.shop-nearby-card  div {
+  //display: flex;
+  //justify-content: space-between;
+  margin-bottom: 20px;
+}
+.shop-nearby-card > div > p {
+  margin-bottom: 20px;
+  display: flex;
+}
+.shop-nearby-card .shop-nearby-card_row .label {
+  margin-right: 20px;
+}
+.shop-nearby-card div.shop-nearby-card_title {
+  font-weight: 600;
+  font-size: 30px;
+  margin-bottom: 30px;
+  justify-content: space-between;
+}
+
+.shop-nearby-card_title .title_label {
+  font-size: 24px;
+  font-weight: 400;
+}
+div.item-card-button {
+  justify-content: flex-end;
+}
+.button-sxg {
+  width: 182rpx;
+  height: 64rpx;
+  background: #ffffff;
+  border-radius: 32rpx;
+  border: 1rpx solid #222222;
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 500;
+  font-size: 26rpx;
+  color: #222222;
+  line-height: 64rpx;
+  text-align: center;
+  font-style: normal;
+}
+.iocn6 {
+  width: 48rpx;
+  height: 48rpx;
+  margin-right: 12rpx;
+}
+.flex {
+  display: flex;
+  align-items: center;
+}
+.icon7 {
+  width: 26rpx;
+  height: 26rpx;
+  margin-right: 8rpx;
+}
+.black {
+  background: #f9f9f9;
+  border-radius: 4rpx;
+  padding: 20px 32rpx;
+  box-sizing: border-box;
+}

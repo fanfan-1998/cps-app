@@ -1,0 +1,21 @@
+{
+  "name": "util",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bm-ui": "1.0.0",
+    "@tarojs/taro": "3.6.5",
+    "@crm/weapp-utils": "1.1.3",
+    "ansi-regex": "6.1.0",
+    "ansi-styles": "3.2.1",
+    "strip-ansi": "7.1.0",
+    "string-width": "3.1.0",
+    "wrap-ansi": "5.1.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

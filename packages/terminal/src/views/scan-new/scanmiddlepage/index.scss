@@ -1,0 +1,133 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scan-middle {
+  background: url($images-base-url + '/redpacket-open-bg-new.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 194vw;
+  position: relative;
+  // min-height: 100vh;
+
+  .close {
+    position: absolute;
+    padding: 10px 20px;
+    border-radius: 100px;
+    top: 5vw;
+    left: 5vw;
+    font-size: 28px;
+    color: #e9e9e9;
+    background-color: rgba($color: #000000, $alpha: 0.5);
+  }
+
+  .open-button {
+    width: 40vw;
+    height: 40vw;
+    background: url($images-base-url + '/redpacket-open-button.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 66vw;
+    left: 30vw;
+  }
+  .open-button-animation {
+    animation: buttonScale 2s infinite;
+  }
+  .open-button-opened {
+    animation: buttonLeave 1s forwards;
+  }
+
+  .reward {
+    position: absolute;
+    top: 86vw;
+    width: 100%;
+    text-align: center;
+    color: #ffebb4;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    
+    .number {
+      font-size: 80px;
+      font-weight: 600;
+      margin: 0 10px;
+    }
+  }
+  .reward-animation {
+    animation: rewardShow 1s forwards;
+  }
+
+  .tips {
+    position: absolute;
+    top: 95vw;
+    width: 100%;
+    color: #ffffff;
+    font-size: 24px;
+    padding-left: 22vw;
+    animation: tipsShow 1s forwards;
+  }
+
+  .reward-button {
+    position: absolute;
+    top: 136vw;
+    width: 100%;
+
+    .button {
+      height: 80px;
+      line-height: 80px;
+      font-size: 36px;
+
+      width: 40%;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 80px;
+      background: linear-gradient(180deg, #ffebb4, #fffd49);
+    }
+  }
+}
+
+@keyframes buttonScale {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes buttonLeave {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+    top: 66vw;
+  }
+  100% {
+    transform: scale(0);
+    opacity: 0;
+    top: 36vw;
+  }
+}
+@keyframes rewardShow {
+  0% {
+    opacity: 0;
+    top: 86vw;
+  }
+
+  100% {
+    opacity: 1;
+    top: 66vw;
+  }
+}
+@keyframes tipsShow {
+  0% {
+    opacity: 0;
+    top: 106vw;
+  }
+
+  100% {
+    opacity: 1;
+    top: 95vw;
+  }
+}

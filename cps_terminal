@@ -1,0 +1,61 @@
+pipeline{
+    agent any
+    environment{
+        PATH="/root/.nvm/versions/node/v14.16.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/usr/java/jdk1.8.0_151/bin:/usr/local/apache-maven-3.6.3/bin:/usr/local/gradle-6.7.1/bin:/root/bin"
+        Branch="dev" //发布版本分支
+    }
+    stages{
+        stage ('SCM形式检出源码') {
+            steps {
+                print('代码更新')
+                checkout(scm)
+            }
+        }
+
+        stage('清除terminal目录'){
+            steps{
+                print('清除terminal目录')
+                script{
+					def jpath="${WORKSPACE}/packages/terminal"
+					sh(script:"rm -fr ${jpath}/www/terminal;")
+				}
+            }
+        }
+
+		stage('安装依赖'){
+            steps{
+                print('npm install 安装lerna')
+                script{
+					def jpath="${WORKSPACE}"
+					sh(script:"cd ${jpath}/;npm install;npm run clean;npm run bootstrap;")
+				}
+            }
+        }
+
+        stage('编译项目'){
+            steps{
+                print('编译项目')
+                script{
+                    def jpath="${WORKSPACE}/packages/terminal"
+					sh(script:"cd ${jpath}/;npm run build:h5;")
+				}
+            }
+        }
+
+		stage('启动项目'){
+            steps{
+                print('启动前端PM2后端')
+                script{
+					def jpath="${WORKSPACE}/packages/terminal"
+                    // 判断当前是否正在运行该项目， 如果没有该项目在运行，out直接返回空
+                    out = sh(script: "ps -ef | grep terminal | grep -v grep | cut -c 9-15", returnStdout:true).toString().trim();
+                    if(out != "") {
+                        sh(script:"cd ${jpath}/www;npm install;pm2 stop terminal;pm2 start;")
+                    }else {
+                        sh(script:"cd ${jpath}/www;npm install;pm2 start;")
+                    }
+				}
+            }
+        }
+    }
+}

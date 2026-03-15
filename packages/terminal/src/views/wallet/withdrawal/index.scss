@@ -1,0 +1,80 @@
+.withdrawal-wrap {
+  width: 100%;
+  height: 100%;
+  font-family: PingFangSC-Medium;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  .header {
+    width: 100%;
+    height: 138px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    padding: 24px;
+    box-sizing: border-box;
+    .left {
+      width: 224px;
+      height: 100%;
+    }
+    .right {
+      .text2 {
+        font-size: 20px;
+        color: #999999;
+      }
+    }
+  }
+  .content {
+    width: 100%;
+    height: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+    &-item {
+      height: 304px;
+      border-radius: 8px;
+      background: #fff;
+      padding: 30px 21px 37px 21px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      .title {
+        font-size: 34px;
+        font-weight: 500;
+        flex: 1;
+      }
+      .input-box {
+        height: 88px;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #DDDDDD;
+        font-size: 30px;
+        margin-bottom: 28px;
+        .left {
+          font-size: 50px;
+          letter-spacing: 0;
+          font-weight: 500;
+          margin-right: 28px;
+          margin-left: 5px;
+        }
+      }
+      .label {
+        font-size: 24px;
+        color: #999999;
+        .text1{
+          color: #EB4251;
+        }
+        .text2 {
+          color: #995a00;
+          // text-decoration: underline;
+          border-bottom: 1px solid $color-brand;
+        }
+      }
+    }
+  }
+  .footer {
+    margin-bottom: 218px;
+  }
+}

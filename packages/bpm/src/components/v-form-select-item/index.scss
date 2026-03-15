@@ -1,0 +1,17 @@
+
+.form_select_item {
+  display: flex;
+  align-items: center;
+  padding: 16px 0;
+  margin-left: 0;
+  .form-select-placeholder {
+    color: #b2b2b2;
+    font-size: 28px;
+    text-align: right;
+  }
+
+  .form-select-value {
+    font-size: 28px;
+    text-align: right;
+  }
+}

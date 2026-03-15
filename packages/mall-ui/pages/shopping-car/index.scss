@@ -1,0 +1,193 @@
+@import "taro-ui-vue/src/style/components/swipe-action.scss";
+.mall-shopping-car-page {
+  width: 100%;
+  padding: 0 30px 200px;
+  box-sizing: border-box;
+  .car-list-item {
+    margin-top: 20px;
+  }
+
+  .car-item {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    box-shadow: 0 0 20px rgba($color: #000000, $alpha: 0.1);
+    border-radius: 10px;
+    
+    padding: 20px;
+    box-sizing: border-box;
+    
+    .shopping-car-info {
+      padding-left: 20px;
+    }
+
+    .car-info {
+      display: flex;
+      .img-container {
+        position: relative;
+
+        .down-shelf-tips {
+          position: absolute;
+          font-size: 24px;
+          color: #ffffff;
+          background: rgba($color: #000000, $alpha: 0.4);
+          text-align: center;
+          border-radius: 100px;
+          width: 120%;
+          left: -10%;
+          top: 50%;
+          margin-top: -25px;
+          height: 50px;
+          line-height: 50px;
+        }
+      }
+
+      .car-img {
+        width: 130px;
+        height: 130px;
+      }
+      .car-detail {
+        padding-left: 20px;
+        .car-title {
+          color: #444444;
+        }
+
+        .car-text {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 40px;
+
+          .integral {
+            color: #ff6e63;
+            font-size: 26px;
+          }
+          .car-num {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+
+            .num-button {
+              box-sizing: border-box;
+              width: 60px;
+              height: 50px;
+              border: 2px solid #e1e1e1;
+              text-align: center;
+              line-height: 50px;
+              color: #999999;
+              font-size: 26px;
+            }
+            .num-input {
+              width: 100px;
+              height: 50px;
+              line-height: 50px;
+              border: 2px solid #e1e1e1;
+              border-left: none;
+              border-right: none;
+              text-align: center;
+              color: #999999;
+              font-size: 28px;
+              box-sizing: border-box;
+            }
+          }
+        }
+      }
+    }
+
+    .total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 20px;
+      text-align: right;
+      color: #777777;
+      font-size: 26px;
+
+      .down-shelf-tips {
+        color: #ff6e63;
+        font-size: 24px;
+      }
+    }
+  }
+
+  .flex-1 {
+    flex: 1;
+  }
+  .flex {
+    display: flex;
+  }
+
+  .footer {
+    position: fixed;
+    bottom: 0;
+    height: 140px;
+    width: 100vw;
+    background: #ffffff;
+    left: 0;
+    padding: 0 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    box-sizing: border-box;
+    z-index: 999;
+
+    .bm-button {
+      width: 260px;
+    }
+    .bm-button-linear-red {
+      background-image: linear-gradient(90deg, #ffaf9c 0%, #ff6e63 100%) !important;
+    }
+
+    .option-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 26px;
+      color: #787878;
+      &:first-of-type {
+        margin-bottom: 10px;
+      }
+      
+      .checkbox {
+        display: flex;
+        align-items: center;
+        font-size: 26px;
+      }
+
+      .selected {
+        font-size: 26px;
+        margin-left: 30px;
+      }
+
+      .row-1 {
+        display: flex;
+        align-items: center;
+      }
+    }
+   
+  }
+}
+
+/* 未选中的背景样式 */
+checkbox .wx-checkbox-input{
+  width: 40px; 
+  height: 40px; 
+  border-radius: 50%;
+}
+checkbox .wx-checkbox-input.wx-checkbox-input-checked{
+  border: 1px solid #4281dd !important;
+  background:#4281dd !important;
+}
+checkbox.c-radio .wx-checkbox-input.wx-checkbox-input-checked{
+  border: 1px solid #ff6e63 !important;
+  background:#ff6e63 !important;
+}
+checkbox .wx-checkbox-input.wx-checkbox-input-checked::before{
+  border-radius: 50%;
+  text-align: center;
+  font-size:32px; 
+  color:#FFF; 
+  background: transparent;
+  transform:translate(-50%, -50%) scale(1);
+  -webkit-transform:translate(-50%, -50%) scale(1);
+}

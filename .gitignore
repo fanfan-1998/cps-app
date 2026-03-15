@@ -1,0 +1,21 @@
+dist/
+deploy_versions/
+.temp/
+.rn_temp/
+node_modules/
+packages/*/node_modules
+packages/*/www/dist
+.DS_Store
+www/dist
+www/logs
+package-lock.json
+
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

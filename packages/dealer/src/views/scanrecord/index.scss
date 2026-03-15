@@ -1,0 +1,31 @@
+.scanrecord-wrapper {
+  .bm-body {
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  .scanrecord {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 88px;
+    background: #FFFFFF;
+    border-radius: 8px;
+    font-size: 28px;
+    padding: 0 30px;
+    margin-bottom: 24px;
+    .left {
+      display: flex;
+      align-items: center;
+      .img {
+        width: 34px;
+        height: 34px;
+        margin-right: 16px;
+      }
+    }
+    .right {
+      .bm-icon {
+        color: #B9B9B9;
+      }
+    }
+  }
+}

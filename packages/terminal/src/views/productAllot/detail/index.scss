@@ -1,0 +1,87 @@
+.product-allot-page {
+  padding: 20px;
+  .product-allot-body{
+    height: 77vh;
+    overflow: auto;
+  }
+  .product-allot-top{
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    height: 80px;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .product-allot-card{
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    font-size: 28px;
+
+    > div {
+      display: flex;
+      justify-content: space-between;
+      flex-grow: 2;
+      &:last-child{
+        border-bottom: none;
+      }
+      &.card_info_box{
+        border-bottom: 1px solid #e1e1e1;
+        padding-bottom: 20px;
+        >div{
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          flex-grow: 2;
+        }
+        .product-allot-card_row:last-child{
+          border-bottom: none;
+        }
+      }
+      img{
+        width: 190px;
+        height: 200px;
+        flex-shrink: 0;
+        background-color: #ccc;
+        border-radius: 10px;
+        margin-right: 20px;
+      }
+    }
+
+
+    .product-allot-card_title {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .product-allot-card_row {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #e1e1e1;
+      padding: 10px;
+      .value{
+        color: #858585;
+      }
+      .label {
+        color: #101010;
+      }
+    }
+
+  }
+  .page-button{
+    width: 100%;
+    position: fixed;
+    bottom: 50px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    div{
+      width: 80%;
+      height: 80px;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.verify-code {
+  .form-item-control-flex {
+    margin-bottom: 20px;
+    padding: 20px 20px;
+    border-radius: 8px;
+    background: #f5f5f5;
+  }
+  .control {
+    flex: 1;
+  }
+  .code-text {
+    width: 180px;
+    text-align: center;
+    font-size: 28px;
+  }
+  .form-remarks {
+    font-size: 24px;
+    color: #999999;
+  }
+
+}

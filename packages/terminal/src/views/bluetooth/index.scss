@@ -1,0 +1,158 @@
+/* 整体容器：居中+间距 */
+.container {
+    padding: 30rpx 24rpx;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+}
+
+/* 按钮组：横向排列+间距 */
+.btn-group {
+    display: flex;
+    gap: 20rpx;
+    margin-bottom: 40rpx;
+    flex-wrap: wrap;
+    /* 屏幕较小时自动换行 */
+}
+
+/* 通用按钮样式：圆润+阴影+内边距 */
+.btn-group button {
+    flex: 1;
+    /* 按钮均分宽度 */
+    min-width: 200rpx;
+    /* 最小宽度，避免过窄 */
+    height: 80rpx;
+    line-height: 80rpx;
+    border-radius: 40rpx;
+    font-size: 32rpx;
+    font-weight: 500;
+    border: none;
+    box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+}
+
+/* 按钮区分配色：功能辨识度 */
+/* 打开蓝牙（主操作）- 蓝色 */
+.btn-open {
+    background-color: #2f80ed;
+    color: #fff;
+}
+
+.btn-open:active {
+    background-color: #1e68d1;
+    /* 点击按压效果 */
+}
+
+/* 关闭蓝牙（次要操作）- 灰色 */
+.btn-close {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-close:active {
+    background-color: #d0d0d0;
+}
+
+/* 断开连接（危险操作）- 红色 */
+.btn-disconnect {
+    background-color: #e53935;
+    color: #fff;
+}
+
+.btn-disconnect:active {
+    background-color: #c62828;
+}
+
+/* 设备列表：背景+圆角 */
+.device-list {
+    background-color: #fff;
+    border-radius: 24rpx;
+    padding: 20rpx;
+    box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+}
+
+/* 单个设备项：间距+hover效果 */
+.device-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24rpx 16rpx;
+    border-bottom: 1rpx solid #f0f0f0;
+    border-radius: 16rpx;
+    margin-bottom: 8rpx;
+    transition: background-color 0.2s ease;
+}
+
+/* 最后一项移除下边框 */
+.device-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* 点击/hover反馈 */
+.device-item:active,
+.device-item:hover {
+    background-color: #fafafa;
+}
+
+/* 设备名称：加粗+颜色 */
+.device-item text:first-child {
+    font-size: 30rpx;
+    color: #333;
+    font-weight: 500;
+    max-width: 400rpx;
+    /* 防止名称过长溢出 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 已连接标识：绿色+小标签 */
+.device-item text:last-child {
+    font-size: 26rpx;
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    padding: 6rpx 16rpx;
+    border-radius: 16rpx;
+}
+
+/* 接收数据区域：区分显示 */
+.received-data {
+    margin-top: 30rpx;
+    padding: 24rpx;
+    background-color: #fff;
+    border-radius: 24rpx;
+    font-size: 28rpx;
+    color: #666;
+    box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+    min-height: 120rpx;
+    display: flex;
+    align-items: center;
+}
+
+/* 无数据时的提示 */
+.received-data:empty::before {
+    content: "等待接收蓝牙数据...";
+    color: #999;
+    font-style: italic;
+}
+
+/* 无设备提示 */
+.no-device {
+    text-align: center;
+    color: #999;
+    font-size: 28rpx;
+    padding: 40rpx 0;
+    background-color: #fff;
+    border-radius: 24rpx;
+    margin-bottom: 30rpx;
+    box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+}
+
+/* 已连接标签优化 */
+.connected-tag {
+    font-size: 26rpx;
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    padding: 6rpx 16rpx;
+    border-radius: 16rpx;
+}

@@ -1,0 +1,14 @@
+.notification {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+//   transform: translateX(-50%);
+  transform: translate(-50%, -50%);
+  border-radius: 12rpx !important;
+  text-align: center;
+  padding: 12px 20px;
+  background: #333;
+  color: #fff;
+  border-radius: 4px;
+  z-index: 9999;
+}

@@ -1,0 +1,65 @@
+.v-form{
+    .items{
+        .item{
+            display: flex;
+            margin-bottom: 38px;
+            .item-label{
+                font-size: 28px;
+                color: #333333;
+                letter-spacing: 0;
+                font-weight: 400;
+                min-width: 140px;
+                line-height: 68px;
+            }
+            .item-value{
+                width: 430px;
+                height: 68px;
+                background: #F9F9F9;
+                border-radius: 8px;
+                font-size: 28px;
+                color: #333333;
+                letter-spacing: 0;
+                font-weight: 400;
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                position: relative;
+                .weui-input{
+                    text-indent: 1em;
+                }
+                .at-icon{
+                    position: absolute;
+                    right: 30px;
+                }
+                .taro-textarea{
+                    background: #F9F9F9;
+                    border-radius: 8px;
+                    text-indent: 1em;
+                    padding-top: 10px;
+                    font-size: 28px;
+          
+                }
+                input[disabled],input:disabled{
+                    color: #333333 !important;
+                    opacity: 1;
+                }
+                textarea::placeholder {
+                    color: #9f9f9f;
+                    font-family:Arial, Helvetica, sans-serif;
+                  }
+            }
+            .value-details{
+                min-height: 156px;
+                .weui-input{
+                    min-height: 156px;
+                    width: 100%;
+                    white-space: pre-wrap;
+                    word-wrap: break-word;
+                }
+            }
+        }
+        .item:nth-last-child(1){
+            margin-bottom: 0;
+        }
+    }
+}

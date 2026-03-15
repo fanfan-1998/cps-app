@@ -1,0 +1,36 @@
+.collection-wrap{
+  padding: 30px;
+
+  .collection-content{
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      .form-title {
+      font-weight: 600;
+      font-size: 34px;
+      padding-left: 10px;
+      border-left: 6px solid #0778FF;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+    .activity-title{
+      display: flex;
+      font-size: 28px;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .text-color{
+      color: #2e7afb;
+    }
+
+    .at-image-picker__choose-btn {
+      border: 2px solid #d6e4ef;
+    }
+    .submit-btn {
+      margin-top: 40px;
+    }
+
+
+  }
+}

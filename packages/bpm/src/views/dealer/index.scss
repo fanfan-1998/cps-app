@@ -1,0 +1,113 @@
+@import "~taro-ui-vue/src/style/components/avatar.scss";
+.sfa-leave-wrap{
+  padding: 30px;
+
+  .sfa-leave-content{
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    .form-title {
+      font-weight: 600;
+      font-size: 34px;
+      padding-left: 10px;
+      border-left: 6px solid #0778FF;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+    .form-cell + .form-cell {
+      border-top: 2px solid #eae4e4;
+    }
+  
+    .at-input {
+      padding: 16px 0;
+      margin-left: 0;
+    }
+    .at-input__title {
+      width: 220px;
+      font-size: 28px;
+    }
+
+    .form-address .at-input__title {
+      width: 100px;
+    }
+
+    .at-switch{
+      display: flex;
+    }
+    .at-switch__title{
+      width: 220px;
+      font-size: 28px;
+    }
+    .weui-input ,.taro-textarea{
+      font-size: 28px;
+    }
+    .form-cell-title {
+      font-size: 28px;
+      color: #333;
+      padding-top: 16px;
+      line-height: 1.5;
+    }
+
+    .at-image-picker__choose-btn {
+      border: 2px solid #d6e4ef;
+    }
+    .submit-btn {
+      margin-top: 40px;
+    }
+
+  }
+
+  .userInfo{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .userDel{
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 30px;
+  }
+
+  .titleInfo{
+    display: flex;
+    .cell-img{
+      display: flex;
+      align-items: center;
+    }
+    .imgStyle{
+      width: 88px;
+      height: 88px;
+      flex: 18%;
+    }
+  }
+}
+.reset-list{ 
+  .item-content__info-title{
+    font-size:28px !important;
+  }
+  .at-list__item-extra{
+    flex:2 !important;
+    max-width:inherit !important;
+  }
+  .item-extra__info{
+    font-size:28px !important;
+    color:#b2b2b2 !important;
+    padding-right:0 !important;
+  }
+  .item-extra__icon-arrow{
+    color:$color-grey-2 !important;
+  }
+  .at-list__item{
+    padding:$spacing-v-lg 0 !important;
+  }
+  .at-list__item{
+    .item-extra__icon{
+      position: inherit !important;
+      transform: inherit;
+      right:0 !important;
+    }
+  }
+}

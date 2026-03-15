@@ -1,0 +1,264 @@
+.page {
+    background-color: #f3f3f3;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.not-data-box {
+    padding-top: 20%;
+    box-sizing: border-box;
+    height: 100%;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 50px;
+    color: #9f7112;
+
+    img {
+        margin-bottom: 50px;
+    }
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    height: 60px;
+    margin: 10px 0;
+    font-size: 26px;
+    border: 1px solid #eaeaea;
+    border-radius: 6px;
+    overflow: hidden;
+
+    .search-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 100px;
+        height: 100%;
+    }
+
+    input {
+        height: 100%;
+        padding: 0 40px;
+        background-color: #fff;
+        flex-grow: 2;
+    }
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    background-color: #fff;
+    overflow: auto;
+}
+
+.tab {
+    flex-shrink: 0;
+    padding: 20px 10px;
+    margin: 0 20px;
+
+}
+
+.tab.active {
+    color: #d6a849;
+    border-bottom: 2px solid #d6a849;
+}
+
+.page .page-center {
+    padding: 10px 0;
+    overflow: hidden;
+}
+
+.page .page-center-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 20px 0 20px;
+    margin-bottom: 20px;
+}
+
+.card-wrapper {
+    width: 100%;
+    padding: 16px;
+    background: #fff;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+// 横线分隔（高度2px）
+.divider-line {
+    width: 100%;
+    height: 2px;
+    background-color: #eee;
+}
+
+/* 卡片上部文字样式 */
+.card-header {
+    margin-bottom: 12px;
+}
+
+.card-subtitle {
+    margin-top: 8px;
+    font-size: 28px;
+    color: #666;
+    justify-content: space-between;
+}
+
+.order-type,
+.order-time {
+    white-space: nowrap;
+    font-size: 28px;
+}
+
+/* 卡片中间：横向滑动商品样式 */
+.card-product-scroll {
+    width: 100%;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 8px;
+    /* 隐藏滚动条（Taro适配多端） */
+    -webkit-overflow-scrolling: touch;
+}
+
+.card-product-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.product-list {
+    display: flex;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+.product-item {
+    min-width: 70%;
+    text-align: left;
+    background-color: #f3f3f3;
+    border-radius: 20px;
+    padding: 20px 20px;
+}
+
+.product-name {
+    height: 65px;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.product-price {
+    color: #ff4d4f;
+    font-weight: 500;
+    margin-bottom: 4px;
+    font-size: 34px;
+}
+
+.size {
+    font-size: 24px;
+    color: #666;
+}
+
+.product-recive,
+.product-get {
+    color: #999;
+    font-size: 24px;
+}
+
+.card-footer {
+    margin-top: 12px;
+    font-size: 24px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-price-size {
+    margin-top: 12px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-type {
+    padding: 2px 8px;
+    font-size: 28px;
+    font-weight: 500;
+    color: #333;
+}
+
+.send-time {
+    color: #333;
+    font-size: 24px;
+}
+
+/* 加载提示样式 */
+.load-more {
+    text-align: center;
+    padding: 16px;
+    color: #666;
+    font-size: 28px;
+}
+
+.scan-code-btn {
+    display: flex;
+    width: 100%;
+    margin-top: 12px;
+    font-size: 24px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-style {
+    display: flex;
+    flex-direction: row;
+    background-color: #f4c669;
+    padding: 10px 20px;
+    font-size: 26px;
+    font-weight: 500;
+    color: #333;
+    border-radius: 10px;
+}
+
+/* 适配 Taro flex 布局 */
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+/* 基础样式：所有状态共享的属性 */
+.order-status {
+    font-size: 28px;
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 16px;
+}
+
+/* 待收货（not_send）：橙色系 */
+.order-status-not_send {
+    color: #fa8c16;
+    /* 主色：橙色 */
+    background-color: #fff7e6;
+    /* 背景：浅橙 */
+}
+
+/* 部分收货（partial）：紫色系 */
+.order-status-partial {
+    color: #722ed1;
+    /* 主色：紫色 */
+    background-color: #f9f0ff;
+    /* 背景：浅紫 */
+}
+
+/* 已收货（complete）：绿色系 */
+.order-status-complete {
+    color: #52c41a;
+    /* 主色：绿色 */
+    background-color: #f6ffed;
+    /* 背景：浅绿 */
+}
+
+/* 已作废（cancel）：灰色系 */
+.order-status-cancel {
+    color: #8c8c8c;
+    /* 主色：灰色 */
+    background-color: #f5f5f5;
+    /* 背景：浅灰 */
+}

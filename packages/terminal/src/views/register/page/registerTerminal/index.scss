@@ -1,0 +1,76 @@
+.register-terminal-page {
+  padding: 32px;
+  background-color: #efefef;
+  .register-terminal-list{
+    height: 76vh;
+    overflow: auto;
+  }
+  .card{
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    padding: 32rpx 24rpx 0;
+    box-sizing: border-box;
+    background-color: #fff;
+    margin-bottom: 20rpx;
+
+    .card-header.card-row {
+      justify-content: space-around;
+      border: none;
+      // background-color: #c3c3c3;
+    }
+    .card-body {
+      background-color: #fff;
+      border-radius: 30px;
+      overflow: hidden;
+      // padding: 0 10px;
+      font-size: 28px;
+      margin-bottom: 20px;
+      &:nth-child(2) {
+        border-top-right-radius: 0;
+        border-top-left-radius: 0;
+      }
+    }
+    .card-row {
+      display: flex;
+      justify-content: space-between;
+      line-height: 52rpx;
+      // padding: 20px 30px;
+      // background-color: #fff;
+      // border-bottom: 1px solid #eaeaea;
+      .label {
+        color: #222;
+      }
+    }
+  }
+  .button-sxg{
+    height: 80px;
+  }
+}
+
+.icon {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 100rpx;
+  height: 100rpx;
+}
+.title {
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 500;
+  font-size: 30rpx;
+  color: #333333;
+  line-height: 30rpx;
+  text-align: left;
+  font-style: normal;
+  margin-bottom: 16rpx;
+}
+.blackblock {
+  width: 100%;
+  height: 176rpx;
+  background: #f9f9f9;
+  border-radius: 4rpx;
+  padding: 10rpx 16rpx;
+  box-sizing: border-box;
+  margin: 10rpx auto;
+}

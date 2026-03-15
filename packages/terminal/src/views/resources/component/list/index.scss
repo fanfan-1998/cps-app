@@ -1,0 +1,35 @@
+$row-bg: #f8fbfe;
+
+.resources-list {
+  padding: 24px;
+  box-sizing: border-box;
+
+}
+.resources-list .list-card {
+  border-radius: 20px;
+  padding: 14px 20px;
+  background-color: #fff;
+}
+.resources-list .list-card .resources-list_title{
+  font-size: 36px;
+  font-weight: 600;
+
+}
+.resources-list .list-card .resources-list_item{
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e1e1e1;
+  padding: 20px 0;
+  color: #8d8d8d;
+  &:last-child{
+    border: none;
+
+  }
+}
+
+.resources-list .list-card .resources-list_item .resources-list_label {
+  width: 200px;
+  flex-shrink: 0;
+  margin-right: 20px;
+  color: #010101;
+}

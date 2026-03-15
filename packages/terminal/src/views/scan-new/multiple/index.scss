@@ -1,0 +1,177 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.mutiple-scan-page {
+  background: rgba($color: #000000, $alpha: 0.5);
+  position: relative;
+
+  .input-code {
+    position: absolute;
+    width: 170px;
+    background-color: #676767;
+    color: #ffffff;
+    border-radius: 100px;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    font-size: 24px;
+    left: 30px;
+    top: 20px;
+  }
+
+  .camera-content {
+    width: 70vw;
+    height: 70vw;
+    margin: 90px auto 50px;
+  }
+
+  .display-content {
+    .current-goods,
+    .all-scan-goods {
+      background-color: #ffffff;
+      border-radius: 12px;
+      width: 80vw;
+      padding: 30px;
+      margin: 0 auto;
+    }
+
+    .current-goods {
+      margin: 0 auto 40px;
+      color: #676767;
+      font-size: 28px;
+    }
+    .all-scan-goods {
+      color: #676767;
+      font-size: 28px;
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #464646;
+        font-size: 30px;
+      }
+      .goods-content {
+        height: 300px;
+        overflow-y: auto;
+        .goods-item {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 12px;
+        }
+      }
+    }
+    .bm-button {
+      width: 90vw;
+      margin: 40px auto 0;
+      display: block;
+    }
+  }
+
+  .finish-dialog {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background-color: rgba($color: #000000, $alpha: 0.4);
+    .finish-content {
+      box-sizing: border-box;
+      margin: 40vw auto 0;
+      width: 90vw;
+      height: 100vw;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      .image {
+        width: 50vw;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+      }
+      .title {
+        text-align: center;
+        margin: 30px 0;
+        font-size: 36px;
+      }
+      .box-info {
+        text-align: center;
+        font-size: 30px;
+        color: #464646;
+      }
+      .scan-rebate {
+        margin-top: 30px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    
+        .item {
+          color: #464646;
+          text-align: center;
+          font-size: 34px;
+          flex: 1;
+        }
+      }
+    
+      .item-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #777777;
+        font-size: 30px;
+        margin-bottom: 10px;
+      }
+    
+      .integral,
+      .red-packet,
+      .cost,
+      .coupon {
+        width: 80px;
+        height: 80px;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+      }
+    
+      .integral {
+        background-image: url($images-base-url + "/integral.png");
+      }
+    
+      .red-packet {
+        background-image: url($images-base-url + "/red-packet.png");
+      }
+    
+      .cost {
+        background-image: url($images-base-url + "/expense.png");
+      }
+
+      .bm-button {
+        margin: 60px auto 0;
+        display: block;
+        width: 60vw;
+      }
+    }
+  }
+
+  .verify-code {
+    .form-item-control-flex {
+      margin-bottom: 20px;
+      padding: 20px 20px;
+      border-radius: 8px;
+      background: #f5f5f5;
+    }
+    .control {
+      flex: 1;
+    }
+    .code-text {
+      width: 180px;
+      text-align: center;
+      font-size: 28px;
+    }
+    .form-remarks {
+      font-size: 24px;
+      color: #999999;
+    }
+  }
+}

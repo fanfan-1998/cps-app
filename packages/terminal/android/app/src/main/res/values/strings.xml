@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">寿仙谷终端</string>
+    <string name="title_activity_main">寿仙谷终端</string>
+    <string name="package_name">com.sxg2017.terminal</string>
+    <string name="custom_url_scheme">com.sxg2017.terminal</string>
+</resources>

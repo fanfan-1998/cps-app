@@ -1,0 +1,1111 @@
+// 全局样式变量
+$primary-color: #f4c669;
+$primary-light: #e6f4ff;
+$primary-dark: #f4c669d9;
+$bg-color: #f5f7fa;
+$white: #ffffff;
+$gray-light: #f0f2f5;
+$gray: #c9cdcf;
+$gray-dark: #666666;
+$text-color: #333333;
+$red: #ff4d4f;
+$green: #52c41a;
+$blue: #1890ff;
+$purple: #722ed1;
+$orange: #fa8c16;
+$radius: 10rpx;
+$radius-lg: 24rpx;
+$shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+$calendar-selected: #f4c669;
+$calendar-selected-dark: #f4c669;
+$calendar-inrange: #fff7e6;
+$calendar-today: #fff1f0;
+$calendar-today-text: #ff4d4f;
+$calendar-today-border: #ffccc7;
+
+// 页面容器
+.page-container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: $bg-color;
+    position: relative;
+}
+
+// 自定义导航栏
+.custom-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: $white;
+    z-index: 1000;
+    box-shadow: none;
+    border-bottom: none;
+    box-sizing: border-box;
+
+    .navbar-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 88rpx;
+        padding: 0 20rpx;
+        box-sizing: border-box;
+
+        .navbar-back {
+            width: 60rpx;
+            height: 60rpx;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: opacity 0.3s;
+
+            &:active {
+                opacity: 0.6;
+            }
+
+            .back-icon {
+                width: 48rpx;
+                height: 48rpx;
+            }
+        }
+
+        .navbar-title {
+            flex: 1;
+            text-align: center;
+            font-size: 36rpx;
+            font-weight: 600;
+            color: $text-color;
+            line-height: 88rpx;
+        }
+
+        .navbar-placeholder {
+            width: 60rpx;
+            height: 60rpx;
+        }
+    }
+}
+
+// 内容区域
+.content-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+// 报表容器（含滚动锁定样式）
+.report-container {
+    box-sizing: border-box;
+    background-color: $bg-color;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s;
+    padding: 0;
+    margin: 0;
+    // 弹窗打开时，锁定底层滚动
+    &.modal-open {
+        touch-action: none; // 禁止所有触摸动作
+        pointer-events: none; // 禁止底层元素响应点击（可选，更彻底）
+    }
+}
+
+// 筛选栏
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16rpx;
+    align-items: center;
+    background-color: $white;
+    position: sticky;
+    z-index: 100;
+    padding: 20rpx 20rpx 20rpx 20rpx;
+    margin: 0;
+    margin-top: -2rpx !important;
+    margin-bottom: 0 !important;
+    box-sizing: border-box;
+    line-height: 1;
+    border-top: none;
+    border-bottom: none;
+    box-shadow: none;
+    .filter-select,
+    .date-range-picker {
+        flex-shrink: 0;
+        padding: 14rpx 20rpx;
+        font-size: 28rpx;
+        font-weight: 400;
+        background-color: $white;
+        text-align: left;
+        transition: all 0.3s;
+        color: #333;
+        border-radius: 10rpx;
+
+        &:active {
+            border-color: $primary-color;
+            box-shadow: 0 0 0 4rpx rgba(24, 144, 255, 0.1);
+        }
+
+        .select-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .select-icon {
+                margin-right: 10px;
+                width: 32rpx;
+                height: 32rpx;
+                opacity: 0.6;
+            }
+        }
+    }
+
+    .filter-select {
+        min-width: 180rpx;
+    }
+
+    .date-range-picker {
+        min-width: 240rpx;
+        cursor: pointer;
+    }
+}
+
+.echarts-card {
+    height: 400rpx;
+    padding: 36rpx 28rpx;
+    margin-bottom: 32rpx;
+    border-radius: 32rpx;
+    background: rgba(255, 255, 255, 0.75);
+    box-shadow:
+        0 12rpx 32rpx rgba(0, 0, 0, 0.08),
+        0 0 0 1px rgba(0, 0, 0, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+// 统计卡片
+.stats-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 32rpx;
+    padding: 36rpx 28rpx;
+    margin: 32rpx 20rpx;
+    margin-top: 32rpx;
+    box-shadow:
+        0 12rpx 32rpx rgba(0, 0, 0, 0.08),
+        0 0 0 1px rgba(0, 0, 0, 0.04),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(90deg,
+                transparent,
+                rgba(244, 198, 105, 0.6),
+                transparent);
+        transform: translateX(-100%);
+        animation: shimmer 3s infinite;
+    }
+
+    &:hover {
+        transform: translateY(-6rpx);
+        box-shadow:
+            0 20rpx 40rpx rgba(0, 0, 0, 0.12),
+            0 0 0 1px rgba(244, 198, 105, 0.2);
+    }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 28rpx;
+
+        .card-title {
+            font-size: 34rpx;
+            font-weight: 700;
+            color: #666;
+            position: relative;
+            padding-left: 16rpx;
+
+            &::before {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 8rpx;
+                height: 32rpx;
+                background: linear-gradient(180deg, #f4c669d9, #f4c669d9);
+                border-radius: 3rpx;
+            }
+        }
+
+        .update-time {
+            font-size: 24rpx;
+            color: #888;
+            padding: 8rpx 20rpx;
+            border-radius: 16rpx;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+
+            &:active {
+                transform: scale(0.95);
+            }
+        }
+    }
+
+    .today-container {
+        margin-bottom: 32rpx;
+        text-align: left;
+    }
+
+    .today-sales {
+        display: flex;
+        align-items: baseline; // 让 ¥ 和数字 baseline 对齐，更自然
+        line-height: 1;
+        padding: 8rpx 0;
+    }
+
+    .currency {
+        font-size: 36rpx; // ¥ 小一点
+        font-weight: 700;
+        color: #333;
+        margin-left: 16rpx;
+        margin-right: 8rpx; // 间距更灵活
+        align-self: center;
+    }
+
+    .amount {
+        font-size: 72rpx; // 数字更大
+        font-weight: 800;
+        background: linear-gradient(135deg, #333, #333);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        letter-spacing: -1.5rpx;
+        line-height: 1;
+    }
+
+    .divider-line {
+        height: 1px;
+        background: linear-gradient(90deg,
+                transparent,
+                rgba(0, 0, 0, 0.08),
+                transparent);
+        margin: 32rpx 0;
+    }
+
+    .stats-bar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24rpx;
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 28rpx 20rpx;
+            border-radius: 24rpx;
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: linear-gradient(135deg,
+                        rgba(244, 198, 105, 0.08),
+                        rgba(244, 198, 105, 0.02));
+                opacity: 0;
+                transition: opacity 0.3s;
+            }
+
+            &:hover::before {
+                opacity: 1;
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+
+            .stat-label {
+                font-size: 24rpx;
+                color: #888;
+                letter-spacing: 1rpx;
+                margin-bottom: 12rpx;
+                font-weight: 500;
+            }
+
+            .stat-value {
+                font-size: 40rpx;
+                font-weight: 800;
+                color: #1a1a1a;
+                line-height: 1.2;
+                background: linear-gradient(135deg, #333, #555);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+
+            .stat-value-container {
+                display: flex;
+                align-items: baseline; // 让 ¥ 和数字 baseline 对齐，更自然
+                line-height: 1;
+            }
+
+            .stat-value-currency {
+                font-size: 30rpx;
+                margin-right: 10rpx;
+                font-weight: 800;
+                color: #1a1a1a;
+                line-height: 1.2;
+                background: linear-gradient(135deg, #333, #555);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+        }
+    }
+}
+
+// 标签栏
+.tab-bar {
+    display: flex;
+    background-color: $white;
+    margin: 0;
+    margin-top: -16rpx !important;
+    margin-bottom: 24rpx;
+    overflow: hidden;
+    position: sticky;
+    z-index: 99;
+    box-sizing: border-box;
+    line-height: 1;
+    border-top: none;
+    border-bottom: none;
+    box-shadow: none;
+
+    &:before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 1rpx;
+        background-color: $gray-light; // 补充边框颜色（原代码缺失，避免底部无分隔线）
+    }
+
+    .tab-item {
+        flex: 1;
+        text-align: center;
+        padding: 24rpx 0;
+        font-size: 28rpx;
+        color: $gray-dark;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &.active .tab-text {
+            color: #d6a849; // 参考示例的金色文字
+            font-weight: bold; // 参考示例的加粗
+        }
+
+        .tab-indicator {
+            position: absolute;
+            bottom: 0;
+            left: 50%; // 水平居中
+            transform: translateX(-80%) scaleX(0);
+            width: 60px;
+            height: 6px;
+            background-color: #d6a849;
+            border-radius: 6px;
+            transition: transform 0.3s ease; // 参考示例的过渡动画
+        }
+
+        // 激活态指示器显示（缩放为1）
+        &.active .tab-indicator {
+            transform: translateX(-80%) scaleX(1); // 居中且完全显示
+        }
+
+        .tab-text {
+            margin-right: 8rpx;
+            transition: color 0.3s ease; // 文字颜色过渡，更平滑
+        }
+
+        .sort-arrows {
+            display: flex;
+            flex-direction: column;
+            gap: 0rpx;
+            margin-left: 10rpx;
+
+            .arrow-icon {
+                width: 24rpx;
+                height: 24rpx;
+                opacity: 0.6;
+                transition: all 0.2s;
+
+                &.active {
+                    opacity: 1;
+                    color: $primary-color;
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+}
+
+
+@keyframes slideIn {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+// 列表容器
+.list-container {
+    background-color: $white;
+    border-radius: $radius;
+    overflow: hidden;
+    box-shadow: $shadow;
+    margin-left: 20rpx;
+    margin-right: 20rpx;
+}
+
+// 销售明细列表
+.sales-list {
+    .list-item {
+        border-bottom: 1rpx solid $gray-light;
+        padding: 24rpx;
+        box-sizing: border-box;
+        transition: background-color 0.3s;
+        cursor: pointer;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        &:active {
+            background-color: $gray-light;
+        }
+
+        .date-tag {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12rpx;
+            margin-bottom: 20rpx;
+
+            .date {
+                font-size: 28rpx;
+                color: $text-color;
+                font-weight: 600;
+            }
+
+            .salesman {
+                font-size: 28rpx;
+                color: $text-color;
+                font-weight: 600;
+            }
+        }
+
+        .order-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            .order-line {
+                flex: 1;
+
+                .info-item {
+                    margin-bottom: 16rpx;
+                    font-size: 28rpx;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    .label {
+                        color: $gray-dark;
+                        margin-right: 12rpx;
+                        min-width: 100rpx;
+                        font-weight: 500;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// 商品明细列表
+.goods-list {
+    .list-item {
+        border-bottom: 1rpx solid $gray-light;
+        padding: 24rpx;
+        box-sizing: border-box;
+        transition: background-color 0.3s;
+        cursor: pointer;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        &:active {
+            background-color: $gray-light;
+        }
+
+        .goods-info {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20rpx;
+
+            .item-image {
+                width: 160px;
+                height: 160px;
+                border-radius: 12px;
+                margin-right: 24px;
+                object-fit: cover;
+                background-color: #fbe9d1;
+                background-image: url('../../assets/images/scan-code/product-default.png');
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+            }
+
+            .item-content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .item-title {
+                font-size: 28rpx;
+                color: #333;
+                line-height: 1.4;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            .item-desc {
+                font-size: 24px;
+                color: #666;
+            }
+
+            .product-price {
+                display: flex;
+                justify-content: flex-start;
+                color: #ff4d4f;
+                font-weight: 500;
+                font-size: 24rpx;
+            }
+        }
+
+        .order-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            .order-line {
+                flex: 1;
+
+                .info-item {
+                    margin-bottom: 16rpx;
+                    font-size: 28rpx;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    .label {
+                        color: $gray-dark;
+                        margin-right: 12rpx;
+                        min-width: 100rpx;
+                        font-weight: 500;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// 横线分隔（高度2px）
+.divider-line {
+    width: 100%;
+    height: 2px;
+    margin: 16rpx 0rpx;
+    background-color: #eee;
+}
+
+// 空数据提示
+.empty-tip {
+    padding: 80rpx 0;
+    text-align: center;
+    font-size: 24rpx;
+    color: $gray-dark;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    .empty-icon {
+        width: 160rpx;
+        height: 160rpx;
+        opacity: 0.3;
+        margin-bottom: 24rpx;
+    }
+
+    .empty-text {
+        letter-spacing: 2rpx;
+    }
+}
+
+// 日期选择弹窗（彻底修复滚动冲突）
+.date-picker-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999; // 最高层级，完全覆盖底层
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    pointer-events: none; // 根节点不拦截事件，交给遮罩和内容区
+
+    .modal-mask {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.5);
+        pointer-events: auto; // 允许遮罩拦截事件
+        transition: opacity 0.3s ease;
+        z-index: 9998;
+    }
+
+    .modal-content {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: $white;
+        border-radius: $radius-lg $radius-lg 0 0;
+        padding: 24rpx 0 0;
+        box-sizing: border-box;
+        animation: slideUp 0.3s ease-out;
+        max-height: 85vh;
+        overflow-y: auto; // 日历内容可纵向滚动
+        pointer-events: auto; // 允许内容区响应事件
+        z-index: 9999;
+        box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.08);
+
+        // 快捷时间选项栏（核心滚动配置）
+        .quick-date-container {
+            margin-bottom: 24rpx;
+            margin-top: 24rpx;
+            padding: 0 24rpx;
+            width: 100%;
+            box-sizing: border-box;
+            pointer-events: auto;
+
+            .quick-date-scroll {
+                white-space: nowrap;
+                width: 100%;
+                padding-bottom: 16rpx;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+            }
+
+            .quick-date-items-wrapper {
+                display: flex;
+                flex-wrap: nowrap;
+                align-items: center;
+            }
+
+            .quick-date-item {
+                display: inline-block;
+                padding: 12rpx 12rpx;
+                margin-right: 16rpx;
+                background-color: $gray-light;
+                border-radius: 14rpx;
+                font-size: 28rpx;
+                color: $gray-dark;
+                cursor: pointer;
+                white-space: nowrap;
+                min-width: 100rpx;
+                text-align: center;
+                transition: all 0.25s ease;
+
+                &.active {
+                    background: linear-gradient(135deg, $primary-color 0%, $primary-dark 100%);
+                    color: #333;
+                    font-weight: 600;
+                    box-shadow: 0 4rpx 8rpx rgba(24, 144, 255, 0.2);
+                    transform: translateY(-2rpx);
+                }
+
+                &:active:not(.active) {
+                    transform: scale(0.96);
+                    background-color: #e8e8e8;
+                }
+
+                &:last-child {
+                    margin-right: 32rpx; // 末尾多留空间，避免滚动卡边
+                }
+            }
+        }
+
+        // 日期范围显示
+        .date-range-display {
+            margin: 10rpx 24rpx 20rpx 24rpx;
+            padding: 18rpx 20rpx;
+            border-radius: $radius;
+            display: flex;
+            align-items: center;
+            gap: 8rpx;
+
+            .range-text {
+                font-size: 28rpx;
+                color: #666;
+                line-height: 1;
+                white-space: nowrap;
+            }
+
+            .highlight {
+                color: #333;
+                font-weight: 600;
+                font-size: 30rpx;
+                line-height: 1;
+                white-space: nowrap;
+            }
+        }
+
+        // 日历导航
+        .calendar-header {
+            margin: 36rpx 24rpx 20rpx 24rpx;
+
+            .month-nav {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .nav-btn {
+                    width: 60rpx;
+                    height: 60rpx;
+                    padding: 5rpx;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: $text-color;
+                    border-radius: 16rpx;
+                    cursor: pointer;
+                    transition: all 0.2s;
+                    background-color: $gray-light;
+
+                    &:active {
+                        background-color: $primary-light;
+                        color: $primary-color;
+                        transform: scale(1.05);
+                    }
+                }
+
+                .current-month {
+                    font-size: 32rpx;
+                    font-weight: 600;
+                    color: #333;
+                    letter-spacing: 2rpx;
+                }
+            }
+        }
+
+        // 星期标题
+        .weekdays {
+            display: flex;
+            margin: 0 24rpx 12rpx;
+            padding: 0 8rpx;
+
+            .weekday-item {
+                flex: 1;
+                text-align: center;
+                font-size: 28rpx;
+                color: $gray-dark;
+                padding: 12rpx 0;
+                font-weight: 500;
+
+                &:first-child,
+                &:last-child {
+                    color: $red;
+                }
+            }
+        }
+
+        // 日历日期网格
+        .calendar-grid {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 24rpx 24rpx;
+            padding: 0 8rpx;
+
+            .calendar-day {
+                flex: 1;
+                width: 14.2857%;
+                padding: 8rpx 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+                cursor: pointer;
+
+                .day-number {
+                    width: 72rpx;
+                    height: 72rpx;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 0;
+                    font-size: 28rpx;
+                    color: $text-color;
+                    transition: all 0.2s;
+                    position: relative;
+                }
+
+                &.empty {
+                    pointer-events: none;
+                }
+
+                &.past .day-number {
+                    color: #999;
+                    font-weight: 400;
+                }
+
+                &.today .day-number {
+                    background-color: $calendar-today;
+                    color: $calendar-today-text;
+                    font-weight: 600;
+                    border: 2rpx solid $calendar-today-border;
+                    box-shadow: 0 2rpx 4rpx rgba(255, 77, 79, 0.1);
+                }
+
+                &.start-date {
+                    .day-number {
+                        border-radius: 10rpx 0 0 10rpx;
+                    }
+                }
+
+                &.end-date {
+                    .day-number {
+                        border-radius: 0 10rpx 10rpx 0;
+                    }
+                }
+
+                &.selected .day-number {
+                    background: linear-gradient(135deg, $calendar-selected 0%, $calendar-selected-dark 100%);
+                    color: #333;
+                    font-weight: 600;
+                    box-shadow: 0 4rpx 8rpx rgba(24, 144, 255, 0.2);
+                }
+
+                &.in-range::before {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    left: 0;
+                    width: 100%;
+                    height: 72rpx;
+                    background-color: $calendar-inrange;
+                    border-radius: 0;
+                    transform: translateY(-50%);
+                    z-index: -1;
+                }
+
+                &.disabled {
+                    pointer-events: none;
+
+                    .day-number {
+                        color: #999;
+                        opacity: 0.4;
+                    }
+                }
+
+                &:active:not(.disabled) .day-number {
+                    transform: scale(1.08);
+                }
+            }
+        }
+
+        // 底部按钮
+        .modal-footer {
+            display: flex;
+            gap: 24rpx;
+            margin: 16rpx 24rpx 32rpx;
+            padding-top: 16rpx;
+            padding-bottom: 16rpx;
+            border-top: 1rpx solid $gray-light;
+
+            .cancel-btn,
+            .confirm-btn {
+                flex: 1;
+                padding: 20rpx 0;
+                border-radius: $radius-lg;
+                font-size: 28rpx;
+                font-weight: 600;
+                text-align: center;
+                cursor: pointer;
+                transition: all 0.25s ease;
+                box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.05);
+            }
+
+            .cancel-btn {
+                background-color: $white;
+                color: $gray-dark;
+                border: 2rpx solid $gray-light;
+
+                &:active {
+                    background-color: $gray-light;
+                    border-color: $gray;
+                    transform: translateY(-2rpx);
+                }
+            }
+
+            .confirm-btn {
+                background: linear-gradient(135deg, $primary-color 0%, $primary-dark 100%);
+                color: #333;
+                border: none;
+
+                &:active {
+                    background: linear-gradient(135deg, $primary-dark 0%, $primary-color 100%);
+                    box-shadow: 0 6rpx 12rpx rgba(24, 144, 255, 0.2);
+                    transform: translateY(-2rpx);
+                }
+            }
+        }
+    }
+}
+
+// 弹窗动画
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+// 适配不同屏幕
+@media (max-width: 375px) {
+    .stats-bar {
+        gap: 12rpx;
+    }
+
+    .stat-item {
+        padding: 20rpx 12rpx !important;
+
+        .stat-value {
+            font-size: 32rpx !important;
+        }
+
+        .stat-label {
+            font-size: 20rpx !important;
+        }
+    }
+
+    .goods-stats {
+        gap: 20rpx !important;
+    }
+
+    .filter-select,
+    .date-range-picker {
+        min-width: 140rpx !important;
+        font-size: 28rpx !important;
+        padding: 12rpx 16rpx !important;
+    }
+
+    .quick-date-container {
+        padding: 0 16rpx !important;
+    }
+
+    .quick-date-item {
+        padding: 12rpx 22rpx !important;
+        font-size: 22rpx !important;
+        margin-right: 12rpx !important;
+    }
+
+    .calendar-day .day-number {
+        width: 56rpx !important;
+        height: 56rpx !important;
+        font-size: 24rpx !important;
+    }
+
+    .calendar-grid .calendar-day.in-range::before {
+        height: 56rpx !important;
+        border-radius: 28rpx !important;
+    }
+
+    .modal-footer {
+        gap: 16rpx !important;
+        margin: 12rpx 16rpx 24rpx !important;
+    }
+
+    .cancel-btn,
+    .confirm-btn {
+        padding: 18rpx 0 !important;
+        font-size: 26rpx !important;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}

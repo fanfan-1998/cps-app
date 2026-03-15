@@ -1,0 +1,207 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+.page-wrapper {
+  width: 100%;
+  height: 100vh;
+  background: url($images-base-url + '/index/bg.png') no-repeat;
+  background-size: 100% 100%;
+
+  .redpack-title {
+    position: relative;
+    left: 50%;
+    top: 15%;
+    transform: translateX(-50%);
+    width: 514px;
+    height: 92px;
+    background: url($images-base-url + '/index/redpack-title.png') no-repeat;
+    background-size: 100% 100%;
+  }
+
+  .record {
+    position: absolute;
+    padding: 0.2rem 0.8rem;
+    border-radius: 50px;
+    background: #ffffff29;
+    color: #fff;
+    font-size: 0.7rem;
+    right: -0.6rem;
+    top: 8%;
+    z-index: 9999;
+  }
+
+  #redpack {
+    position: relative;
+    top: 1rem;
+    height: 90vh;
+    background: url($images-base-url + '/unpack/unpack_00.png') no-repeat;
+    background-size: 100% 100%;
+    animation: changeBg 1s linear infinite;
+    
+    @keyframes changeBg {
+      0% {
+        background: url($images-base-url + '/unpack/unpack_00.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      13% {
+        background: url($images-base-url + '/unpack/unpack_01.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      25% {
+        background: url($images-base-url + '/unpack/unpack_02.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      37% {
+        background: url($images-base-url + '/unpack/unpack_03.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      49% {
+        background: url($images-base-url + '/unpack/unpack_04.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      61% {
+        background: url($images-base-url + '/unpack/unpack_05.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      74% {
+        background: url($images-base-url + '/unpack/unpack_06.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      87% {
+        background: url($images-base-url + '/unpack/unpack_07.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      100% {
+        background: url($images-base-url + '/unpack/unpack_08.png') no-repeat;
+        background-size: 100% 100%;
+      }
+    }
+  }
+  #packing {
+    position: relative;
+    top: 1rem;
+    height: 90vh;
+    background: url($images-base-url + '/packing/packing_15.png') no-repeat;
+    background-size: 100% 100%;
+    animation: openPack 2s linear;
+    
+    @keyframes openPack {
+      0% {
+        background: url($images-base-url + '/packing/packing_01.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      8% {
+        background: url($images-base-url + '/packing/packing_02.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      // 16% {
+      //   background: url('../../assets/images/packing/packing_03.png') no-repeat;
+      //   background-size: 100% 100%;
+      // }
+      24% {
+        background: url($images-base-url + '/packing/packing_04.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      // 32% {
+      //   background: url('../../assets/images/packing/packing_05.png') no-repeat;
+      //   background-size: 100% 100%;
+      // }
+      37% {
+        background: url($images-base-url + '/packing/packing_06.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      42% {
+        background: url($images-base-url + '/packing/packing_07.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      // 48% {
+      //   background: url('../../assets/images/packing/packing_08.png') no-repeat;
+      //   background-size: 100% 100%;
+      // }
+      54% {
+        background: url($images-base-url + '/packing/packing_09.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      60% {
+        background: url($images-base-url + '/packing/packing_10.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      68% {
+        background: url($images-base-url + '/packing/packing_11.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      // 76% {
+      //   background: url('../../assets/images/packing/packing_12.png') no-repeat;
+      //   background-size: 100% 100%;
+      // }
+      84% {
+        background: url($images-base-url + '/packing/packing_13.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      92% {
+        background: url($images-base-url + '/packing/packing_14.png') no-repeat;
+        background-size: 100% 100%;
+      }
+      100% {
+        background: url($images-base-url + '/packing/packing_15.png') no-repeat;
+        background-size: 100% 100%;
+      }
+    }
+  }
+
+  .reward {
+    position: absolute;
+    width: 60vw;
+    height: 18vh;
+    top: 38%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9998;
+    animation: showReward 1s;
+
+    @keyframes showReward {
+      from {
+        opacity: 0.1;
+      }
+      to {
+        opacity: 1.0;
+      }
+    }
+
+    div {
+      text-align: center;
+      color: #C28823;
+      font-size: 0.8rem;
+    }
+    .num {
+      margin: 0.5rem 0;
+      color: #BE2B2C;
+      font-size: 1.5rem;
+      font-weight: bolder;
+    }
+    .tips {
+      font-size: 0.5rem;
+      color: #C28823;
+    }
+  }
+
+  .openbtn {
+    position: absolute;
+    width: 30vw;
+    height: 14vh;
+    top: 41%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+  }
+
+  .finishbtn {
+    position: absolute;
+    width: 46vw;
+    height: 6vh;
+    top: 65.5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+  }
+}
+
+

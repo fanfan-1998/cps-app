@@ -1,0 +1,159 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.mall-product-confirm-page {
+  padding-bottom: 200px;
+  .address, .product {
+    background: #ffffff;
+    padding: 30px;
+    .title {
+      border-left: 4px solid #409EFF;
+      padding-left: 10px;
+      font-size: 28px;
+      color: #999999;
+    }
+    .title-red {
+      border-left: 4px solid #ff6e63; 
+    }
+    .info {
+      margin-top: 30px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba($color: #000000, $alpha: 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 12px;
+
+      .select-location {
+        line-height: 80px;
+        font-size: 26px;
+        color: #999999;
+      }
+
+      .arrow {
+        width: 48px;
+        height: 48px;
+        background: url($images-base-url + '/arrow-right.png') no-repeat center;
+        background-size: contain;
+      }
+
+      .user-header {
+        display: flex;
+        align-items: flex-end;
+        margin-bottom: 20px;
+      }
+      
+      .name {
+        font-size: 30px;
+        color: #565656;
+        margin-right: 20px;
+      }
+      .phone, .detail-address {
+        font-size: 26px;
+        color: #999999;
+      }
+    }
+  }
+
+  .product {
+    margin-top: 30px;
+
+    .product-list {
+
+      .product-item {
+        margin-top: 30px;
+        padding: 30px;
+        box-shadow: 0 0 20px rgba($color: #000000, $alpha: 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-radius: 12px;
+        color: #999999;
+        font-size: 26px;
+
+        .product-image {
+          width: 240px;
+          height: 180px;
+          margin-right: 20px;
+        }
+        .product-info {
+          flex: 1;
+          .product-name {
+            font-size: 30px;
+            color: #565656;
+          }
+          .product-num {
+            display: flex;
+            align-items: center;
+            padding:  20px 0;
+            .car-num {
+              margin-left: 20px;
+              display: flex;
+              align-items: center;
+              justify-content: flex-end;
+      
+              .num-button {
+                box-sizing: border-box;
+                width: 60px;
+                height: 50px;
+                border: 2px solid #e1e1e1;
+                text-align: center;
+                line-height: 50px;
+                color: #999999;
+                font-size: 26px;
+              }
+              .num-input {
+                width: 100px;
+                height: 50px;
+                line-height: 50px;
+                border: 2px solid #e1e1e1;
+                border-left: none;
+                border-right: none;
+                text-align: center;
+                color: #999999;
+                font-size: 28px;
+                box-sizing: border-box;
+              }
+            }
+          }
+          .integral {
+            font-size: 26px;
+            color: #ff6e63;
+          }
+        }
+      }
+    }
+  }
+
+  .footer {
+    box-sizing: border-box;
+    background: #ffffff;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    align-items: center;
+    justify-content: space-between;
+    bottom: 0;
+    height: 140px;
+    padding: 0 30px 40px;
+    z-index: 999;
+    .left {
+      font-size: 26px;
+      color: #999999;
+      display: flex;
+      width: 300px;
+    }
+    .integral {
+      margin-left: 16px;
+      color: #ff6e63;
+    }
+    .bm-button {
+      flex: 1;
+    }
+
+    .bm-button-linear-red {
+      background-image: linear-gradient(90deg, #ffaf9c 0%, #ff6e63 100%) !important;
+    }
+  
+  }
+
+}

@@ -1,0 +1,134 @@
+.scanrecord-wrapper {
+
+  // padding-top: 264px !important;
+  .scanrecord-header {
+    height: 88px;
+    width: 100%;
+    background-color: #FFFFFF;
+    font-size: 24px;
+    // position: fixed;
+    // top: 176px;
+    padding: 0 65px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+
+    .bm-icon {
+      font-size: 14px !important;
+    }
+
+    .content-item {
+      position: fixed;
+      // top: 264px;
+      left: 0;
+      width: 100%;
+      height: 100%;
+
+      .mask {
+        width: 100%;
+        height: 100%;
+        background: rgba($color: #000000, $alpha: 0.3);
+      }
+
+      .row {
+        padding: 24px;
+        background-color: #FFFFFF;
+
+        .row-item {
+          padding: 20px 0;
+        }
+      }
+
+      .high {
+        color: $color-brand;
+      }
+    }
+
+    .manual-type .bm-icon {
+      color: $color-error;
+    }
+  }
+
+  .scanrecord {
+    padding: 24px;
+    font-size: 28px;
+    height: calc(100% - 270px);
+
+    &-history {
+      width: 100%;
+      height: 88px;
+      background: #FFFFFF;
+      border-radius: 8px;
+      padding: 0 25px 0 30px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &-body {
+      width: 100%;
+      height: calc(100% - 88px);
+      overflow-x: hidden;
+
+      .bm-labelTitle {
+        margin-top: 24px;
+        padding-bottom: 18px;
+
+        // .title{
+        //     border-radius: $border-radius-md;
+        //     background-color: $color-white;
+        //     margin-bottom: 24px;
+        //     padding: 30px;
+        // }
+        .content {
+          padding-top: 18px;
+
+          .row {
+            width: 100%;
+            min-height: 64px;
+
+            .row-item {
+              padding-left: 14px;
+            }
+
+            .left {
+              color: #999999;
+              width: 200px;
+            }
+
+            .right {
+              text-align: right;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .scanrecord-footer {
+    // padding: 161px 38px 108px 38px;
+    padding: 38px 38px 50px 38px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+    // position: fixed;
+    // bottom: 0;
+    // width: 100%;
+    // background: #FFFFFF;
+    .bm-button {
+      width: 320px;
+    }
+
+    .left {
+      background-color: #FFFFFF;
+    }
+  }
+}

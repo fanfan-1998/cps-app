@@ -1,0 +1,22 @@
+.bm-layout-theme {
+  background-size: 100vw;
+  padding: 0 30px;
+  min-height: 100vh;
+  background: none;
+  .logout {
+    background:#F8F8F8;
+    padding: 42px 24px 62px;
+    .at-button {
+      color: #fff;
+      border-radius: 54px;
+      border: none;
+      font-size: 34px;
+      background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+    }
+  }
+  .logo {
+    width: 100vw;
+    height: 110vw;
+    margin-left: -30px;
+  }
+}

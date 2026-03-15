@@ -1,0 +1,125 @@
+.scanrecord-wrapper {
+    .scanrecord-header {
+        height: 100px;
+        background-color: #FFFFFF;
+        font-size: 28px;
+        padding: 0 41px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 24px;
+        .switch-item {
+            display: flex;
+            align-items: center;
+            .label {
+                margin-left: 6px;
+            }
+        }
+    }
+    .screen-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 88px;
+        background: #FFFFFF;
+        border-radius: 8px;
+        font-size: 28px;
+        padding: 0 30px;
+        margin-bottom: 24px;
+        .left {
+          .bm-icon {
+            margin-left: 15px;
+          }
+        }
+    }
+    .scanrecord {
+        padding: 0 24px;
+        height: calc(100% - 130px);
+        .bm-detailed-list {
+            margin-bottom: 20px;
+        }
+        .headerRight-box {
+            text-align: right;
+            .btn {
+                width: 107px;
+                height: 42px;
+                line-height: 42px;
+                text-align: center;
+                background: #0E5DC3;
+                border-radius: 21px;
+                color: #fff;
+                font-size: 24px;
+                display: inline-block;
+            }
+            &-not {
+                .btn {
+                    background: $color-error;
+                }
+            }
+            
+        }
+    }
+    .bm-footer-button-fixed {
+    justify-content: space-between;
+    .bm-button {
+        width: 320px;
+        }
+    }
+    .high-light {
+        color: $color-brand;
+    }
+    .bm-scroll-view {
+        height: 100%;
+        .taro-scroll-view__scroll-y {
+            height: calc(100% - 88px) !important;
+        }
+    }
+    .edit-box {
+        font-size: 18px;
+    }
+}
+
+.view-detail {
+  display: flex;
+  justify-content: flex-end;
+
+  .bm-button {
+    width: 200px;
+    margin: 0;
+    height: 58px;
+    line-height: 58px;
+    font-size: 28px;
+  }
+}
+
+.reward-list {
+  .reward-list-item {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    &:first-child {
+      padding-top: 0;
+    }
+    &:last-child {
+      border-bottom: none
+    }
+    .reward-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      font-size: 28px;
+      .left {
+        color: #888888;
+      }
+      .right {
+        color: #444444;
+      }
+    }
+  }
+
+  .no-scan-record {
+    margin-top: 0;
+  }
+}

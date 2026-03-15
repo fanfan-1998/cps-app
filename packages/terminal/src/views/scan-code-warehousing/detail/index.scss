@@ -1,0 +1,189 @@
+.scan-code-warehousing-detail-page {
+  padding: 20px;
+  .scan-code-warehousing-detail-body {
+    height: 77vh;
+    overflow: auto;
+  }
+  .scan-code-warehousing-detail-top {
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    height: 80px;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .scan-code-warehousing-detail-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    font-size: 28px;
+
+    > div {
+      display: flex;
+      justify-content: space-between;
+      flex-grow: 2;
+      &:last-child {
+        border-bottom: none;
+      }
+      &.card_info_box {
+        border-bottom: 1px solid #e1e1e1;
+        padding-bottom: 20px;
+        > div {
+          display: flex;
+          flex-direction: column;
+          //justify-content: space-between;
+          flex-grow: 2;
+        }
+        .scan-code-warehousing-detail-card_row:last-child {
+          border-bottom: none;
+        }
+      }
+      img {
+        width: 190px;
+        height: 200px;
+        flex-shrink: 0;
+        background-color: #fbe9d1;
+        background-image: url('../../../assets/images/product-default.png');
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        border-radius: 10px;
+        margin-right: 20px;
+      }
+    }
+
+    .scan-code-warehousing-detail-card_title {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .bt {
+      border-bottom: 1px solid #e1e1e1;
+    }
+    .scan-code-warehousing-detail-card_row {
+      display: flex;
+      box-sizing: border-box;
+      align-items: flex-start;
+      .value {
+        display: flex;
+        justify-content: flex-end;
+        color: #222;
+      }
+      .label {
+        flex-shrink: 0;
+        width: 150px;
+        color: #777;
+      }
+      .copy_order {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .divider {
+          font-size: 32rpx;
+          color: #777;
+          font-weight: 600;
+          margin: 0 10rpx;
+        }
+        .copy-btn {
+          color: #a0640e;
+        }
+      }
+    }
+  }
+  .page-button {
+    width: 100%;
+    position: fixed;
+    bottom: 50px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    div {
+      width: 80%;
+      height: 80px;
+    }
+  }
+}
+span.ordercode {
+  width: 104rpx;
+  height: 26rpx;
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 400;
+  font-size: 26rpx;
+  color: #995a00 !important;
+  line-height: 26rpx;
+  text-align: center;
+  font-style: normal;
+  background: rgba(246, 200, 108, 0.3);
+  border-radius: 4rpx;
+  border: 1rpx solid;
+  border-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 1)
+    )
+    1 1;
+}
+.blackblock {
+  width: 662rpx;
+  background: #f9f9f9;
+  border-radius: 4rpx;
+  display: block !important;
+  padding: 16rpx;
+  box-sizing: border-box;
+}
+.row_div {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.button-sxg {
+  background: linear-gradient(270deg, #fac03d 0%, #ffdd91 35%, #fac03d 100%);
+  border-radius: 41rpx;
+  border: none !important;
+}
+.flex {
+  display: flex;
+  align-items: center;
+}
+.code_txt {
+  height: 40rpx;
+  font-family: PingFangSC, PingFang SC;
+  font-weight: 400;
+  font-size: 28rpx;
+  color: #a0640e;
+  line-height: 40rpx;
+  text-align: center;
+  font-style: normal;
+  margin-right: 10rpx;
+}
+.code_txt2 {
+  height: 40rpx;
+  background: rgba(246, 200, 108, 0.3);
+  border-radius: 0rpx 20rpx 0rpx 20rpx;
+  border: 1rpx solid;
+  border-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 1)
+    )
+    1 1;
+  font-family: DINAlternate, DINAlternate;
+  font-weight: bold;
+  font-size: 26rpx;
+  color: #995a00;
+  text-align: center;
+  font-style: normal;
+  padding: 0 4rpx;
+}
+.mt16{
+  margin-top: 16rpx;
+}
+.label{
+  color: #777;
+}
+.flex-center{
+  display: flex;
+  align-items: center;
+}

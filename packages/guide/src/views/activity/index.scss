@@ -1,0 +1,44 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+.bm-layout-theme {
+  background: url($images-base-url + '/bg@1x.png') no-repeat center top #fff;
+  background-size: 100vw;
+}
+.activity-box {
+  .bm-filter-search {
+    padding: 28px !important; 
+  }
+  .at-input input {
+    font-size: 26px !important;
+  }
+  .bm-filter-search .bm-input-search .bm-icon {
+    color: #1857BB;
+    font-weight: 600;
+    font-size: 30px !important;
+    width: 32px !important;
+  }
+  .bm-filter-search .bm-input-search .at-button {
+    font-size: 28px !important;
+    width: 114px;
+    height: 62px;
+    line-height: 62px;
+  }
+  .at-tabs {
+    width: calc(100vw - 56px);
+    margin: 0 auto;
+    box-sizing: border-box;
+    background-color: #fff;
+    border-radius: 30px;
+    height: auto;
+    min-height: 300px;
+    padding: 20px;
+  }
+  .at-tabs__item-underline {
+    left: 15%;
+    width: 70%;
+    background-color: #E1E9F7;
+    background-image: none;
+  }
+  .at-tabs__underline {
+    background-color: transparent !important;
+  }
+}

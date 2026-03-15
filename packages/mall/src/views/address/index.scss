@@ -1,0 +1,140 @@
+@import "~taro-ui-vue/src/style/components/list.scss";
+@import "~taro-ui-vue/src/style/components/icon.scss";
+@import "~taro-ui-vue/src/style/components/divider.scss";
+@import "~taro-ui-vue/src/style/components/checkbox.scss";
+.bm-address-wrapper {
+    .at-card{
+        // min-height: 251px;
+        background: #FFFFFF;
+        margin: 24px 0;
+        padding: 24px;
+        font-weight: 400;
+        font-family: PingFangSC-Regular;
+        .name{
+            font-size: 30px;
+            line-height: 42px;
+            color: #121212;
+            margin-bottom: 24px;
+            .phone{
+                margin-left: 20px;
+                font-size: 26px;
+                color: #BFBFBF;
+            }
+        }
+        .address{
+            font-size: 26px;
+            line-height: 37px;
+            color: $color-text-base;
+        }
+        .at-divider{
+            height: 1px;
+            background: #DDDDDD;
+            margin: 30px 0;
+        }
+
+        .bottomstyle{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            .bm-icon{
+                margin-right: 15px;
+            }
+            .at-checkbox__option{
+                padding-left: 0;
+                font-size: 24px;
+                color: $color-text-base;
+            }
+            .buttonstyle{
+                font-size: 24px;
+                color: $color-text-base;
+                font-weight: 400;
+                .spanButton{
+                    border: 0;
+                    display: inline-block;
+                }
+            }
+        }
+    }
+    .addButton {
+        position: fixed;
+        bottom: 108px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 642px;
+        height: 88px;
+        z-index: 100;
+        text-align: center;
+        .at-button__text {
+            font-size: 34px;
+        }
+    }
+    .at-checkbox__option-wrap,
+    .at-checkbox__option,
+    .at-checkbox {
+        display: inline-block;
+    }
+    .bm-form {
+        padding: 0;
+        .form-item:nth-child(1) {
+            .form-item-control {
+                margin-top: 2px;
+            }
+        }
+        .form-item-control {
+            margin: 30px 0;
+        }
+    }
+    .bm-modal-header {
+        margin-bottom: 30px;
+    }
+    .at-button__text {
+        font-size: 24px;
+    }
+    .spanButton-delete {
+        margin-left: 70px;
+    }
+    .radio-box {
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        .bm-icon {
+            color: #0E5DC3;
+            margin-right: 0 !important;
+        }
+        .radio-border {
+            border: 1px solid $color-text-base;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+        }
+        .text {
+            margin-left: 10px;
+        }
+        .text-action {
+            color: $color-brand;
+        }
+    }
+    .radio-warpper{
+        display: flex;
+        justify-content: flex-start;
+        .radio-item{
+            display: flex;
+            align-items: center;
+        }
+        .img{
+            width: 26px;
+            height: 26px;
+            border: 1px solid #333333;
+            border-radius: 13px;
+            margin:0 40px;
+        }
+        .radio-checked{
+            width: 26px;
+            height: 26px;
+            background-image: url('../../assets/images/address-checked.png');
+            background-position: center;
+            background-size: 26px 26px;
+        }
+    }
+}

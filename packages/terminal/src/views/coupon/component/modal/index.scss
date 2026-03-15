@@ -1,0 +1,199 @@
+$row-bg: #f8fbfe;
+
+.resources-list {
+  padding: 24px;
+  box-sizing: border-box;
+
+  .scanrecord-item {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: rgba(98, 98, 98, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.03) 0px 10px 10px -5px;
+    border-radius: 12px;
+    margin-top: 18px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  .content {
+    .header {
+      height: 150px;
+      display: flex;
+      justify-content: space-between;
+
+      .title {
+        // 给文字左边加一个黄色的竖线
+        position: relative;
+        padding-left: 10px;
+
+        &::before {
+          content: '';
+          display: inline-block;
+          width: 8px;
+          /* 竖线宽度 */
+          height: 24px;
+          /* 竖线高度 */
+          margin-right: 4px;
+          /* 竖线和文字间隔 */
+
+          background-color: #0E5DC3;
+        }
+      }
+
+      .number {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-end;
+
+      }
+    }
+
+    .time-box {
+      margin-top: 12px;
+      color: darkgray;
+      font-size: 24px;
+
+      .info,
+      .title {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+
+    .btn {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .btn-item {
+        width: 48%;
+        height: 60px;
+        border-radius: 30px;
+        background-color: #FFC107;
+        color: #fff;
+        font-size: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+  }
+}
+
+.button-box {
+  // 我想让按钮使用flex布局，然后居右
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+
+  .bm-button {
+    display: inline-block;
+    padding: 0 15px;
+    box-sizing: border-box;
+    width: 180px;
+    height: 54px;
+    line-height: 54px;
+    text-align: center;
+    color: $color-text-secondary;
+    background: #0E5DC3;
+    border-radius: 18px;
+    color: #f8fbfe;
+    font-size: 21px;
+  }
+}
+
+// 模态框样式
+
+.modal-button {
+  display: inline-block;
+  padding: 0 15px;
+  box-sizing: border-box;
+  width: 30%;
+  height: 54px;
+  line-height: 54px;
+  text-align: center;
+  color: $color-text-secondary;
+  background: #0E5DC3;
+  border-radius: 18px;
+  color: #f8fbfe;
+  font-size: 15px;
+}
+
+.check-modal {
+  font-size: 18px;
+
+  .title,
+  .code,
+  .indate {
+    margin-top: 12px;
+    font-size: 27px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .title-gray {
+    color: #A9A9A9;
+
+  }
+
+  .explain {
+    margin-top: 18px;
+    font-size: 21px;
+  }
+
+  .jump {
+    display: flex;
+    justify-content: flex-end;
+
+    .jump-button {
+      margin-top: 24px;
+      display: inline-block;
+      box-sizing: border-box;
+      width: 30%;
+      height: 48px;
+      line-height: 42px;
+      text-align: center;
+      color: $color-text-secondary;
+      background: #0E5DC3;
+      border-radius: 18px;
+      color: #f1f3f5;
+    }
+  }
+
+  .code-info {
+
+
+    // word-break: break-all;
+
+    display: flex;
+    justify-content: flex-end;
+
+    .code-text {
+      display: block;
+      // 文字居右
+      text-align: right;
+      width: 200px;
+      /* 元素宽度必须设置才能实现文字溢出隐藏 */
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .code-button {
+      margin-left: 12px;
+      display: inline-block;
+      box-sizing: border-box;
+      width: 24%;
+      height: 42px;
+      line-height: 42px;
+      text-align: center;
+      color: $color-text-secondary;
+      background: #feffff;
+      border: 1px solid #0E5DC3;
+      border-radius: 18px;
+      color: #0E5DC3;
+      font-size: 15px;
+    }
+  }
+}

@@ -1,0 +1,49 @@
+.list-container {
+  
+  .list-item {
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+    .top {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #ebebeb;
+      padding-bottom: 20px;
+
+      .avater {
+        width: 15vw;
+        height: 15vw;
+        border-radius: 100%;
+        margin-right: 30px;
+      }
+
+      .info {
+        .name {
+          margin-bottom: 20px;
+          color: #565656;
+        }
+        .phone {
+          font-size: 30px;
+          color: #787878;
+        }
+      }
+    }
+
+    .bottom {
+      padding-top: 20px;
+      display: flex;
+      // justify-content: space-between;
+      font-size: 28px;
+      color: #898989;
+      
+      .address {
+        width: 150px;
+      }
+      .content {
+        flex: 1;
+      }
+    }
+  }
+}

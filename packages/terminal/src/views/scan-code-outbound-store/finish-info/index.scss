@@ -1,0 +1,44 @@
+.finish-list-page{
+  padding: 20px;
+  background-color: #f1f1f1;
+}
+.finish-list-top{
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #fff;
+  text-align: center;
+  font-size: 28px;
+  border: 1px solid #e9e9e9;
+}
+
+.list {
+  height: 70vh;
+  margin-top: 20px;
+  overflow: auto;
+}
+.list-card{
+  padding: 20px 40px;
+  background-color: #fff;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  font-size: 28px;
+}
+.list-card >  view{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #010101;
+  padding: 16px 0;
+  border-bottom: 1px solid #e9e9e9;
+}
+.list-card >  view:last-child{
+  border: none;
+}
+.list-card >  view .value{
+  color: #7b7b7b;
+}
+
+.toBlack{
+  height: 80px;
+  background-color: #333;
+}

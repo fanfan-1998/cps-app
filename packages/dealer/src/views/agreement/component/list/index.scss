@@ -1,0 +1,162 @@
+.agreement-list {
+  padding: 24px 22px;
+
+  &-item {
+    position: relative;
+    background: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 24px;
+
+    .right {
+      position: absolute;
+      right: 0px;
+      top: -30px;
+      width: 94px;
+      height: 94px;
+
+      .bm-icon {
+        font-size: 94px !important;
+        color: #FFBA8E;
+      }
+
+      .sp {
+        display: block; 
+        position: absolute;
+        width: 94px;
+        height: 94px;
+        top: 40px;
+        right: 10px;
+        font-size: 18px;
+        color: #FFFFFF;
+        text-align: center;
+        transform: rotate(-315deg);
+
+        .bm-form-item-text {
+          font-size: 18px;
+          color: #FFFFFF;
+        }
+      }
+    }
+    .right-weapp {
+      top: -4px;
+      .sp {
+        top: 14px;
+      }
+    }
+    .p1 {
+      font-size: 30px;
+      color: $color-text-base;
+      font-weight: 500;
+      margin-bottom: 20px;
+      min-height:34px;
+      line-height: 34px;
+      border-left: 4px solid #FFBA8E;
+      padding: 0 50px 0 10px;
+    }
+
+    .p2 {
+      font-size: 28px;
+      color: $color-text-secondary;
+      padding-left: 14px;
+      margin-bottom: 16px;
+    }
+
+    .p3 {
+      .at-tag {
+        font-size: 22px;
+        color: #F66046;
+        border:1px solid #F66046;
+        margin-right: 20px;
+        background:#fff;
+      }
+
+      padding-bottom: 30px;
+      margin-bottom: 30px;
+    }
+
+    .split-line {
+      border-bottom: 1px dashed #DDDDDD;
+      padding-bottom: 30px;
+    }
+
+    .p4 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      margin-bottom: 24px;
+
+      label {
+        text-align: left;
+        color: $color-text-secondary;
+        min-width: 140px;
+        display: inline-block;
+      }
+      .sp2 {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        .segmentation {
+          padding: 0px 12px;
+        }
+        > span {
+          text-align: right;
+          color: $color-text-base;
+          font-weight: 500;
+          white-space:nowrap;
+        }
+      }
+
+    }
+
+    .p5 {
+      .title {
+        font-size: 28px;
+        color: $color-text-base;
+        margin-bottom: 20px;
+      }
+    }
+
+    .p6 {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      .at-button {
+        margin: 0px 0px 0px 30px;
+        font-size: 24px;
+      }
+    }
+
+  }
+}
+
+.income-situation {
+  background:#FEFBFB;
+  border-radius: $border-radius-md;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 214px);
+  justify-content: center;
+  grid-row-gap: 30px;
+  grid-column-gap: 0px;
+  padding: 36px 0px;
+  margin-bottom: 40px;
+
+  &-item {
+    .sp1 {
+      font-size: 36px;
+      color: #F66046;
+      text-align: center;
+      font-weight: 500;
+      height: 46px;
+      line-height: 46px;
+      margin-bottom: 10px;
+    }
+
+    .sp2 {
+      height: 30px;
+      line-height: 30px;
+      font-size: 22px;
+      color: #999999;
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,142 @@
+.confirm-container{
+    background-color: #F8F8F8;
+    width: 100%;
+    .address-container{
+        height: 153px;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        .icon-left{
+            width: 50px;
+            height: 50px;
+        }
+        .icon-right{
+            width: 12px;
+            height: 20px;
+        }
+        .content{
+            flex: 1;
+            color: #333333;
+            font-weight: 400;
+            padding: 0 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            // align-items: center;
+            .top{
+                font-size: 28px;
+                .phone{
+                    color: #999999;
+                }
+            }
+            .bottom{
+                font-size: 24px;
+                margin-top: 20px;
+                overflow: hidden;//超出隐藏
+            }
+        }
+    }
+    .product-list{
+        .list-item{
+            background: #FFFFFF;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 28px;
+            color: #333333;
+            margin: 20px;
+            img{
+                width: 164px;
+                height: 164px;
+            }
+        }
+        .content{
+            padding:0 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            .intro{
+                width: 438px;
+                overflow: hidden;//超出隐藏
+                text-overflow: ellipsis;//超出文本设置为...
+                display:-webkit-box;//转换为盒子模型
+                -webkit-line-clamp: 2;//设置文本为2行
+                -webkit-box-orient: vertical;//从顶部向底部垂直布置子元素
+            }
+            .bottom{
+                display: flex;
+                justify-content: space-between;
+                .at-input-number__btn {
+                    padding: 0;
+                    color: rgb(75, 75, 75);
+                }
+            }
+            .at-input-number__input{
+                background: rgba(14,93,195,0.04);
+                border-radius: 4px;
+                width: 90px;
+                height: 44px;
+                margin: 0 24px;
+                input{
+                    color: #0E5DC3;
+                    text-align: center;
+                    font-weight: 500;
+                    font-size: 30px;
+                }
+            }
+            .price{
+                color: #F66046;
+                font-weight: 500;
+            }
+
+        }
+    }
+    .bottom-confirm{
+        width: 100%;
+        height: 118px;
+        background-color: #ffffff;
+        position: fixed;
+        bottom: 0;
+        .content{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            font-size: 28px;
+            .total-left{
+                display: flex;
+                align-items: center;
+                font-size: 28px;
+                div:first-child{
+                    margin-right: 55px;
+                }
+                div:last-child{
+                    display: flex;
+                    align-items: center;
+                }
+                .integral{
+                    font-size: 36px;
+                    color: #F66046;
+                    letter-spacing: 0;
+                    font-weight: 500;
+                    margin-left: 12px;
+                }
+            }
+            .button{
+                width: 240px;
+                height: 70px;
+                line-height: 68px;
+                background-image: linear-gradient(90deg, #1479CD 0%, #0E5DC3 100%);
+                border-radius: 44px;
+                font-size: 34px;
+                color: #FFFFFF;
+                letter-spacing: 0;
+                text-align: center;
+                font-weight: 400;
+            }           
+        }
+
+    }
+}

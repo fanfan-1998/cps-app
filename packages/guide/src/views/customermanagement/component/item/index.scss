@@ -1,0 +1,120 @@
+.item {
+  padding-top: 20px;
+  .item-box {
+    box-shadow: 0px 2px 8px 0px rgba(170,189,237,0.6);
+    border-radius: 22px;
+    margin-bottom: 30px;
+    .title {
+      height: 51px;
+      display: flex;
+      color: #8A8A8A;
+      font-size: 26px;
+      background-image: linear-gradient(112deg, #FFFFFF 11%, #EAEAEA 100%);
+      .title-label {
+        position: relative;
+        width: 170px;
+        .title-label-bg0,.title-label-bg1,.title-label-bg2 {
+          position: absolute;
+          width: 171px;
+          height: 51px;
+          background-repeat: no-repeat;
+          background-position: center center;
+          background-size: 171px 51px;
+        }
+        .title-label-bg0 {
+          background-image: url("../../../../assets/images/titleBg1@2x.png");
+        }
+        .title-label-bg1 {
+          background-image: url("../../../../assets/images/titleBg2@2x.png");
+        }
+        .title-label-bg2 {
+          background-image: url("../../../../assets/images/titleBg3@2x.png");
+        }
+        .title-label-text {
+          position: absolute;
+          width: 170px;
+          line-height: 51px;
+          text-align: center;
+          font-weight: 500;
+        }
+      }
+      .title-text {
+        display: block;
+        height: 51px;
+        line-height: 51px;
+        width: calc(100% - 170px);
+        text-align: right;
+        padding-right: 25px;
+        box-sizing: border-box;
+        // transform: translateX(170px);
+      }
+    }
+    .title-bg {
+      background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+      border-radius: 22px;
+      color: #fff;
+    }
+    .entry-line {
+      padding: 0 40px;
+      .entry-line-item {
+        display: flex;
+        align-items: center;
+        margin: 20px 0;
+      }
+    }
+    .line-icon,.activityInfo,.dataTime,.parkTime,.creatTime {
+      display: block;
+      width: 30px;
+      height: 30px;
+      margin-right: 8px;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 30px 30px;
+    }
+    .activityInfo {
+      background-image: url("../../../../assets/images/icon-activityInfo@2x.png");
+    }
+    .dataTime {
+      background-image: url("../../../../assets/images/icon-activityTime@2x.png");
+    }
+    .parkTime {
+      background-image: url("../../../../assets/images/icon-activityParkTime@2x.png");
+    }
+    .creatTime {
+      background-image: url("../../../../assets/images/icon-activityCreatTime@2x.png");
+    }
+    .line-title,.line-text {
+      font-size: 24px;
+      color: #707070;
+    }
+    .line-text {
+      width: calc(100% - 158px);
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+    }
+    .footer-line {
+      border-top: 2px dashed rgba(203,203,203,1);
+      width: calc(100% - 80px);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+      .info {
+        display: flex;
+        align-items: center;
+      }
+      .footer-btn {
+        width: 126px;
+        height: 46px;
+        background-image: linear-gradient(112deg, #4A88E0 11%, #1A59BC 100%);
+        border-radius: 27px;
+        color: #fff;
+        font-size: 26px;
+        text-align: center;
+        line-height: 46px;
+      }
+    }
+  }
+}

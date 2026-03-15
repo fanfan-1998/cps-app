@@ -1,0 +1,14 @@
+.bm-picker {
+  font-size: $bm-icon-font-size !important;
+
+  &-box {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .bm-icon {
+    margin-left: 12px;
+  }
+}
+
+

@@ -1,0 +1,458 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.bm-layout-theme {
+  background: url($images-base-url + '/bg@1x.png') no-repeat center top #fff;
+  background-size: 100vw;
+  padding: 0 30px;
+}
+
+.index-page {
+  background-color: #F5F5F5;
+}
+
+.index-page-head {
+  width: 100%;
+  height: 522px;
+  // background-image: url("http://bz1.sxgoodyf.com:8200/resources/cps/img-2.png");
+  background-image: url("https://cps-prod-app.sxg2017.com/resources/cps/img-2.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  margin-bottom: 30px;
+  position: relative;
+
+  .float-button {
+    // position: absolute;
+    // right: 0;
+    // top: 176px;
+    width: 140px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    background-image: url("../../assets/images/sxg-index/button.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: #995A00;
+    margin-left: 10px;
+    flex-shrink: 0;
+    font-size: 24px;
+  }
+
+  .index-page-title {
+    height: 176px;
+    line-height: 176px;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+  }
+
+  .base-terminal-info {
+    display: flex;
+    padding: 0 25px;
+    box-sizing: border-box;
+    margin-bottom: 34px;
+    justify-content: space-between;
+
+    img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background-image: url("../../assets/images/sxg-index/user-head.png");
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+
+    .terminal-info-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      flex: 1;
+    }
+
+    .terminal-name {
+      font-family: PingFangSC, PingFang SC;
+      font-weight: 600;
+      font-size: 36px;
+      color: #222222;
+
+    }
+
+    .terminal-tabs {
+      display: flex;
+
+      .terminal-tab-name {
+        background-image: url("../../assets/images/sxg-index/tbs.png");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        padding: 0 10px;
+        height: 40px;
+        line-height: 40px;
+        font-family: PingFangSC, PingFang SC;
+        font-weight: 600;
+        font-size: 28px;
+        color: #995A00;
+        text-align: center;
+        margin-right: 16px;
+        width: 100px; //宽度
+        overflow: hidden; //超出文本隐藏
+        text-overflow: ellipsis; ///超出部分省略号显示
+        display: -webkit-box; //弹性盒模型
+        -webkit-box-orient: vertical; //上下垂直
+        -webkit-line-clamp: 1; //自定义行数
+      }
+
+      .terminal-tab-company {
+        background-image: url("../../assets/images/sxg-index/tbs.png");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        padding: 0 10px;
+        height: 40px;
+        line-height: 40px;
+        font-family: PingFangSC, PingFang SC;
+        font-weight: 600;
+        font-size: 28px;
+        color: #995A00;
+        text-align: center;
+        margin-right: 16px;
+        width: 232px; //宽度
+        overflow: hidden; //超出文本隐藏
+        text-overflow: ellipsis; ///超出部分省略号显示
+        display: -webkit-box; //弹性盒模型
+        -webkit-box-orient: vertical; //上下垂直
+        -webkit-line-clamp: 1; //自定义行数
+      }
+    }
+  }
+
+  .red-packet-box {
+    height: 197px;
+    // background-image: url("http://bz1.sxgoodyf.com:8200/resources/cps/img-3.png");
+    background-image: url("https://cps-prod-app.sxg2017.com/resources/cps/img-3.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+
+    .red-packet-box_top {
+      font-family: PingFangSC, PingFang SC;
+      font-weight: 400;
+      font-size: 30px;
+      height: 80px;
+      line-height: 80px;
+      padding-left: 67px;
+    }
+
+    .red-packet-box_bottom {
+      font-family: DINAlternate, DINAlternate;
+      font-weight: bold;
+      font-size: 60px;
+      color: #FFFFFF;
+      text-align: center;
+    }
+  }
+}
+
+.center-box {}
+
+.right-button_box {
+  display: flex;
+  justify-content: flex-end;
+  position: absolute;
+  right: 0;
+  top: 20px;
+
+}
+
+.right-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding: 6px 10px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  background: linear-gradient(142deg, #F6C86C 0%, #E6443C 100%);
+
+  //border-image: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(205, 54, 53, 1)) 1 1;
+  .iconfont {
+    font-size: 32px;
+  }
+}
+
+.center-box {
+  margin: 0 20px;
+  position: relative;
+  background-color: #fff;
+
+  .index-page-center {
+    min-height: 392px;
+    padding: 28px 48px;
+    background-color: #fff;
+    border-radius: 12px 0;
+    box-sizing: border-box;
+
+    .page-center_title {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+
+      .center_title_left {
+        display: flex;
+        align-items: center;
+        font-family: PingFangSC, PingFang SC;
+        font-weight: 600;
+        font-size: 32px;
+        color: #222222;
+
+        img {
+          width: 32px;
+          height: 32px;
+          margin-right: 12px;
+        }
+      }
+
+      .center_title_right {
+        display: flex;
+        align-items: center;
+        width: 184px;
+        height: 44px;
+        border-radius: 0 20px 0 20px;
+        border: 1px solid #CD3635;
+        overflow: hidden;
+
+        span {
+          display: inline-block;
+          width: 94px;
+          height: 44px;
+          text-align: center;
+          line-height: 44px;
+
+          &.checked {
+            font-family: PingFangSC, PingFang SC;
+            font-weight: 600;
+            font-size: 28px;
+            color: #FFFFFF;
+            background: linear-gradient(142deg, #F6C86C 0%, #E6443C 100%);
+            border-image: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(205, 54, 53, 1)) 1 1;
+          }
+        }
+
+        .switch-button_left {
+          border-radius: 0 20px 0 0;
+        }
+
+        .switch-button_right {
+          border-radius: 0 20px 0px 20px;
+        }
+      }
+    }
+
+    .page-center_body {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .page-center_body_left {
+        width: 228px;
+        height: 228px;
+        background: #FFFFFF;
+        box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.12);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .page-center_body_right {
+        width: 346px;
+        height: 204px;
+        background: #F7F7F7;
+        border-radius: 6px;
+        padding: 30px 20px;
+        box-sizing: border-box;
+        font-family: DINAlternate, DINAlternate;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        p {
+          display: flex;
+          justify-content: space-between;
+
+          .label {
+            font-size: 28px;
+            color: #222222;
+          }
+
+          .value {
+            font-weight: bold;
+            font-size: 32px;
+            color: #AF231C;
+          }
+        }
+      }
+    }
+  }
+
+  .line {
+    width: 100%;
+    height: 64px;
+    background-image: url("../../assets/images/sxg-index/line.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+}
+
+.index-page-bottom {
+  background: #fff;
+  padding: 30px;
+  margin: 30px 20px;
+  border-radius: 12px;
+
+  .index-page-bottom_title {
+    font-family: PingFangSC, PingFang SC;
+    font-weight: 600;
+    font-size: 32px;
+    color: #222222;
+    margin-bottom: 30px;
+  }
+
+  .index-page-bottom_content {
+    display: flex;
+    flex-wrap: wrap;
+
+    >div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 25%;
+      font-family: PingFangSC, PingFang SC;
+      font-size: 26px;
+      color: #222222;
+      text-align: center;
+      margin-bottom: 40px;
+
+      .img {
+        width: 64px;
+        height: 64px;
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        margin-bottom: 16px;
+      }
+    }
+  }
+
+}
+
+.full-screen {
+  height: 105% !important;
+}
+
+.auth-content {
+  .welcome-text {
+    .title {
+      font-size: 30px;
+      font-weight: 600;
+      color: #333333;
+    }
+
+    .info {
+      margin-top: 20px;
+      font-size: 28px;
+      color: #999999;
+    }
+  }
+
+  .auth-text {
+    margin-top: 40px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+
+    .tick {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #979797;
+      box-sizing: border-box;
+      border-radius: 8px;
+      margin-right: 12px;
+    }
+
+    .tick-checked {
+      background: url($images-base-url + '/tick-checked@2x.png') no-repeat center;
+      background-size: 34px 34px;
+      border: none;
+    }
+
+    .text1 {
+      color: #999999;
+    }
+
+    .text2 {
+      color: #0e5dc3;
+    }
+  }
+
+  .auth-button {
+    width: 80%;
+    margin: 50px auto 0;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 100px;
+    // padding: 10px 0;
+    height: 80px;
+    line-height: 80px;
+    font-size: 32px;
+    display: block;
+  }
+}
+
+.verify-code {
+  .form-item-control-flex {
+    margin-bottom: 20px;
+    padding: 20px 20px;
+    border-radius: 8px;
+    background: #f5f5f5;
+  }
+
+  .control {
+    flex: 1;
+  }
+
+  .code-text {
+    width: 180px;
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .form-remarks {
+    font-size: 24px;
+    color: #999999;
+  }
+}
+
+.selectPurchaseType {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  .selectButton {
+    background: linear-gradient(142deg, #F6C86C 0%, #E6443C 100%);
+    color: #fff;
+    padding: 20px 10px;
+    width: 90%;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 20px;
+  }
+}

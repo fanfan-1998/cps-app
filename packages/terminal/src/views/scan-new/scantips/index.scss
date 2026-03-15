@@ -1,0 +1,203 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.scantips {
+  .bm-tips {
+    .at-divider__content {
+      background-color: #F8F8F8;
+      color: #333;
+    }
+
+    position: relative;
+    color: $color-text-base;
+    font-weight: 400;
+    font-size: 28px;
+
+    &-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 78px;
+      padding-bottom: 92px;
+      box-sizing: border-box;
+      background: #fff;
+      padding: 0 24px 24px;
+
+
+      .image {
+        width: 480px;
+        height: 260px;
+      }
+
+      .text1 {
+        font-size: 28px;
+        font-weight: 500;
+        padding: 30px 0;
+      }
+
+      .switch-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        border-top: 1px solid rgba($color: #0E5DC3, $alpha: 0.2);
+        padding: 60px 0;
+        box-sizing: border-box;
+        margin-top: 60px;
+
+        .switch-item {
+          border-left: 1px solid rgba($color: #0E5DC3, $alpha: 0.2);
+          text-align: center;
+          flex: 1;
+
+          &-one {
+            .label {
+              color: #333333;
+            }
+          }
+
+          &-two {
+            .label {
+              color: #0E5DC3;
+            }
+          }
+
+          &-three {
+            .label {
+              color: #d23e3e;
+            }
+          }
+
+          .label {
+            font-size: 38px;
+            line-height: 53px;
+            font-weight: 500;
+          }
+
+          .title {
+            font-size: 24px;
+            margin-top: 23px;
+          }
+        }
+
+        .switch-item:first-child {
+          border: none;
+        }
+      }
+    }
+
+    &-content {
+      padding: 0 24px;
+      box-sizing: border-box;
+
+      .bm-divider {
+        padding: 0 45px;
+
+        .at-divider__content {
+          padding: 0 50px;
+        }
+      }
+
+      .content {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        .content-item {
+          flex: 1;
+          // width: 218px;
+          height: 240px;
+          background: #ffffff;
+          border-radius: 8px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: space-evenly;
+          padding: 26px 0 40px 0;
+          box-sizing: border-box;
+
+          .none-amount {
+            color: $color-text-secondary;
+          }
+
+          .icon {
+            width: 60px;
+            height: 60px;
+          }
+
+          .text1 {
+            font-size: 42px;
+            font-weight: 500;
+            font-weight: 600;
+          }
+
+          .text2 {
+            font-size: 24px;
+            color: #666666;
+            font-weight: 600;
+          }
+        }
+
+        .margin-right {
+          margin-right: 24px;
+        }
+      }
+    }
+
+    &-footer {
+      position: fixed;
+      bottom: 40px;
+      width: 100%;
+      padding: 0 38px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 34px;
+
+      .left,
+      .right {
+        width: 320px;
+        height: 88px;
+        line-height: 88px;
+        text-align: center;
+        border-radius: 44px;
+      }
+
+      .left {
+        background-image: linear-gradient(90deg, #2893EC 0%, #0B67C7 100%);
+        color: #fff;
+        width: 100%;
+      }
+
+      .right {
+        background-image: linear-gradient(90deg, #2893EC 0%, #0B67C7 100%);
+        color: #fff;
+      }
+    }
+  }
+
+}
+
+.integral,
+.red-packet,
+.cost,
+.coupon {
+  width: 60px;
+  height: 60px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 60px 60px;
+  // margin-bottom: 20px;
+}
+
+.integral {
+  background-image: url($images-base-url + "/integral.png");
+}
+
+.red-packet {
+  background-image: url($images-base-url + "/red-packet.png");
+}
+
+.cost {
+  background-image: url($images-base-url + "/expense.png");
+}

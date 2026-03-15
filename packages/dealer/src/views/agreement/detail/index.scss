@@ -1,0 +1,104 @@
+.agreement-detail {
+  height: calc(100vh - 180px);
+  position: relative;
+
+  .rich-text {
+    padding: 41px 46px;
+    font-size: 24px;
+    color: #333333;
+    letter-spacing: 0;
+    text-align: justify;
+    background-color:#fff;
+    height: calc(100vh - 400px);
+    overflow: auto;
+
+    .signContenner {
+      display:flex;
+      flex-direction: column;
+      padding: 122px 0px 49px;
+
+      .firstSigher, .secondSigner, .thirdSigner,.signDate{
+          height: 40px;
+          font-size: 28px;
+          color: #333333;
+          letter-spacing: 0;
+          font-weight: 500;
+          margin-bottom: 73px;
+      }
+
+      .signDate {
+        span {
+          padding: 0px 5px;
+        }
+      }
+
+      .thirdSigner {
+        display:flex;
+        flex-direction: row;
+        align-items: center;
+        > img {
+          margin-left: 15px;
+        }
+      }
+    }
+
+    table {
+      width:100%;
+      padding: 0px;
+      border: 1px solid #ccc;
+      border-spacing: 0px;
+      margin: 10px auto;
+
+      tr,td {
+        margin: 0px;
+        padding: 0px;
+      }
+    }
+
+    thead {
+      > th > td {
+
+      }
+    }
+
+    tbody {
+     padding: 0px;
+
+      td {
+        border-bottom: 1px solid #ccc;
+        border-right: 1px solid #ccc;
+        padding: 12px 12px;
+      }
+
+      td:last-child {
+        border-right: none;
+      }
+
+      tr:last-child {
+        > td {
+          border-bottom: none;
+        }
+      }
+    }
+  }
+
+  .rich-btn {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 30px;
+    width:100%;
+
+    .at-button {
+      margin: 0px 17px;
+      width: 320px;
+      height: 88px;
+      line-height: 88px;
+    }
+
+    .at-button--secondary {
+      border: none;
+      color: #333333;
+    }
+  }
+}

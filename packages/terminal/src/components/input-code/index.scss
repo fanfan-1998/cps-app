@@ -1,0 +1,36 @@
+.input-code {
+  .bm-form {
+    padding: 0;
+  }
+  .phone-box {
+    display: flex;
+    align-items: center;
+    .phone-prefix {
+      width: 150px;
+      height: 88px;
+      line-height: 88px;
+      text-align: center;
+      font-size: 30px;
+      background: #fafafa;
+      border-radius: 8px;
+      margin-right: 20px;
+    }
+    .form-item-control-input {
+      flex: 1;
+    }
+  }
+  .form-item-control-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .input-code {
+      flex: 1;
+    }
+    .code-text {
+      margin-right: 38px;
+      .action {
+        color: $color-brand;
+      }
+    }
+  }
+}

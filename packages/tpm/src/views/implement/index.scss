@@ -1,0 +1,99 @@
+.implement-wrap{
+  padding: 30px;
+
+  .implement-content{
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    .form-title {
+      font-weight: 600;
+      font-size: 34px;
+      padding-left: 10px;
+      border-left: 6px solid #0778FF;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+    .form-cell + .form-cell {
+      border-top: 2px solid #eae4e4;
+    }
+    .form_item,.form-userName {
+      display: flex;
+      align-items: center;
+    }
+    .at-input {
+      padding: 16px 0;
+      margin-left: 0;
+    }
+    .at-input__title {
+      width: 220px;
+      font-size: 28px;
+    }
+    .weui-input ,.taro-textarea{
+      font-size: 28px;
+    }
+    .form-cell-title {
+      font-size: 28px;
+      color: #333;
+      padding-top: 16px;
+      line-height: 1.5;
+    }
+
+    .at-image-picker__choose-btn {
+      border: 2px solid #d6e4ef;
+    }
+    .submit-btn {
+      margin-top: 40px;
+    }
+
+    .radio-box{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .radio-title{
+      font-size: 28px;
+      font-weight: 400;
+      color: #333;
+
+    }
+    .radio-content{
+      display: flex;
+    }
+
+    .content-block{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .content-block-title{
+        color: #2e7afb;
+        font-size: 28px
+      }
+      .at-tag{
+        color: #fff;
+        background: #2e7afb
+      }
+    }
+
+    .fileDetail{
+      font-size: 28px;
+      font-weight: 400;
+      background: rgba(242, 242, 242, 1);
+      margin: 10px 0;
+      padding: 10px 0;
+      .at-tag{
+        color: #fff;
+        background: #2e7afb
+      }
+      .btn-detail{
+        text-align: right
+      }
+    }
+
+
+  }
+}
+
+@import "~taro-ui-vue/src/style/components/checkbox.scss";
+@import "~taro-ui-vue/src/style/components/icon.scss";
+@import "~taro-ui-vue/src/style/components/tag.scss";

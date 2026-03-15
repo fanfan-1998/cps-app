@@ -1,0 +1,96 @@
+.overtime-approval{
+  padding: 30px;
+
+  .v-approval-item{
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+
+      > p {
+        position: relative;
+        font-size: 35px;
+        color: #333333;
+        line-height: 100%;
+        margin-bottom: 20px;
+
+        &::before {
+            position: absolute;
+            content: "";
+            height: 100%;
+            line-height: 100%;
+            width: 4px;
+            background: #2E7BFF;
+            left: -25px;
+            border-radius: 5px;
+        }
+      }
+
+      .v-approval-content {
+
+        p {
+            font-size: 28px;
+            color: #333333;
+            margin-bottom: 10px;
+
+            span {
+                color: #9f9f9f;
+            }
+        }
+      }
+
+      .v-approval-form {
+        
+        p {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            font-size: 28px;
+            color: #333333;
+            margin-bottom: 10px;
+
+            span {
+                position: relative;
+                color: #9f9f9f;
+            }
+
+            .at-icon {
+                margin-left: 15px;
+            }
+        }
+
+        p:not(:last-child) {
+            > span {
+                &::before {
+                    position: absolute;
+                    content: "*";
+                    color: red;
+                    height: 100%;
+                    left: -15px;
+                }
+            }
+        }
+
+        p:last-child {
+            flex-direction: column;
+
+            span {
+                margin-bottom: 10px;
+            }
+            
+            .at-textarea {
+                border: 1px solid gray;
+            }
+        }
+      }
+  }
+
+  .v-approval-submit {
+    position: fixed;
+    width: calc( 100% - 60px);
+    bottom: 10px;
+    left: 30px;
+  }
+
+}

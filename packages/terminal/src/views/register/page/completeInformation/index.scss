@@ -1,0 +1,9 @@
+.picker-item-button {
+  background: none !important;
+  color: #eb4251 !important;
+  font-weight: 400;
+  font-size: 28rpx !important;
+}
+button::after {
+  border: none !important;
+}

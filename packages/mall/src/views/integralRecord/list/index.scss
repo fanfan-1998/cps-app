@@ -1,0 +1,168 @@
+.integralRecordList {
+  margin: 30px;
+  .at-modal__content{
+    min-height: auto;
+  }
+  .at-modal__header::after{
+    border: none;
+  }
+  .modal-content{
+    text-align: center;
+    padding-bottom: 30px;
+  }
+  .list {
+    margin-bottom: 25px;
+    background: #fff;
+    padding: 35px;
+
+  }
+
+  .items {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+
+    .item {
+      box-sizing: border-box;
+      display: flex;
+      position: relative;
+      margin-bottom: 30px;
+
+      .item-img {
+        width: 164px;
+        height: 164px;
+
+        img {
+          width: 100%;
+          // height: 100%;
+          border-radius: 10px;
+          // object-fit: cover;
+        }
+      }
+
+      .item-content {
+        padding-left: 30px;
+        font-size: 28px;
+        color: #333333;
+        letter-spacing: 0;
+        font-weight: 500;
+        width: 52%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+      }
+
+      .item-info {
+        position: absolute;
+        right: 0;
+
+        >div:nth-of-type(1) {
+          font-family: PingFangSC-Regular;
+          font-size: 28px;
+          color: #F66046;
+          letter-spacing: 0;
+          text-align: right;
+          font-weight: 400;
+        }
+
+        >div:nth-of-type(2) {
+          font-family: PingFangSC-Regular;
+          font-size: 24px;
+          color: #333333;
+          letter-spacing: 0;
+          text-align: center;
+          font-weight: 400;
+          margin: 20px 0;
+        }
+
+        >div:nth-of-type(3) {
+          font-family: PingFangSC-Medium;
+          font-size: 28px;
+          color: #F66046;
+          letter-spacing: 0;
+          font-weight: 500;
+
+        }
+      }
+    }
+  }
+
+  .detail {
+    .detail-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      line-height: 40px;
+      .title {
+        font-family: PingFangSC-Regular;
+        font-size: 28px;
+        color: #999999;
+        letter-spacing: 0;
+        font-weight: 400;
+      }
+
+      .content {
+        font-family: PingFangSC-Regular;
+        font-size: 28px;
+        color: #333333;
+        letter-spacing: 0;
+        text-align: right;
+        font-weight: 400;
+      }
+    }
+    .detail-item:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .ok-btn {
+    display: flex;
+    justify-content: right;
+    margin-top: 40px;
+    .button {
+      // width: 192px;
+      width: initial;
+      height: 56px;
+      border: 1px solid #0E5DC3;
+      border-radius: 29px;
+      text-align: center;
+      line-height: 56px;
+      font-family: PingFangSC-Regular;
+      font-size: 24px;
+      color: #0E5DC3;
+      letter-spacing: 0;
+      text-align: center;
+      font-weight: 400;
+      margin-right: 0;
+    }
+  }
+
+  .couponcode-box {
+    .couponcode {
+      padding-bottom: 6px;
+    }
+    &-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 28px;
+      padding: 0 20px;
+      margin-bottom: 24px;
+      .left {
+        color: #999999;
+      }
+      .right {
+        flex: 1;
+        text-align: right;
+        // overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+        margin-left: 10px;
+      }
+    }
+  }
+  .bm-modal-content {
+    height: initial !important;
+    max-height: 380PX;
+    min-height: 380px;
+  }
+}

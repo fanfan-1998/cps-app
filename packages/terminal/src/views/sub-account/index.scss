@@ -1,0 +1,95 @@
+.sub-account {
+  padding: 20px;
+
+  .sub-account-form, .sub-account-list {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e9e9e9;
+
+    .account-form-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      line-height: 80px;
+      position: relative;
+      margin-bottom: 10px;
+
+      .form-title {
+        width: 150px;
+        color: #999999;
+        font-size: 28px;
+      }
+
+      .form-input {
+        flex: 1;
+        // border-bottom: 1px solid #f1f1f1;
+        padding: 18px 20px;
+        background: #f1f1f1;
+        border-radius: 10px;
+      }
+
+      .code-button {
+        text-align: center;
+        position: absolute;
+        width: 180px;
+        color: #ffffff;
+        height: 60px;
+        line-height: 60px;
+        border-radius: 10px;
+        background: #00b26a;
+        right: 10px;
+        z-index: 99;
+      }
+    }
+    
+    .bm-button {
+      margin: 30px auto 0 ;
+      width: 100%;
+    }
+  }
+
+  .sub-account-list {
+    margin-top: 40px;
+
+    .title {
+      height: 40rpx;
+      font-size: 28rpx;
+      color: #575757;
+      font-weight: 600;
+      border-left: 8rpx solid #02255F;
+      padding-left: 20rpx;
+    }
+
+    .account-list-container {
+      margin-top: 30px;
+
+      .account-item {
+        font-size: 28px;
+        color: #787878;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #f1f1f1;
+        padding: 20px 0;
+
+        &:last-of-type {
+          border-bottom: none;
+        }
+        .name {
+          margin-bottom: 10px;
+        }
+
+        .delete-button {
+          width: 120px;
+          text-align: center;
+          background-color: #d9001b;
+          color: #ffffff;
+          height: 60px;
+          line-height: 60px;
+          border-radius: 10px;
+        }
+      }
+    }
+  }
+}

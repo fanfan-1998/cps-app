@@ -1,0 +1,176 @@
+{
+  "setting": {
+    "compileHotReLoad": true,
+    "urlCheck": false,
+    "coverView": true,
+    "lazyloadPlaceholderEnable": false,
+    "preloadBackgroundData": false,
+    "autoAudits": false,
+    "useApiHook": true,
+    "useApiHostProcess": true,
+    "showShadowRootInWxmlPanel": true,
+    "useStaticServer": true,
+    "useLanDebug": false,
+    "showES6CompileOption": false,
+    "checkInvalidKey": true,
+    "ignoreDevUnusedFiles": true,
+    "bigPackageSizeSupport": false,
+    "useIsolateContext": true
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "cps/sales-form/index",
+          "pathName": "cps/sales-form/index",
+          "query": "orderType=standard",
+          "scene": null,
+          "launchMode": "default"
+        },
+        {
+          "name": "cps/stock-taking/product-stock-taking-list/index",
+          "pathName": "cps/stock-taking/product-stock-taking-list/index",
+          "query": "inventoryCode=KCPD2025122200000274&id=319a486f2532f56ab81bcff8c23c751b&inventoryType=part_check",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "cps/stock-taking/list-detail/index",
+          "pathName": "cps/stock-taking/list-detail/index",
+          "query": "inventoryCode=KCPD2025112100000024&id=74024b55114ffe3a8e38a3d6a3710f83",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code/index",
+          "pathName": "views/scan-code/index",
+          "query": "type=part_check",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "盘点商品列表",
+          "pathName": "cps/stock-taking/product-stock-taking-list/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/sales-return/finish/index",
+          "pathName": "views/sales-return/finish/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code/index",
+          "pathName": "views/scan-code/index",
+          "query": "sourceType=2&type=salesReturn",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/sales-return/list/index",
+          "pathName": "views/sales-return/list/index",
+          "query": "sourceType=2",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "cps/statistics-form/delivery-store/index",
+          "pathName": "cps/statistics-form/delivery-store/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "cps/shipping-list/warehousing-history/index",
+          "pathName": "cps/shipping-list/warehousing-history/index",
+          "query": "deliveryCode=JH202509170005&receiptStatus=partial",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "cps/shipping-list/warehousing-history/index",
+          "pathName": "cps/shipping-list/warehousing-history/index",
+          "query": "deliveryCode=JH202509050016",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code-warehousing/list/index",
+          "pathName": "views/scan-code-warehousing/list/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code/index",
+          "pathName": "views/scan-code/index",
+          "query": "type=scanCodeWarehousing",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code-outbound/components/gift-input/index",
+          "pathName": "views/scan-code-outbound/components/gift-input/index",
+          "query": "type=scanGiftInput",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "views/scan-code-warehousing/detail/index",
+          "pathName": "views/scan-code-warehousing/detail/index",
+          "query": "orderCode=DKXD202509061539040001",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "扫码核销",
+          "pathName": "cps/points-redemption/index",
+          "query": "barCode=T8JEYJFR5",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "核销完成",
+          "pathName": "cps/points-redemption/write-off-completed/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "扫码出库",
+          "pathName": "views/scan-code-outbound/index",
+          "query": "type=scanCodeOutboundStore",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "要货单",
+          "pathName": "cps/sales-form/index",
+          "query": "orderType=standard",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "选择商品",
+          "pathName": "cps/select-goods/index",
+          "query": "orderType=free",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
+          "name": "订单确认",
+          "pathName": "cps/order-confirm/index",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
+        }
+      ]
+    }
+  },
+  "projectname": "terminal",
+  "description": "项目私有配置文件。此文件中的内容将覆盖 project.config.json 中的相同字段。项目的改动优先同步到此文件中。详见文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/projectconfig.html",
+  "libVersion": "3.4.10"
+}

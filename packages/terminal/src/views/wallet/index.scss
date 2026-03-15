@@ -1,0 +1,232 @@
+.wallet-wrap {
+    // position: relative;
+    // height: 100vh;
+    color: $color-text-base;
+    .header {
+      background: #fff;
+      padding: 44px 24px;
+      height: calc(100vh - 264px);
+    }
+    .info-right {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .p1, .p2 {
+      height: 40px;
+      line-height: 40px;
+      text-align: right;
+      font-size: 28px;
+      .bm-icon {
+        margin-left: 14px;
+        font-size: 20px;
+        color: #B9B9B9;
+      }
+    }
+
+    .p1 {
+      margin-bottom: 24px;
+    }
+
+    .p2 {
+      margin-bottom: 47px;
+    }
+
+    .p3 {
+      height: 90px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 30px;
+
+      .bm-icon {
+        font-size: 90px !important;
+        color: #d23e3e;
+      }
+      .image{
+        width: 98px;
+        height: 100px;
+        background-position: center;
+        background-size: cover;
+        background-image: url(../../assets/images/recorded-none.png);
+      }
+    }
+
+    .p4 {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: baseline;
+    //   margin-bottom: 14px;
+
+      label {
+        font-size: 36px;
+        color: $color-text-base;
+        font-weight: 500;
+        margin-right: 10px;
+        // align-self: end;
+      }
+      span {
+        font-size: 68px;
+        color: $color-text-base;
+        font-weight: 500;
+      }
+    }
+
+    .p5 {
+      text-align: center;;
+      height: 40px;
+      line-height: 40px;
+      font-size: 28px;
+      color: #666666;
+      padding-bottom: 96px;
+    //   border-bottom: 1px dashed #DDDDDD;
+      &-text1 {
+          color: #FFBA8E;
+          font-size: 20px;
+          margin-bottom: 14px;
+      }
+    }
+
+    .p6 {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+
+    }
+    
+    .sum-box:after{
+      content: '';
+      width: 30%;
+    }
+
+    .sum-box {
+      margin-top: 60px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+
+      // ::after{
+      //   content: '';
+      //   width: 30%;
+      //   border:1px solid transparent;
+      // }
+
+      .sum-item {
+        width: 30%;
+        box-shadow: 0 0 14px rgba($color: #000000, $alpha: 0.1);
+        text-align: center;
+        margin-bottom: 30px;
+        border-radius: 12px;
+        // &:last-of-type {
+        //   width: 100%;
+        // }
+        :after{
+          content: '';
+          width: 30%;
+          border:1px solid transparent;
+        }
+        .amount {
+          padding: 30px 0 10px;
+          font-size: 36px;
+          color: #d23e3e;
+        }
+        .title {
+          padding: 10px 0 30px;
+          font-size: 26px;
+          color: #888888;
+        }
+      }
+    }
+
+    .contract {
+      width: 100%;
+      margin-top: 24px;
+      box-sizing: border-box;
+      font-size: 28px;
+      color: $color-text-base;
+      background: #fff;
+      .contract-box {
+          display: flex;
+          align-items: center;
+          height: 88px;
+          padding: 0 24px;
+          .left {
+              .bm-icon {
+                  margin-right: 19px;
+                  font-size: 32px !important;
+              }
+          }
+          .right {
+              flex: 1;
+              .right-box {
+                float: right;
+                .status {
+                  color: $color-error;
+                }
+              }
+              .bm-icon {
+                  color: #B9B9B9;
+              }
+          }
+        }
+    }
+
+    .bm-form .form-item-label, .phone-prefix {
+      display: none;
+    }
+    .form-item-control-flex {
+      display: flex;
+      align-items: center;
+      .action {
+        color: $color-brand;
+      }
+    }
+
+  }
+
+
+
+.verify {
+  &-input {
+    background: #FAFAFA;
+    border-radius: 8px;
+    padding: 23px 38px;
+
+    .at-input {
+      padding: 0px;
+      margin: 0px;
+      height: 42px;
+      line-height: 42px;
+      background: transparent;
+    }
+  }
+
+  &-tip {
+    font-size: 20px;
+    color: #d23e3e;
+  }
+}
+
+.verify-mobile {
+  .form-item-control-flex {
+    margin-bottom: 20px;
+    padding: 20px 20px;
+    border-radius: 8px;
+    background: #f5f5f5;
+  }
+  .control {
+    flex: 1;
+  }
+  .code-text {
+    width: 180px;
+    text-align: center;
+    font-size: 28px;
+  }
+  .form-remarks {
+    font-size: 26px;
+    .action {
+      color: $color-error;
+      display: inline;
+    }
+  }
+}

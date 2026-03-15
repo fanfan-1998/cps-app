@@ -1,0 +1,163 @@
+@import "@/assets/style/imagesBaseUrl.scss";
+
+.exchange-list {
+  width: 100%;
+  padding: 20px 0 30px;
+  box-sizing: border-box;
+  display: flex;
+  background: #ffffff;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  .exchange-list-item {
+    box-sizing: border-box;
+    width: 47.5%;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba($color: #000000, $alpha: 0.1);
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 30px;
+    .img {
+      height: 339px;
+      overflow: hidden;
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 16px 16px 0 0;
+      }
+    }
+    .exchange-title {
+      font-size: 28px;
+      color: #707070;
+      letter-spacing: 0.65px;
+      font-weight: 600;
+      margin-top: 14px;
+    }
+    .line {
+      margin: 10px 0;
+      height: 1px;
+      position: relative;
+      border-bottom: 1px dashed #e2e2e2;
+  
+      &::before {
+        display: block;
+        content: '';
+        background: #e2e2e2;
+        position: absolute;
+        top: 0;
+        left: -25px;
+        width: 16px;
+        height: 32px;
+        border-radius: 0 16px 16px 0 ;
+
+      }
+      &::after {
+        display: block;
+        content: '';
+        background: #e2e2e2;
+        position: absolute;
+        top: 0;
+        right: -25px;
+        width: 16px;
+        height: 32px;
+        border-radius: 16px 0 0 16px;
+      }
+    }
+    .info {
+      color: #ff6e63;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 15px;
+      .text {
+        font-size: 26px;
+        .icon-integral {
+          display: inline-block;
+          width: 28px;
+          height: 28px;
+          vertical-align: middle;
+          background: url($images-base-url + "/index/icon-integral@2x.png")
+            no-repeat center center;
+          background-size: cover;
+          transform: translateY(-4px);
+        }
+      }
+      .add-btn {
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        background: url($images-base-url + "/mall-car-1.png") no-repeat center;
+        background-size: contain;
+    
+      }
+      .add-btn-red {
+        width: 40px;
+        height: 40px;
+        text-align: center;
+        background: url($images-base-url + "/mall-car-2.png") no-repeat center;
+        background-size: contain;
+       
+      }
+    }
+  }
+  .no-scan-record-red {
+    text-align: center;
+    font-size: 30px;
+    color: #666666;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+  
+    .img {
+      width: 374px;
+      height: 330px;
+      background: url($images-base-url + "/noscanrecord.png") no-repeat center;
+      background-size: 100% auto;
+    }
+  }
+}
+.shopping-cat-btn-red {
+  width: 90px;
+  height: 90px;
+  background: url($images-base-url + "/mall-car-white.png") no-repeat center 60%, linear-gradient(145deg, #ffaf9c 0%, #ff6e63 100%) no-repeat 100%;
+  position: fixed;
+  border-radius: 100%;
+  right: 24px;
+  bottom: 20%;
+  opacity: 0.8;
+  .shopping-cat-num {
+    font-size: 18px;
+    width: 30px;
+    height: 28px;
+    border-radius: 30px;
+    background-image: linear-gradient(145deg, #ffaf9c 0%, #ff6e63 100%);
+    border: 1px solid rgba(255, 255, 255, 1);
+    color: #fff;
+    text-align: center;
+    line-height: 30px;
+    transform: translateX(55px) translateY(5px);
+  }
+}
+.shopping-cat-btn {
+  width: 90px;
+  height: 90px;
+  background: url($images-base-url + "/mall-car-white.png") no-repeat center 60%, linear-gradient(145deg, #419de7 0%, #1c75d4 100%) no-repeat 100%;
+  position: fixed;
+  border-radius: 100%;
+  right: 24px;
+  bottom: 20%;
+  opacity: 0.8;
+  .shopping-cat-num {
+    font-size: 18px;
+    width: 30px;
+    height: 28px;
+    border-radius: 30px;
+    background-image: linear-gradient(145deg, #ffaf9c 0%, #ff6e63 100%);
+    border: 1px solid rgba(255, 255, 255, 1);
+    color: #fff;
+    text-align: center;
+    line-height: 30px;
+    transform: translateX(55px) translateY(5px);
+  }
+}

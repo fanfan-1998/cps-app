@@ -1,0 +1,92 @@
+.coupon-detail-page{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  box-sizing: border-box;
+  background-color: #f1f1f1;
+  .toRed{
+    color: #bc0000 !important;
+  }
+  .toGreen{
+    color: #00b26a !important;
+  }
+  .order-info-box{
+    height: 0;
+    flex-grow: 2;
+    overflow: auto;
+    .detail-card{
+      background-color: #fff;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      padding: 20px 0;
+      .card-tile{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #010101;
+        border-bottom: 2px solid #f1f1f1;
+        font-size: 28px;
+        padding: 0 20px 20px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        .title-button{
+          display: flex;
+          align-items: center;
+          color: #da790e;
+          font-weight: 400;
+          letter-spacing: 2px;
+          img{
+            height: 38px;
+            width: 38px;
+            margin-left: 10px;
+          }
+        }
+      }
+      > p {
+        display: flex;
+        justify-content: space-between;
+        font-size: 28px;
+        padding: 10px 20px;
+      }
+    }
+    .product{
+      display: flex;
+      justify-content: space-between;
+      padding: 16px;
+      img{
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+        flex-shrink: 0;
+        margin-right: 20px;
+        background-image: url('../../../assets/images/scan-code/product-default.png');
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+      }
+      .product-info{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-size: 28px;
+        text-align: right;
+      }
+    }
+  }
+  .page-button{
+    flex-shrink: 0;
+  }
+
+  .scan-button{
+    display: flex;
+    align-items: center;
+    background: #c0863a;
+    border: 2rpx solid #f1f1f1;
+    color: #ffffff;
+    margin-top: 20vh;
+    img{
+      width: 40px;
+      height: 40px;
+    }
+  }
+}

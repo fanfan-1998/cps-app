@@ -1,0 +1,49 @@
+.layout-content {
+  background-color: #fff;
+  border-radius: 34px 34px 0px 0px;
+  padding: 43px 24px;
+  height: calc(100% - 285px);
+  box-sizing: border-box;
+  .bm-filter-search {
+    padding: 24px 0 40px 0;
+    .bm-input-search {
+      background: #F8F8F8;
+      color: #BBBBBB;
+      .at-input {
+        background: none;
+        font-size: 26px;
+        color: #BBBBBB;
+      }
+    }
+  }
+  .package-box {
+    position: fixed;
+    right: 24px;
+    bottom: 20%;
+    width: 108px;
+    height: 108px;
+    .package {
+      width: 100%;
+      height: 100%;
+    }
+    .number {
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      background: #F66046;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      z-index: 10;
+      font-size: 12px;
+      color: #fff;
+    }
+  }
+  .bm-scroll-view {
+    height: 100%;
+  }
+}
+

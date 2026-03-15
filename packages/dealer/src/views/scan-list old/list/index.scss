@@ -1,0 +1,72 @@
+.scan {
+
+  &-list {
+    padding: 0px 24px;
+  }
+
+  &-list-item {
+    border-radius: $border-radius-md;
+    background-color: $color-white;
+    margin-bottom: 24px;
+    padding: 30px;
+
+    .title{
+      font-size: 30px;
+      color: $color-text-base;
+      font-weight: bold;
+      margin-bottom: 20px;
+      height:34px;
+      line-height: 34px;
+      border-left: 4px solid #FFBA8E;
+      padding-left: 10px;
+      white-space:nowrap; 
+      overflow:hidden;
+      text-overflow:ellipsis; 
+    }
+    .bm-labelTitle {
+      padding: 0px;
+      height: 42px;
+      margin-bottom: 30px;;
+    }
+
+    .split-line {
+      padding-bottom: 24px;
+      border-bottom: 1px dashed #DDDDDD;
+    }
+
+    .p1 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      height:40px;
+      margin-bottom: 24px;
+      font-size: 28px;
+
+      label {
+        color: $color-text-secondary;
+        text-align: left;
+        display: inline-block;
+      }
+
+      span {
+        color: $color-text-base;
+      }
+    }
+
+    .p3 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      height: 28px;
+
+      label, span {
+        font-size: 20px;
+        display: block;
+        color: $color-text-secondary;
+      }
+
+    }
+  }
+}
