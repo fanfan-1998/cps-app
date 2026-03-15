@@ -38,7 +38,7 @@
                 <view >陈列方式</view>
                 <view >陈列标准</view>
               </view>
-              <view class="row-table_content"  v-for="i in baseInfos.displayRangeDetailVos">
+              <view class="row-table_content" v-for="(i, index) in baseInfos.displayRangeDetailVos" :key="i.specialName || index">
                 <view>{{ i.specialName }}</view>
                 <view>{{baseInfos.displayType}}</view>
                 <view>{{i.displayNumber}}</view>

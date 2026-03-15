@@ -61,6 +61,15 @@ module.exports = {
     }
   },
   h5: {
+    webpackChain: (chain, webpack) => {
+      chain.merge({
+        ignoreWarnings: [
+          // 忽略 async/await 警告
+          /async\/await/,
+          /EnvironmentNotSupportAsyncWarning/
+        ]
+      })
+    },
     devServer: {
       ...devConf,
       proxy: {

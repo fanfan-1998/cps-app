@@ -161,7 +161,7 @@
         <view style="color: #797979; margin-bottom: 10px">选择需要切换的终端</view>
         <scroll-view :scroll-y="true" scroll-with-animation style="height: 40vh" :scroll-top="0" :lower-threshold="50"
           :upper-threshold="50">
-          <view class="item-terminal-box" v-for="i in terminalList" @tap="checkTerminal(i)">
+          <view class="item-terminal-box" v-for="(i, index) in terminalList" :key="i.terminalCode || index" @tap="checkTerminal(i)">
             <view>
               <view class="item-head">{{ i.terminalName }}</view>
               <view>{{ i.terminalCode }}</view>

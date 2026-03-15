@@ -108,7 +108,8 @@
       >
         <view
           class="item-terminal-box"
-          v-for="i in terminalList"
+          v-for="(i, index) in terminalList"
+          :key="i.terminalCode || index"
           @tap="goHomepage(i)"
         >
           <view>
